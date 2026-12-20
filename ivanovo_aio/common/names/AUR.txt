@@ -1,0 +1,17 @@
+AUR = {
+    male = {
+        names = { Anton Anatoly Danil Kirill Konstantin Yegor Aleksey Andrey Artem Nikita Mikhail Sergey Oleg Stepan Maxim Vlad }
+        surnames = { Vostokov Severov Solntsev Orlov Sokolov Pavlov Volkov Vetrov Mironov Krylov Zorin Frolov Tikhonov Gromov Rudin Serebryakov }
+    }
+    female = {
+        names = { Vera Alina Marina Polina Anna Elena Olga Vasilisa Nina Diana Irina Anastasiya Katya Zoya Sofia Varvara }
+        surnames = { Vostokova Severova Solntseva Orlova Sokolova Pavlova Volkova Vetrova Mironova Krylova Zorina Frolova Tikhonova Gromova Rudina Serebryakova }
+    }
+    callsigns = { Vega Altair Rigel Sirius Deneb Arktur Mirach Antares Capella Fobos }
+    prefix = o_operation
+    operation = { 0 = { o_default_operation } }
+    use_geographical_default_operation_names = yes
+    offensive_operation_suffix = o_strat_offensive_default
+    defensive_operation_suffix = o_strat_defensive_default
+    naval_operation_suffix = o_strat_naval_default
+}

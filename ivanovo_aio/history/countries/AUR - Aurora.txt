@@ -1,0 +1,20 @@
+# Dormant country. No home territory or units until the ship arrives.
+capital = 253
+set_research_slots = 3
+set_politics = {
+    ruling_party = neutrality
+    elections_allowed = no
+}
+set_popularities = { neutrality = 100 }
+recruit_character = AUR_steampunk
+set_technology = {
+    infantry_weapons = 1
+    infantry_weapons1 = 1
+    infantry_weapons2 = 1
+    improved_infantry_weapons = 1
+    tech_support = 1
+    gw_artillery = 1
+    basic_train = 1
+    electronic_mechanical_engineering = 1
+    radio = 1
+}

@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_portrait_AIO_ivan_nosov"
+        texturefile = "gfx/leaders/AIO/Portrait_AIO_Ivan_Nosov.dds"
+    }
+}

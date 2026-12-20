@@ -1,0 +1,17 @@
+state = {
+    id = 253
+    name = "STATE_253"
+    manpower = 512000
+    state_category = town
+    history = {
+        owner = AIO
+        add_core_of = AIO
+        victory_points = { 6269 5 }
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 1
+        }
+    }
+    provinces = { 6247 6269 9267 }
+    local_supplies = 0.0
+}

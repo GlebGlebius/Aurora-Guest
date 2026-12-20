@@ -1,0 +1,2 @@
+AIO = "countries/Ivanovo.txt"
+AUR = "countries/Aurora.txt"

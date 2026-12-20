@@ -1,0 +1,13 @@
+characters = {
+    AIO_ivan_nosov = {
+        name = AIO_ivan_nosov
+        portraits = {
+            civilian = { large = GFX_portrait_AIO_ivan_nosov }
+        }
+        country_leader = {
+            ideology = stalinism
+            expire = "1965.1.1.1"
+            id = -1
+        }
+    }
+}
