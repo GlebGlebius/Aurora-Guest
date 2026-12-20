@@ -1,0 +1,16 @@
+state = {
+    id = 1085
+    name = "STATE_1085"
+    manpower = 120000
+    state_category = rural
+    history = {
+        owner = AIO
+        add_core_of = AIO
+        victory_points = { 11239 2 }
+        buildings = {
+            infrastructure = 3
+        }
+    }
+    provinces = { 9033 9159 11134 11239 }
+    local_supplies = 0.0
+}

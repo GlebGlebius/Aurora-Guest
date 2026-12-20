@@ -1,0 +1,17 @@
+AIO = {
+    male = {
+        names = { Ivan Boris Pyotr Sergey Aleksey Fyodor Nikolay Mikhail Vasily Dmitry Andrey Pavel Viktor Stepan Georgy Ilya }
+        surnames = { Smirnov Sokolov Morozov Kuznetsov Medvedev Vinogradov Kiselev Volkov Makarov Bogdanov Orlov Kulikov Solovyev Zaitsev Lebedev Belov }
+    }
+    female = {
+        names = { Anna Nina Irina Vera Nadezhda Yelena Olga Klavdiya Tatyana Lyubov Valentina Sofiya Mariya Natalya Raisa Zoya }
+        surnames = { Smirnova Sokolova Morozova Kuznetsova Medvedeva Vinogradova Kiseleva Volkova Makarova Bogdanova Orlova Kulikova Solovyeva Zaitseva Lebedeva Belova }
+    }
+    callsigns = { Sokol Yastreb Strizh Iskra Buran Shmel Groza Molniya Veter Volga }
+    prefix = o_operation
+    operation = { 0 = { o_default_operation } }
+    use_geographical_default_operation_names = yes
+    offensive_operation_suffix = o_strat_offensive_default
+    defensive_operation_suffix = o_strat_defensive_default
+    naval_operation_suffix = o_strat_naval_default
+}

@@ -1,0 +1,104 @@
+focus_tree = {
+    id = AG_ivanovo_experiment
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = AIO }
+    }
+    default = no
+    reset_on_civilwar = no
+    initial_show_position = { focus = AIO_mandate }
+    continuous_focus_position = { x = 50 y = 840 }
+
+    focus = {
+        id = AIO_mandate
+        icon = GFX_AG_focus_mandate
+        x = 5
+        y = 0
+        cost = 2
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 100 }
+        completion_reward = {
+            add_political_power = 25
+            add_stability = 0.03
+        }
+    }
+
+    focus = {
+        id = AIO_weaving
+        icon = GFX_AG_focus_weaving
+        prerequisite = { focus = AIO_mandate }
+        relative_position_id = AIO_mandate
+        x = 0
+        y = 1
+        available = { owns_state = 1084 controls_state = 1084 }
+        cost = 2
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 100 }
+        completion_reward = {
+            1084 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+            }
+        }
+    }
+
+    focus = {
+        id = AIO_workshops
+        icon = GFX_AG_focus_workshops
+        prerequisite = { focus = AIO_weaving }
+        relative_position_id = AIO_weaving
+        x = 0
+        y = 1
+        available = { owns_state = 1083 controls_state = 1083 }
+        cost = 2
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 100 }
+        completion_reward = {
+            1083 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+            }
+        }
+    }
+
+    focus = {
+        id = AIO_radio
+        icon = GFX_AG_focus_radio
+        prerequisite = { focus = AIO_workshops }
+        relative_position_id = AIO_workshops
+        x = 0
+        y = 1
+        cost = 2
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        ai_will_do = { factor = 100 }
+        completion_reward = {
+            if = {
+                limit = { NOT = { has_tech = electronic_mechanical_engineering } }
+                set_technology = { electronic_mechanical_engineering = 1 popup = no }
+            }
+            if = {
+                limit = { NOT = { has_tech = radio } }
+                set_technology = { radio = 1 }
+            }
+            else = {
+                add_tech_bonus = { name = AG_radio_bonus bonus = 0.5 uses = 1 category = electronics }
+            }
+        }
+    }
+
+    focus = {
+        id = AIO_signal
+        icon = GFX_AG_focus_signal
+        prerequisite = { focus = AIO_radio }
+        relative_position_id = AIO_radio
+        x = 0
+        y = 1
+        available = { owns_state = 253 controls_state = 253 }
+        cost = 2
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        ai_will_do = { factor = 100 }
+        completion_reward = {
+            country_event = { id = aurora_guest.1 }
+        }
+    }
+}

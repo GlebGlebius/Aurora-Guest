@@ -1,0 +1,30 @@
+# Called in AIO scope as soon as the landing window opens, before either answer.
+AG_land_in_ivanovo = {
+    set_country_flag = AG_first_contact
+    if = {
+        limit = { owns_state = 1084 controls_state = 1084 }
+        set_capital = { state = 1084 remember_old_capital = no }
+        253 = {
+            teleport_armies = {
+                limit = { tag = AIO }
+                to_province = 9257
+            }
+        }
+    }
+    253 = { add_core_of = AUR }
+    AUR = {
+        transfer_state = 253
+        set_capital = { state = 253 remember_old_capital = no }
+        set_stability = 0.80
+        set_war_support = 0.90
+        add_political_power = 60
+        add_manpower = 45000
+        add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 1600 producer = AUR }
+        add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 100 producer = AUR }
+        load_oob = "AUR_landing"
+        add_timed_idea = { idea = AG_orbital_salvo days = 45 }
+        add_timed_idea = { idea = AG_field_barriers days = 90 }
+        add_timed_idea = { idea = AG_flight_network days = 60 }
+        declare_war_on = { target = AIO type = annex_everything }
+    }
+}

@@ -1,0 +1,140 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AG_focus_mandate"
+        texturefile = "gfx/interface/goals/AG_focus_mandate.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_focus_mandate_shine"
+        texturefile = "gfx/interface/goals/AG_focus_mandate.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_focus_mandate.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_focus_weaving"
+        texturefile = "gfx/interface/goals/AG_focus_weaving.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_focus_weaving_shine"
+        texturefile = "gfx/interface/goals/AG_focus_weaving.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_focus_weaving.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_focus_workshops"
+        texturefile = "gfx/interface/goals/AG_focus_workshops.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_focus_workshops_shine"
+        texturefile = "gfx/interface/goals/AG_focus_workshops.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_focus_workshops.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_focus_radio"
+        texturefile = "gfx/interface/goals/AG_focus_radio.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_focus_radio_shine"
+        texturefile = "gfx/interface/goals/AG_focus_radio.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_focus_radio.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_focus_signal"
+        texturefile = "gfx/interface/goals/AG_focus_signal.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_focus_signal_shine"
+        texturefile = "gfx/interface/goals/AG_focus_signal.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_focus_signal.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_idea_AG_mandate"
+        texturefile = "gfx/interface/ideas/AG_idea_mandate.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_salvo"
+        texturefile = "gfx/interface/ideas/AG_idea_salvo.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_barrier"
+        texturefile = "gfx/interface/ideas/AG_idea_barrier.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_relay"
+        texturefile = "gfx/interface/ideas/AG_idea_relay.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_event_signal"
+        texturefile = "gfx/event_pictures/AG_signal.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_event_landing"
+        texturefile = "gfx/event_pictures/AG_landing.dds"
+    }
+    spriteType = {
+        name = "GFX_portrait_AUR_steampunk"
+        texturefile = "gfx/leaders/AUR/Portrait_AUR_Steampunk.dds"
+    }
+}

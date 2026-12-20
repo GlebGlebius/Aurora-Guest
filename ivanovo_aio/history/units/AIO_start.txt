@@ -1,0 +1,48 @@
+division_template = {
+    name = "Стрелковый полк"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+    }
+}
+
+units = {
+    division = {
+        name = "Тейковский стрелковый полк"
+        location = 11338
+        division_template = "Стрелковый полк"
+        start_experience_factor = 0.1
+        start_equipment_factor = 0.85
+    }
+    division = {
+        name = "Шуйский стрелковый полк"
+        location = 357
+        division_template = "Стрелковый полк"
+        start_experience_factor = 0.1
+        start_equipment_factor = 0.85
+    }
+    division = {
+        name = "Кинешемский стрелковый полк"
+        location = 9257
+        division_template = "Стрелковый полк"
+        start_experience_factor = 0.1
+        start_equipment_factor = 0.85
+    }
+    division = {
+        name = "Юрьевецкий стрелковый полк"
+        location = 11239
+        division_template = "Стрелковый полк"
+        start_experience_factor = 0.1
+        start_equipment_factor = 0.85
+    }
+}
+
+instant_effect = {
+    add_equipment_production = {
+        equipment = { type = infantry_equipment_1 creator = "AIO" }
+        requested_factories = 1
+        progress = 0.25
+        efficiency = 100
+    }
+}

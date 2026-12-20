@@ -1,0 +1,55 @@
+add_namespace = aurora_guest
+
+country_event = {
+    id = aurora_guest.1
+    title = aurora_guest.1.t
+    desc = aurora_guest.1.d
+    picture = GFX_AG_event_signal
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = { tag = AIO }
+
+    immediate = {
+        set_country_flag = AG_signal_received
+        country_event = { id = aurora_guest.2 days = 7 }
+    }
+    option = {
+        name = aurora_guest.1.a
+        custom_effect_tooltip = AG_signal_tt
+    }
+}
+
+country_event = {
+    id = aurora_guest.2
+    title = aurora_guest.2.t
+    desc = aurora_guest.2.d
+    picture = GFX_AG_event_landing
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = AIO
+        has_country_flag = AG_signal_received
+        owns_state = 253
+        NOT = { has_country_flag = AG_first_contact }
+        NOT = { country_exists = AUR }
+    }
+    immediate = { AG_land_in_ivanovo = yes }
+
+    option = {
+        name = aurora_guest.2.a
+        ai_chance = { factor = 0 }
+        custom_effect_tooltip = AG_choose_aurora_tt
+        hidden_effect = {
+            set_country_flag = AG_chose_aurora
+            AUR = { change_tag_from = ROOT }
+        }
+    }
+    option = {
+        name = aurora_guest.2.b
+        ai_chance = { factor = 100 }
+        custom_effect_tooltip = AG_choose_ivanovo_tt
+        hidden_effect = { set_country_flag = AG_chose_ivanovo }
+    }
+}
