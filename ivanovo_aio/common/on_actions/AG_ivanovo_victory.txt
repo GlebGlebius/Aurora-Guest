@@ -2,6 +2,13 @@ on_actions = {
     on_daily_AUR = {
         effect = {
             if = {
+                limit = {
+                    has_country_flag = AG_seated_hop
+                    NOT = { has_idea = AUR_mark }
+                }
+                AG_seat_mark = yes
+            }
+            if = {
                 limit = { has_country_flag = AG_bridge_loaded NOT = { has_country_flag = AG_government_updated } }
                 if = {
                     limit = { has_country_flag = AG_seated_pilot has_country_leader = { character = AUR_cyberfox ruling_only = yes } }

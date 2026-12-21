@@ -26,3 +26,4 @@ recruit_character = AUR_kreinch
 recruit_character = AUR_vladvll
 recruit_character = AUR_gleb
 recruit_character = AUR_wol4ok
+recruit_character = AUR_mark

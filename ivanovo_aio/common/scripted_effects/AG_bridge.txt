@@ -101,6 +101,7 @@ AG_seat_hop = {
     }
     AG_government_hop = yes
     set_country_flag = AG_seated_hop
+    AG_seat_mark = yes
     set_country_flag = AG_choice_final
 }
 AG_seat_freedom = {
@@ -186,4 +187,15 @@ AG_government_bite = {
     set_popularities = { ag_free_market = 75 neutrality = 25 }
     set_politics = { ruling_party = ag_free_market elections_allowed = no }
     set_country_flag = AG_government_updated
+}
+
+AG_seat_mark = {
+    if = {
+        limit = {
+            has_country_flag = AG_seated_hop
+            has_character = AUR_mark
+            NOT = { has_idea = AUR_mark }
+        }
+        activate_advisor = AUR_mark
+    }
 }
