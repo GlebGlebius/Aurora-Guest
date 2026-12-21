@@ -1,0 +1,22 @@
+leader_traits = {
+    AG_cabinet_cyberfox = {
+        random = no
+        research_speed_factor = 0.05
+    }
+    AG_cabinet_kreinch = {
+        random = no
+        stability_factor = 0.05
+    }
+    AG_cabinet_vladvll = {
+        random = no
+        industrial_capacity_factory = 0.07
+    }
+    AG_cabinet_gleb = {
+        random = no
+        political_power_gain = 0.15
+    }
+    AG_cabinet_wol4ok = {
+        random = no
+        production_speed_buildings_factor = 0.08
+    }
+}

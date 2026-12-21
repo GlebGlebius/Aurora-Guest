@@ -1,0 +1,83 @@
+AG_end_advisory_cyberfox = {
+    if = {
+        limit = { has_character = AUR_cyberfox }
+        if = {
+            limit = { AUR_cyberfox = { is_political_advisor = yes } }
+            deactivate_advisor = AUR_cyberfox
+        }
+        if = {
+            limit = { AUR_cyberfox = { has_advisor_role = political_advisor } }
+            remove_advisor_role = { character = AUR_cyberfox slot = political_advisor }
+        }
+    }
+}
+
+AG_end_advisory_kreinch = {
+    if = {
+        limit = { has_character = AUR_kreinch }
+        if = {
+            limit = { AUR_kreinch = { is_political_advisor = yes } }
+            deactivate_advisor = AUR_kreinch
+        }
+        if = {
+            limit = { AUR_kreinch = { has_advisor_role = political_advisor } }
+            remove_advisor_role = { character = AUR_kreinch slot = political_advisor }
+        }
+    }
+}
+
+AG_end_advisory_vladvll = {
+    if = {
+        limit = { has_character = AUR_vladvll }
+        if = {
+            limit = { AUR_vladvll = { is_political_advisor = yes } }
+            deactivate_advisor = AUR_vladvll
+        }
+        if = {
+            limit = { AUR_vladvll = { has_advisor_role = political_advisor } }
+            remove_advisor_role = { character = AUR_vladvll slot = political_advisor }
+        }
+    }
+}
+
+AG_end_advisory_gleb = {
+    if = {
+        limit = { has_character = AUR_gleb }
+        if = {
+            limit = { AUR_gleb = { is_political_advisor = yes } }
+            deactivate_advisor = AUR_gleb
+        }
+        if = {
+            limit = { AUR_gleb = { has_advisor_role = political_advisor } }
+            remove_advisor_role = { character = AUR_gleb slot = political_advisor }
+        }
+    }
+}
+
+AG_end_advisory_wol4ok = {
+    if = {
+        limit = { has_character = AUR_wol4ok }
+        if = {
+            limit = { AUR_wol4ok = { is_political_advisor = yes } }
+            deactivate_advisor = AUR_wol4ok
+        }
+        if = {
+            limit = { AUR_wol4ok = { has_advisor_role = political_advisor } }
+            remove_advisor_role = { character = AUR_wol4ok slot = political_advisor }
+        }
+    }
+}
+
+# AUR scope. Safe if re-entered, if he was never hired or if he held additional jobs.
+AG_exclude_wol4ok = {
+    if = {
+        limit = { NOT = { has_country_flag = AG_wol4ok_barred } }
+        set_country_flag = AG_wol4ok_barred
+        AG_end_advisory_wol4ok = yes
+        if = {
+            limit = { has_character = AUR_wol4ok }
+            retire_character = AUR_wol4ok
+        }
+        mark_focus_tree_layout_dirty = yes
+    }
+}

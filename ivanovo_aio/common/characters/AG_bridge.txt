@@ -5,22 +5,107 @@ characters = {
     }
     AUR_cyberfox = {
         name = AUR_cyberfox
-        portraits = { civilian = { large = GFX_portrait_AUR_cyberfox } }
+        portraits = {
+            civilian = { large = GFX_portrait_AUR_cyberfox small = GFX_idea_AUR_cyberfox }
+            army = { small = GFX_idea_AUR_cyberfox }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = AUR_cyberfox
+            cost = 75
+            can_be_fired = yes
+            allowed = { original_tag = AUR }
+            visible = { NOT = { has_country_flag = AG_seated_pilot } }
+            available = {
+                NOT = { has_country_flag = AG_seated_pilot }
+                NOT = { has_country_leader = { character = AUR_cyberfox ruling_only = yes } }
+            }
+            traits = { AG_cabinet_cyberfox }
+            ai_will_do = { factor = 1 }
+        }
     }
     AUR_kreinch = {
         name = AUR_kreinch
-        portraits = { civilian = { large = GFX_portrait_AUR_kreinch } }
+        portraits = {
+            civilian = { large = GFX_portrait_AUR_kreinch small = GFX_idea_AUR_kreinch }
+            army = { small = GFX_idea_AUR_kreinch }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = AUR_kreinch
+            cost = 75
+            can_be_fired = yes
+            allowed = { original_tag = AUR }
+            visible = { NOT = { has_country_flag = AG_seated_peace } }
+            available = {
+                NOT = { has_country_flag = AG_seated_peace }
+                NOT = { has_country_leader = { character = AUR_kreinch ruling_only = yes } }
+            }
+            traits = { AG_cabinet_kreinch }
+            ai_will_do = { factor = 1 }
+        }
     }
     AUR_vladvll = {
         name = AUR_vladvll
-        portraits = { civilian = { large = GFX_portrait_AUR_vladvll } }
+        portraits = {
+            civilian = { large = GFX_portrait_AUR_vladvll small = GFX_idea_AUR_vladvll }
+            army = { small = GFX_idea_AUR_vladvll }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = AUR_vladvll
+            cost = 75
+            can_be_fired = yes
+            allowed = { original_tag = AUR }
+            visible = { NOT = { has_country_flag = AG_seated_hop } }
+            available = {
+                NOT = { has_country_flag = AG_seated_hop }
+                NOT = { has_country_leader = { character = AUR_vladvll ruling_only = yes } }
+            }
+            traits = { AG_cabinet_vladvll }
+            ai_will_do = { factor = 1 }
+        }
     }
     AUR_gleb = {
         name = AUR_gleb
-        portraits = { civilian = { large = GFX_portrait_AUR_gleb } }
+        portraits = {
+            civilian = { large = GFX_portrait_AUR_gleb small = GFX_idea_AUR_gleb }
+            army = { small = GFX_idea_AUR_gleb }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = AUR_gleb
+            cost = 75
+            can_be_fired = yes
+            allowed = { original_tag = AUR }
+            visible = { NOT = { has_country_flag = AG_seated_freedom } }
+            available = {
+                NOT = { has_country_flag = AG_seated_freedom }
+                NOT = { has_country_leader = { character = AUR_gleb ruling_only = yes } }
+            }
+            traits = { AG_cabinet_gleb }
+            ai_will_do = { factor = 1 }
+        }
     }
     AUR_wol4ok = {
         name = AUR_wol4ok
-        portraits = { civilian = { large = GFX_portrait_AUR_wol4ok } }
+        portraits = {
+            civilian = { large = GFX_portrait_AUR_wol4ok small = GFX_idea_AUR_wol4ok }
+            army = { small = GFX_idea_AUR_wol4ok }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = AUR_wol4ok
+            cost = 75
+            can_be_fired = yes
+            allowed = { original_tag = AUR }
+            visible = { NOT = { has_country_flag = AG_seated_bite } NOT = { has_country_flag = AG_wol4ok_barred } }
+            available = {
+                NOT = { has_country_flag = AG_seated_bite } NOT = { has_country_flag = AG_wol4ok_barred }
+                NOT = { has_country_leader = { character = AUR_wol4ok ruling_only = yes } }
+            }
+            traits = { AG_cabinet_wol4ok }
+            ai_will_do = { factor = 1 }
+        }
     }
 }

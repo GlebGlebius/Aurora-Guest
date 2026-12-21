@@ -169,6 +169,7 @@ focus_tree = {
         ai_will_do = { factor = 10 }
         completion_reward = {
             custom_effect_tooltip = AG_pilot_tt
+            custom_effect_tooltip = AG_captain_cabinet_tt
             hidden_effect = { AG_seat_pilot = yes }
             add_ideas = AG_course_pilot
             add_political_power = 35
@@ -193,6 +194,7 @@ focus_tree = {
         ai_will_do = { factor = 10 }
         completion_reward = {
             custom_effect_tooltip = AG_peace_tt
+            custom_effect_tooltip = AG_captain_cabinet_tt
             hidden_effect = { AG_seat_peace = yes }
             add_ideas = AG_course_peace
             add_political_power = 35
@@ -217,6 +219,7 @@ focus_tree = {
         ai_will_do = { factor = 10 }
         completion_reward = {
             custom_effect_tooltip = AG_hop_tt
+            custom_effect_tooltip = AG_captain_cabinet_tt
             custom_effect_tooltip = AG_mark_tt
             hidden_effect = { AG_seat_hop = yes }
             add_ideas = AG_course_hop
@@ -241,6 +244,7 @@ focus_tree = {
         ai_will_do = { factor = 10 }
         completion_reward = {
             custom_effect_tooltip = AG_freedom_tt
+            custom_effect_tooltip = AG_captain_cabinet_tt
             hidden_effect = { AG_seat_freedom = yes }
             add_ideas = AG_course_freedom
             add_political_power = 35
@@ -255,16 +259,17 @@ focus_tree = {
         x = 12
         y = 8
         cost = 1
-        allow_branch = { NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_bite } }
+        allow_branch = { NOT = { has_country_flag = AG_wol4ok_barred } NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_bite } }
         offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
         offset = { x = -3 y = 0 trigger = { has_country_flag = AG_choice_final } }
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_hop focus = AUR_freedom }
-        available = { has_country_flag = AG_seated_election }
+        available = { has_country_flag = AG_seated_election NOT = { has_country_flag = AG_wol4ok_barred } }
         search_filters = { FOCUS_FILTER_INDUSTRY }
         ai_will_do = { factor = 10 }
         completion_reward = {
             custom_effect_tooltip = AG_bite_tt
+            custom_effect_tooltip = AG_captain_cabinet_tt
             hidden_effect = { AG_seat_bite = yes }
             add_ideas = AG_course_bite
             add_political_power = 35
@@ -303,7 +308,13 @@ focus_tree = {
         available = { custom_trigger_tooltip = { tooltip = AG_legion_locked always = no } }
         search_filters = { FOCUS_FILTER_POLITICAL }
         ai_will_do = { factor = 0 }
+        # Remains unavailable until the Legion story is enabled.
+        select_effect = {
+            hidden_effect = { AG_exclude_wol4ok = yes }
+        }
         completion_reward = {
+            custom_effect_tooltip = AG_wol4ok_barred_tt
+            hidden_effect = { AG_exclude_wol4ok = yes }
             army_experience = 10
             add_war_support = 0.03
             country_event = { id = ag_bridge.150 }

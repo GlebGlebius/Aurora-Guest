@@ -45,6 +45,7 @@ AG_seat_pilot = {
         limit = { has_character = AUR_ballot }
         retire_character = AUR_ballot
     }
+    AG_end_advisory_cyberfox = yes
     AG_government_pilot = yes
     set_country_flag = AG_seated_pilot
     set_country_flag = AG_choice_final
@@ -72,6 +73,7 @@ AG_seat_peace = {
         limit = { has_character = AUR_ballot }
         retire_character = AUR_ballot
     }
+    AG_end_advisory_kreinch = yes
     AG_government_peace = yes
     set_country_flag = AG_seated_peace
     set_country_flag = AG_choice_final
@@ -99,6 +101,7 @@ AG_seat_hop = {
         limit = { has_character = AUR_ballot }
         retire_character = AUR_ballot
     }
+    AG_end_advisory_vladvll = yes
     AG_government_hop = yes
     set_country_flag = AG_seated_hop
     AG_seat_mark = yes
@@ -127,36 +130,41 @@ AG_seat_freedom = {
         limit = { has_character = AUR_ballot }
         retire_character = AUR_ballot
     }
+    AG_end_advisory_gleb = yes
     AG_government_freedom = yes
     set_country_flag = AG_seated_freedom
     set_country_flag = AG_choice_final
 }
 AG_seat_bite = {
     if = {
-        limit = { has_character = AUR_wol4ok }
-        add_country_leader_role = {
-            character = AUR_wol4ok
-            promote_leader = yes
-            country_leader = { ideology = AG_anarcho_capitalism expire = "2000.1.1.1" }
+        limit = { NOT = { has_country_flag = AG_wol4ok_barred } }
+        if = {
+            limit = { has_character = AUR_wol4ok }
+            add_country_leader_role = {
+                character = AUR_wol4ok
+                promote_leader = yes
+                country_leader = { ideology = AG_anarcho_capitalism expire = "2000.1.1.1" }
+            }
         }
-    }
-    else = {
-        # Pre-0.3.0 saves have no crew in their country history.
-        create_country_leader = {
-            name = AUR_wol4ok
-            picture = "gfx/leaders/AUR/Portrait_AUR_wol4ok.dds"
-            expire = "2000.1.1.1"
-            ideology = AG_anarcho_capitalism
+        else = {
+            # Pre-0.3.0 saves have no crew in their country history.
+            create_country_leader = {
+                name = AUR_wol4ok
+                picture = "gfx/leaders/AUR/Portrait_AUR_wol4ok.dds"
+                expire = "2000.1.1.1"
+                ideology = AG_anarcho_capitalism
+            }
         }
+        clr_country_flag = AG_seated_election
+        if = {
+            limit = { has_character = AUR_ballot }
+            retire_character = AUR_ballot
+        }
+        AG_end_advisory_wol4ok = yes
+        AG_government_bite = yes
+        set_country_flag = AG_seated_bite
+        set_country_flag = AG_choice_final
     }
-    clr_country_flag = AG_seated_election
-    if = {
-        limit = { has_character = AUR_ballot }
-        retire_character = AUR_ballot
-    }
-    AG_government_bite = yes
-    set_country_flag = AG_seated_bite
-    set_country_flag = AG_choice_final
 }
 
 AG_government_pilot = {
