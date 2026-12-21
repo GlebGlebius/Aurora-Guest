@@ -1,13 +1,30 @@
 on_actions = {
-    # Upgrade campaigns saved after the landing on 0.2.0 once, on the next day.
     on_daily_AUR = {
         effect = {
             if = {
-                limit = {
-                    owns_state = 253
-                    NOT = { has_country_flag = AG_ivanovo_settled }
-                }
+                limit = { owns_state = 253 NOT = { has_country_flag = AG_ivanovo_settled } }
                 AG_integrate_ivanovo = yes
+            }
+            if = {
+                limit = { owns_state = 253 NOT = { has_country_flag = AG_bridge_loaded } }
+                if = {
+                    limit = { NOT = { has_focus_tree = AG_aurora_bridge } }
+                    load_focus_tree = { tree = AG_aurora_bridge keep_completed = yes }
+                }
+                set_country_flag = AG_bridge_loaded
+                if = {
+                    limit = { has_war_with = AIO }
+                    set_country_flag = AG_awaiting_bulletin
+                }
+            }
+            if = {
+                limit = {
+                    has_country_flag = AG_awaiting_bulletin
+                    NOT = { country_exists = AIO }
+                    owns_state = 253 owns_state = 1082 owns_state = 1083 owns_state = 1084 owns_state = 1085
+                }
+                clr_country_flag = AG_awaiting_bulletin
+                news_event = { id = ag_wire.2 hours = 6 }
             }
         }
     }

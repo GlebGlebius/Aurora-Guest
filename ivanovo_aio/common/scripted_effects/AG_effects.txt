@@ -41,5 +41,12 @@ AG_land_in_ivanovo = {
         add_timed_idea = { idea = AG_flight_network days = 60 }
         declare_war_on = { target = AIO type = annex_everything }
         AG_integrate_ivanovo = yes
+        if = {
+            limit = { NOT = { has_focus_tree = AG_aurora_bridge } }
+            load_focus_tree = { tree = AG_aurora_bridge keep_completed = yes }
+        }
+        set_country_flag = AG_bridge_loaded
+        set_country_flag = AG_awaiting_bulletin
+        news_event = { id = ag_wire.1 hours = 3 }
     }
 }
