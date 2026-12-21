@@ -1,0 +1,14 @@
+on_actions = {
+    # Upgrade campaigns saved after the landing on 0.2.0 once, on the next day.
+    on_daily_AUR = {
+        effect = {
+            if = {
+                limit = {
+                    owns_state = 253
+                    NOT = { has_country_flag = AG_ivanovo_settled }
+                }
+                AG_integrate_ivanovo = yes
+            }
+        }
+    }
+}
