@@ -1,0 +1,22 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_idea_AUR_cyberfox"
+        texturefile = "gfx/interface/ideas/idea_AUR_cyberfox.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AUR_kreinch"
+        texturefile = "gfx/interface/ideas/idea_AUR_kreinch.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AUR_vladvll"
+        texturefile = "gfx/interface/ideas/idea_AUR_vladvll.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AUR_gleb"
+        texturefile = "gfx/interface/ideas/idea_AUR_gleb.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AUR_wol4ok"
+        texturefile = "gfx/interface/ideas/idea_AUR_wol4ok.dds"
+    }
+}
