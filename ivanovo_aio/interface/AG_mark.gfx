@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_idea_AUR_mark"
+        texturefile = "gfx/interface/ideas/idea_AUR_mark.dds"
+    }
+}

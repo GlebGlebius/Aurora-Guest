@@ -1,0 +1,20 @@
+characters = {
+    AUR_mark = {
+        name = AUR_mark
+        portraits = {
+            civilian = { small = GFX_idea_AUR_mark }
+            army = { small = GFX_idea_AUR_mark }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = AUR_mark
+            cost = 0
+            can_be_fired = no
+            allowed = { original_tag = AUR }
+            visible = { has_country_flag = AG_seated_hop }
+            available = { has_country_flag = AG_seated_hop }
+            traits = { AG_mark_goods }
+            ai_will_do = { factor = 0 }
+        }
+    }
+}

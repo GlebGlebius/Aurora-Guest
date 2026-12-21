@@ -18,7 +18,7 @@ AG_vlad_desk = {
         complete_effect = { add_stability = 0.04 }
         ai_will_do = { factor = 1 }
     }
-    AG_vlad_goose = {
+    AG_vlad_mark = {
         icon = generic_research
         allowed = { original_tag = AUR }
         visible = { has_country_flag = AG_seated_hop has_government = ag_communes }

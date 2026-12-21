@@ -217,6 +217,7 @@ focus_tree = {
         ai_will_do = { factor = 10 }
         completion_reward = {
             custom_effect_tooltip = AG_hop_tt
+            custom_effect_tooltip = AG_mark_tt
             hidden_effect = { AG_seat_hop = yes }
             add_ideas = AG_course_hop
             add_political_power = 35

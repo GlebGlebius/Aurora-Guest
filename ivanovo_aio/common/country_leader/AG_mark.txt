@@ -1,0 +1,6 @@
+leader_traits = {
+    AG_mark_goods = {
+        random = no
+        consumer_goods_factor = 0.01
+    }
+}
