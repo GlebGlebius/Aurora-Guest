@@ -1,0 +1,240 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AG_wolf_auction"
+        texturefile = "gfx/interface/goals/AG_wolf_auction.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_auction_shine"
+        texturefile = "gfx/interface/goals/AG_wolf_auction.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_wolf_auction.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_meme"
+        texturefile = "gfx/interface/goals/AG_wolf_meme.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_meme_shine"
+        texturefile = "gfx/interface/goals/AG_wolf_meme.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_wolf_meme.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_mills"
+        texturefile = "gfx/interface/goals/AG_wolf_mills.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_mills_shine"
+        texturefile = "gfx/interface/goals/AG_wolf_mills.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_wolf_mills.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_guard"
+        texturefile = "gfx/interface/goals/AG_wolf_guard.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_guard_shine"
+        texturefile = "gfx/interface/goals/AG_wolf_guard.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_wolf_guard.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_gif"
+        texturefile = "gfx/interface/goals/AG_wolf_gif.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_gif_shine"
+        texturefile = "gfx/interface/goals/AG_wolf_gif.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_wolf_gif.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_air"
+        texturefile = "gfx/interface/goals/AG_wolf_air.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_air_shine"
+        texturefile = "gfx/interface/goals/AG_wolf_air.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_wolf_air.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_convoy"
+        texturefile = "gfx/interface/goals/AG_wolf_convoy.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_convoy_shine"
+        texturefile = "gfx/interface/goals/AG_wolf_convoy.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_wolf_convoy.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_policy"
+        texturefile = "gfx/interface/goals/AG_wolf_policy.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_policy_shine"
+        texturefile = "gfx/interface/goals/AG_wolf_policy.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_wolf_policy.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_war"
+        texturefile = "gfx/interface/goals/AG_wolf_war.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_war_shine"
+        texturefile = "gfx/interface/goals/AG_wolf_war.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_wolf_war.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_idea_AG_wolf_auction"
+        texturefile = "gfx/interface/ideas/AG_wolf_idea_auction.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_wolf_gif"
+        texturefile = "gfx/interface/ideas/AG_wolf_idea_gif.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_wolf_policy"
+        texturefile = "gfx/interface/ideas/AG_wolf_idea_policy.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_wolf_war"
+        texturefile = "gfx/interface/ideas/AG_wolf_idea_war.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_scene_auction"
+        texturefile = "gfx/event_pictures/AG_wolf_scene_auction.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_scene_win"
+        texturefile = "gfx/event_pictures/AG_wolf_scene_win.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_scene_loss"
+        texturefile = "gfx/event_pictures/AG_wolf_scene_loss.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_scene_gif"
+        texturefile = "gfx/event_pictures/AG_wolf_scene_gif.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_scene_air"
+        texturefile = "gfx/event_pictures/AG_wolf_scene_air.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wolf_scene_war"
+        texturefile = "gfx/event_pictures/AG_wolf_scene_war.dds"
+    }
+}

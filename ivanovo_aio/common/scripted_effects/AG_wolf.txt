@@ -1,0 +1,35 @@
+# Unique local designs, in reserve. The air designer and legacy equipment use different types.
+AG_wolf_air_reserves = {
+    if = {
+        limit = { has_dlc = "By Blood Alone" }
+        set_technology = {
+            aircraft_construction = 1 iw_small_airframe = 1 basic_small_airframe = 1
+            aa_lmg = 1 early_bombs = 1 engines_1 = 1 engines_2 = 1
+        }
+        create_equipment_variant = {
+            name = "AG-9"
+            type = small_plane_airframe_1
+            modules = {
+                fixed_main_weapon_slot = light_mg_4x
+                fixed_auxiliary_weapon_slot_1 = light_mg_4x
+                engine_type_slot = engine_2_1x
+            }
+        }
+        create_equipment_variant = {
+            name = "AG-11"
+            type = small_plane_cas_airframe_1
+            modules = {
+                fixed_main_weapon_slot = bomb_locks
+                fixed_auxiliary_weapon_slot_1 = light_mg_2x
+                engine_type_slot = engine_2_1x
+            }
+        }
+        add_equipment_to_stockpile = { type = small_plane_airframe_1 amount = 400 producer = AUR variant_name = "AG-9" }
+        add_equipment_to_stockpile = { type = small_plane_cas_airframe_1 amount = 200 producer = AUR variant_name = "AG-11" }
+    }
+    else = {
+        set_technology = { early_fighter = 1 fighter1 = 1 CAS1 = 1 }
+        add_equipment_to_stockpile = { type = fighter_equipment_1 amount = 400 producer = AUR }
+        add_equipment_to_stockpile = { type = CAS_equipment_1 amount = 200 producer = AUR }
+    }
+}

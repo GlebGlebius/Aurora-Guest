@@ -1,0 +1,106 @@
+division_template = {
+    name = "Охрана по подписке"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        infantry = { x = 2 y = 0 }
+        infantry = { x = 2 y = 1 }
+        infantry = { x = 2 y = 2 }
+        artillery_brigade = { x = 3 y = 0 }
+    }
+    support = {
+        artillery = { x = 0 y = 0 }
+        engineer = { x = 0 y = 1 }
+    }
+}
+
+units = {
+    division = {
+        name = "1-я дивизия «Охрана по подписке»"
+        location = 6269
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "2-я дивизия «Охрана по подписке»"
+        location = 6247
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "3-я дивизия «Охрана по подписке»"
+        location = 9267
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "4-я дивизия «Охрана по подписке»"
+        location = 9257
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "5-я дивизия «Охрана по подписке»"
+        location = 6135
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "6-я дивизия «Охрана по подписке»"
+        location = 6215
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "7-я дивизия «Охрана по подписке»"
+        location = 6269
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "8-я дивизия «Охрана по подписке»"
+        location = 6247
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "9-я дивизия «Охрана по подписке»"
+        location = 9267
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "10-я дивизия «Охрана по подписке»"
+        location = 9257
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "11-я дивизия «Охрана по подписке»"
+        location = 6135
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "12-я дивизия «Охрана по подписке»"
+        location = 6215
+        division_template = "Охрана по подписке"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+}
