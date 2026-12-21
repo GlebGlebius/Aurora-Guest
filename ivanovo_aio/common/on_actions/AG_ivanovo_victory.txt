@@ -2,6 +2,38 @@ on_actions = {
     on_daily_AUR = {
         effect = {
             if = {
+                limit = { has_country_flag = AG_bridge_loaded NOT = { has_country_flag = AG_government_updated } }
+                if = {
+                    limit = { has_country_flag = AG_seated_pilot has_country_leader = { character = AUR_cyberfox ruling_only = yes } }
+                    AG_government_pilot = yes
+                    set_country_flag = AG_choice_final
+                }
+                if = {
+                    limit = { has_country_flag = AG_seated_peace has_country_leader = { character = AUR_kreinch ruling_only = yes } }
+                    AG_government_peace = yes
+                    set_country_flag = AG_choice_final
+                }
+                if = {
+                    limit = { has_country_flag = AG_seated_hop has_country_leader = { character = AUR_vladvll ruling_only = yes } }
+                    AG_government_hop = yes
+                    set_country_flag = AG_choice_final
+                }
+                if = {
+                    limit = { has_country_flag = AG_seated_freedom has_country_leader = { character = AUR_gleb ruling_only = yes } }
+                    AG_government_freedom = yes
+                    set_country_flag = AG_choice_final
+                }
+                if = {
+                    limit = { has_country_flag = AG_seated_bite has_country_leader = { character = AUR_wol4ok ruling_only = yes } }
+                    AG_government_bite = yes
+                    set_country_flag = AG_choice_final
+                }
+                if = { limit = { has_completed_focus = AUR_coup } set_country_flag = AG_coup_result }
+                if = { limit = { has_completed_focus = AUR_dialogue } set_country_flag = AG_dialogue_result }
+                set_country_flag = AG_government_updated
+                mark_focus_tree_layout_dirty = yes
+            }
+            if = {
                 limit = { owns_state = 253 NOT = { has_country_flag = AG_ivanovo_settled } }
                 AG_integrate_ivanovo = yes
             }

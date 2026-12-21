@@ -1,0 +1,42 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_ideology_AG_technocracy"
+        texturefile = "gfx/interface/ideologies/ag_technocratic.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_ag_technocratic_group"
+        texturefile = "gfx/interface/ideologies/ag_technocratic.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_AG_true_neutral"
+        texturefile = "gfx/interface/ideologies/ag_nonaligned.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_ag_nonaligned_group"
+        texturefile = "gfx/interface/ideologies/ag_nonaligned.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_AG_anarcho_communism"
+        texturefile = "gfx/interface/ideologies/ag_communes.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_ag_communes_group"
+        texturefile = "gfx/interface/ideologies/ag_communes.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_AG_pacifism"
+        texturefile = "gfx/interface/ideologies/ag_peace_democracy.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_ag_peace_democracy_group"
+        texturefile = "gfx/interface/ideologies/ag_peace_democracy.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_AG_anarcho_capitalism"
+        texturefile = "gfx/interface/ideologies/ag_free_market.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_ag_free_market_group"
+        texturefile = "gfx/interface/ideologies/ag_free_market.dds"
+    }
+}

@@ -316,6 +316,21 @@ country_event = {
     trigger = { tag = AUR }
     option = {
         name = ag_bridge.111.a
+        hidden_effect = { country_event = { id = ag_bridge.112 } }
+    }
+}
+
+# AUR_hop
+country_event = {
+    id = ag_bridge.112
+    title = ag_bridge.112.t
+    desc = ag_bridge.112.d
+    picture = GFX_AG_page_debate
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.112.a
     }
 }
 

@@ -118,6 +118,8 @@ focus_tree = {
         x = 6
         y = 6
         cost = 2
+        allow_branch = { NOT = { has_country_flag = AG_dialogue_result } }
+        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result } }
         prerequisite = { focus = AUR_argument }
         mutually_exclusive = { focus = AUR_dialogue }
         search_filters = { FOCUS_FILTER_POLITICAL }
@@ -126,6 +128,7 @@ focus_tree = {
             custom_effect_tooltip = AG_election_tt
             hidden_effect = { AG_seat_election = yes }
             add_political_power = 80
+            hidden_effect = { set_country_flag = AG_coup_result mark_focus_tree_layout_dirty = yes }
             country_event = { id = ag_bridge.70 }
         }
     }
@@ -136,6 +139,8 @@ focus_tree = {
         x = 15
         y = 6
         cost = 2
+        allow_branch = { NOT = { has_country_flag = AG_coup_result } }
+        offset = { x = -6 y = 0 trigger = { has_country_flag = AG_dialogue_result } }
         prerequisite = { focus = AUR_argument }
         mutually_exclusive = { focus = AUR_coup }
         search_filters = { FOCUS_FILTER_POLITICAL }
@@ -143,6 +148,7 @@ focus_tree = {
         completion_reward = {
             add_ideas = AG_course_dialogue
             add_political_power = 45
+            hidden_effect = { set_country_flag = AG_dialogue_result mark_focus_tree_layout_dirty = yes }
             country_event = { id = ag_bridge.80 }
         }
     }
@@ -153,6 +159,9 @@ focus_tree = {
         x = 0
         y = 8
         cost = 1
+        allow_branch = { NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_pilot } }
+        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
+        offset = { x = 9 y = 0 trigger = { has_country_flag = AG_choice_final } }
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_peace focus = AUR_hop focus = AUR_freedom focus = AUR_bite }
         available = { has_country_flag = AG_seated_election }
@@ -163,6 +172,7 @@ focus_tree = {
             hidden_effect = { AG_seat_pilot = yes }
             add_ideas = AG_course_pilot
             add_political_power = 35
+            hidden_effect = { mark_focus_tree_layout_dirty = yes }
             country_event = { id = ag_bridge.90 }
         }
     }
@@ -173,6 +183,9 @@ focus_tree = {
         x = 3
         y = 8
         cost = 1
+        allow_branch = { NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_peace } }
+        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
+        offset = { x = 6 y = 0 trigger = { has_country_flag = AG_choice_final } }
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_pilot focus = AUR_hop focus = AUR_freedom focus = AUR_bite }
         available = { has_country_flag = AG_seated_election }
@@ -183,6 +196,7 @@ focus_tree = {
             hidden_effect = { AG_seat_peace = yes }
             add_ideas = AG_course_peace
             add_political_power = 35
+            hidden_effect = { mark_focus_tree_layout_dirty = yes }
             country_event = { id = ag_bridge.100 }
         }
     }
@@ -193,6 +207,9 @@ focus_tree = {
         x = 6
         y = 8
         cost = 1
+        allow_branch = { NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_hop } }
+        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
+        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_choice_final } }
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_freedom focus = AUR_bite }
         available = { has_country_flag = AG_seated_election }
@@ -203,6 +220,7 @@ focus_tree = {
             hidden_effect = { AG_seat_hop = yes }
             add_ideas = AG_course_hop
             add_political_power = 35
+            hidden_effect = { mark_focus_tree_layout_dirty = yes }
             country_event = { id = ag_bridge.110 }
         }
     }
@@ -213,6 +231,8 @@ focus_tree = {
         x = 9
         y = 8
         cost = 1
+        allow_branch = { NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_freedom } }
+        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_hop focus = AUR_bite }
         available = { has_country_flag = AG_seated_election }
@@ -223,6 +243,7 @@ focus_tree = {
             hidden_effect = { AG_seat_freedom = yes }
             add_ideas = AG_course_freedom
             add_political_power = 35
+            hidden_effect = { mark_focus_tree_layout_dirty = yes }
             country_event = { id = ag_bridge.120 }
         }
     }
@@ -233,6 +254,9 @@ focus_tree = {
         x = 12
         y = 8
         cost = 1
+        allow_branch = { NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_bite } }
+        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
+        offset = { x = -3 y = 0 trigger = { has_country_flag = AG_choice_final } }
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_hop focus = AUR_freedom }
         available = { has_country_flag = AG_seated_election }
@@ -243,6 +267,7 @@ focus_tree = {
             hidden_effect = { AG_seat_bite = yes }
             add_ideas = AG_course_bite
             add_political_power = 35
+            hidden_effect = { mark_focus_tree_layout_dirty = yes }
             country_event = { id = ag_bridge.130 }
         }
     }
@@ -253,6 +278,8 @@ focus_tree = {
         x = 14
         y = 8
         cost = 3
+        allow_branch = { NOT = { has_country_flag = AG_coup_result } }
+        offset = { x = -7 y = 0 trigger = { has_country_flag = AG_dialogue_result } }
         prerequisite = { focus = AUR_dialogue }
         search_filters = { FOCUS_FILTER_RESEARCH }
         ai_will_do = { factor = 10 }
@@ -269,6 +296,8 @@ focus_tree = {
         x = 17
         y = 8
         cost = 2
+        allow_branch = { NOT = { has_country_flag = AG_coup_result } }
+        offset = { x = -6 y = 0 trigger = { has_country_flag = AG_dialogue_result } }
         prerequisite = { focus = AUR_dialogue }
         available = { custom_trigger_tooltip = { tooltip = AG_legion_locked always = no } }
         search_filters = { FOCUS_FILTER_POLITICAL }
