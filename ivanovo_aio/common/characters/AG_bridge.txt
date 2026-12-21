@@ -1,0 +1,26 @@
+characters = {
+    AUR_ballot = {
+        name = AUR_ballot
+        portraits = { civilian = { large = GFX_portrait_AUR_ballot } }
+    }
+    AUR_cyberfox = {
+        name = AUR_cyberfox
+        portraits = { civilian = { large = GFX_portrait_AUR_cyberfox } }
+    }
+    AUR_kreinch = {
+        name = AUR_kreinch
+        portraits = { civilian = { large = GFX_portrait_AUR_kreinch } }
+    }
+    AUR_vladvll = {
+        name = AUR_vladvll
+        portraits = { civilian = { large = GFX_portrait_AUR_vladvll } }
+    }
+    AUR_gleb = {
+        name = AUR_gleb
+        portraits = { civilian = { large = GFX_portrait_AUR_gleb } }
+    }
+    AUR_wol4ok = {
+        name = AUR_wol4ok
+        portraits = { civilian = { large = GFX_portrait_AUR_wol4ok } }
+    }
+}

@@ -1,0 +1,6 @@
+opinion_modifiers = {
+    AG_direct_line = {
+        value = 35
+        decay = 1
+    }
+}

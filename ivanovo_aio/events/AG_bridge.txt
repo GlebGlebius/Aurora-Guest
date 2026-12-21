@@ -1,0 +1,436 @@
+add_namespace = ag_bridge
+
+# AUR_government
+country_event = {
+    id = ag_bridge.10
+    title = ag_bridge.10.t
+    desc = ag_bridge.10.d
+    picture = GFX_AG_page_government
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.10.a
+        hidden_effect = { country_event = { id = ag_bridge.11 } }
+    }
+}
+
+# AUR_government
+country_event = {
+    id = ag_bridge.11
+    title = ag_bridge.11.t
+    desc = ag_bridge.11.d
+    picture = GFX_AG_page_show
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.11.a
+    }
+}
+
+# AUR_repair
+country_event = {
+    id = ag_bridge.20
+    title = ag_bridge.20.t
+    desc = ag_bridge.20.d
+    picture = GFX_AG_page_repair
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.20.a
+        hidden_effect = { country_event = { id = ag_bridge.21 } }
+    }
+}
+
+# AUR_repair
+country_event = {
+    id = ag_bridge.21
+    title = ag_bridge.21.t
+    desc = ag_bridge.21.d
+    picture = GFX_AG_page_repair
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.21.a
+    }
+}
+
+# AUR_contact
+country_event = {
+    id = ag_bridge.30
+    title = ag_bridge.30.t
+    desc = ag_bridge.30.d
+    picture = GFX_AG_page_contact
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.30.a
+        hidden_effect = { country_event = { id = ag_bridge.31 } }
+    }
+}
+
+# AUR_contact
+country_event = {
+    id = ag_bridge.31
+    title = ag_bridge.31.t
+    desc = ag_bridge.31.d
+    picture = GFX_AG_page_contact
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.31.a
+    }
+}
+
+# AUR_show
+country_event = {
+    id = ag_bridge.40
+    title = ag_bridge.40.t
+    desc = ag_bridge.40.d
+    picture = GFX_AG_page_show
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.40.a
+        hidden_effect = { country_event = { id = ag_bridge.41 } }
+    }
+}
+
+# AUR_show
+country_event = {
+    id = ag_bridge.41
+    title = ag_bridge.41.t
+    desc = ag_bridge.41.d
+    picture = GFX_AG_page_show
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.41.a
+    }
+}
+
+# AUR_debate
+country_event = {
+    id = ag_bridge.50
+    title = ag_bridge.50.t
+    desc = ag_bridge.50.d
+    picture = GFX_AG_page_debate
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.50.a
+        hidden_effect = { country_event = { id = ag_bridge.51 } }
+    }
+}
+
+# AUR_debate
+country_event = {
+    id = ag_bridge.51
+    title = ag_bridge.51.t
+    desc = ag_bridge.51.d
+    picture = GFX_AG_page_debate
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.51.a
+    }
+}
+
+# AUR_argument
+country_event = {
+    id = ag_bridge.60
+    title = ag_bridge.60.t
+    desc = ag_bridge.60.d
+    picture = GFX_AG_page_argument
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.60.a
+        hidden_effect = { country_event = { id = ag_bridge.61 } }
+    }
+}
+
+# AUR_argument
+country_event = {
+    id = ag_bridge.61
+    title = ag_bridge.61.t
+    desc = ag_bridge.61.d
+    picture = GFX_AG_page_argument
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.61.a
+    }
+}
+
+# AUR_coup
+country_event = {
+    id = ag_bridge.70
+    title = ag_bridge.70.t
+    desc = ag_bridge.70.d
+    picture = GFX_AG_page_coup
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.70.a
+        hidden_effect = { country_event = { id = ag_bridge.71 } }
+    }
+}
+
+# AUR_coup
+country_event = {
+    id = ag_bridge.71
+    title = ag_bridge.71.t
+    desc = ag_bridge.71.d
+    picture = GFX_AG_page_ballot
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.71.a
+    }
+}
+
+# AUR_dialogue
+country_event = {
+    id = ag_bridge.80
+    title = ag_bridge.80.t
+    desc = ag_bridge.80.d
+    picture = GFX_AG_page_dialogue
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.80.a
+        hidden_effect = { country_event = { id = ag_bridge.81 } }
+    }
+}
+
+# AUR_dialogue
+country_event = {
+    id = ag_bridge.81
+    title = ag_bridge.81.t
+    desc = ag_bridge.81.d
+    picture = GFX_AG_page_dialogue
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.81.a
+    }
+}
+
+# AUR_pilot
+country_event = {
+    id = ag_bridge.90
+    title = ag_bridge.90.t
+    desc = ag_bridge.90.d
+    picture = GFX_AG_page_ballot
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.90.a
+        hidden_effect = { country_event = { id = ag_bridge.91 } }
+    }
+}
+
+# AUR_pilot
+country_event = {
+    id = ag_bridge.91
+    title = ag_bridge.91.t
+    desc = ag_bridge.91.d
+    picture = GFX_AG_page_repair
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.91.a
+    }
+}
+
+# AUR_peace
+country_event = {
+    id = ag_bridge.100
+    title = ag_bridge.100.t
+    desc = ag_bridge.100.d
+    picture = GFX_AG_page_ballot
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.100.a
+        hidden_effect = { country_event = { id = ag_bridge.101 } }
+    }
+}
+
+# AUR_peace
+country_event = {
+    id = ag_bridge.101
+    title = ag_bridge.101.t
+    desc = ag_bridge.101.d
+    picture = GFX_AG_page_contact
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.101.a
+    }
+}
+
+# AUR_hop
+country_event = {
+    id = ag_bridge.110
+    title = ag_bridge.110.t
+    desc = ag_bridge.110.d
+    picture = GFX_AG_page_ballot
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.110.a
+        hidden_effect = { country_event = { id = ag_bridge.111 } }
+    }
+}
+
+# AUR_hop
+country_event = {
+    id = ag_bridge.111
+    title = ag_bridge.111.t
+    desc = ag_bridge.111.d
+    picture = GFX_AG_page_government
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.111.a
+    }
+}
+
+# AUR_freedom
+country_event = {
+    id = ag_bridge.120
+    title = ag_bridge.120.t
+    desc = ag_bridge.120.d
+    picture = GFX_AG_page_ballot
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.120.a
+        hidden_effect = { country_event = { id = ag_bridge.121 } }
+    }
+}
+
+# AUR_freedom
+country_event = {
+    id = ag_bridge.121
+    title = ag_bridge.121.t
+    desc = ag_bridge.121.d
+    picture = GFX_AG_page_debate
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.121.a
+    }
+}
+
+# AUR_bite
+country_event = {
+    id = ag_bridge.130
+    title = ag_bridge.130.t
+    desc = ag_bridge.130.d
+    picture = GFX_AG_page_ballot
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.130.a
+        hidden_effect = { country_event = { id = ag_bridge.131 } }
+    }
+}
+
+# AUR_bite
+country_event = {
+    id = ag_bridge.131
+    title = ag_bridge.131.t
+    desc = ag_bridge.131.d
+    picture = GFX_AG_page_show
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.131.a
+    }
+}
+
+# AUR_horizons
+country_event = {
+    id = ag_bridge.140
+    title = ag_bridge.140.t
+    desc = ag_bridge.140.d
+    picture = GFX_AG_page_horizons
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.140.a
+        hidden_effect = { country_event = { id = ag_bridge.141 } }
+    }
+}
+
+# AUR_horizons
+country_event = {
+    id = ag_bridge.141
+    title = ag_bridge.141.t
+    desc = ag_bridge.141.d
+    picture = GFX_AG_page_horizons
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.141.a
+    }
+}
+
+# AUR_legion
+country_event = {
+    id = ag_bridge.150
+    title = ag_bridge.150.t
+    desc = ag_bridge.150.d
+    picture = GFX_AG_page_horizons
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.150.a
+        hidden_effect = { country_event = { id = ag_bridge.151 } }
+    }
+}
+
+# AUR_legion
+country_event = {
+    id = ag_bridge.151
+    title = ag_bridge.151.t
+    desc = ag_bridge.151.d
+    picture = GFX_AG_page_argument
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_bridge.151.a
+    }
+}

@@ -1,0 +1,283 @@
+focus_tree = {
+    id = AG_aurora_bridge
+    country = {
+        factor = 0
+        modifier = { add = 1000 tag = AUR }
+    }
+    default = no
+    reset_on_civilwar = no
+    initial_show_position = { focus = AUR_government }
+    continuous_focus_position = { x = 70 y = 1380 }
+
+    focus = {
+        id = AUR_government
+        icon = GFX_AG_bridge_government
+        x = 9
+        y = 0
+        cost = 2
+        available = { NOT = { country_exists = AIO } owns_state = 253 owns_state = 1082 owns_state = 1083 owns_state = 1084 owns_state = 1085 }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_political_power = 75
+            add_stability = 0.05
+            country_event = { id = ag_bridge.10 }
+        }
+    }
+
+    focus = {
+        id = AUR_repair
+        icon = GFX_AG_bridge_repair
+        x = 9
+        y = 1
+        cost = 3
+        prerequisite = { focus = AUR_government }
+        available = { owns_state = 253 controls_state = 253 }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            253 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+            }
+            add_tech_bonus = { name = AG_workshop_bonus bonus = 0.5 uses = 1 category = industry }
+            country_event = { id = ag_bridge.20 }
+        }
+    }
+
+    focus = {
+        id = AUR_contact
+        icon = GFX_AG_bridge_contact
+        x = 9
+        y = 2
+        cost = 2
+        prerequisite = { focus = AUR_repair }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_political_power = 35
+            if = {
+                limit = { country_exists = SOV }
+                add_opinion_modifier = { target = SOV modifier = AG_direct_line }
+                SOV = { add_opinion_modifier = { target = AUR modifier = AG_direct_line } }
+            }
+            country_event = { id = ag_bridge.30 }
+        }
+    }
+
+    focus = {
+        id = AUR_show
+        icon = GFX_AG_bridge_show
+        x = 9
+        y = 3
+        cost = 2
+        prerequisite = { focus = AUR_contact }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_ideas = AG_course_show
+            country_event = { id = ag_bridge.40 }
+        }
+    }
+
+    focus = {
+        id = AUR_debate
+        icon = GFX_AG_bridge_debate
+        x = 9
+        y = 4
+        cost = 2
+        prerequisite = { focus = AUR_show }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_political_power = 50
+            add_stability = 0.02
+            country_event = { id = ag_bridge.50 }
+        }
+    }
+
+    focus = {
+        id = AUR_argument
+        icon = GFX_AG_bridge_argument
+        x = 9
+        y = 5
+        cost = 2
+        prerequisite = { focus = AUR_debate }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            army_experience = 15
+            add_political_power = 40
+            country_event = { id = ag_bridge.60 }
+        }
+    }
+
+    focus = {
+        id = AUR_coup
+        icon = GFX_AG_bridge_coup
+        x = 6
+        y = 6
+        cost = 2
+        prerequisite = { focus = AUR_argument }
+        mutually_exclusive = { focus = AUR_dialogue }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            custom_effect_tooltip = AG_election_tt
+            hidden_effect = { AG_seat_election = yes }
+            add_political_power = 80
+            country_event = { id = ag_bridge.70 }
+        }
+    }
+
+    focus = {
+        id = AUR_dialogue
+        icon = GFX_AG_bridge_dialogue
+        x = 15
+        y = 6
+        cost = 2
+        prerequisite = { focus = AUR_argument }
+        mutually_exclusive = { focus = AUR_coup }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_ideas = AG_course_dialogue
+            add_political_power = 45
+            country_event = { id = ag_bridge.80 }
+        }
+    }
+
+    focus = {
+        id = AUR_pilot
+        icon = GFX_AG_bridge_pilot
+        x = 0
+        y = 8
+        cost = 1
+        prerequisite = { focus = AUR_coup }
+        mutually_exclusive = { focus = AUR_peace focus = AUR_hop focus = AUR_freedom focus = AUR_bite }
+        available = { has_country_flag = AG_seated_election }
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            custom_effect_tooltip = AG_pilot_tt
+            hidden_effect = { AG_seat_pilot = yes }
+            add_ideas = AG_course_pilot
+            add_political_power = 35
+            country_event = { id = ag_bridge.90 }
+        }
+    }
+
+    focus = {
+        id = AUR_peace
+        icon = GFX_AG_bridge_peace
+        x = 3
+        y = 8
+        cost = 1
+        prerequisite = { focus = AUR_coup }
+        mutually_exclusive = { focus = AUR_pilot focus = AUR_hop focus = AUR_freedom focus = AUR_bite }
+        available = { has_country_flag = AG_seated_election }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            custom_effect_tooltip = AG_peace_tt
+            hidden_effect = { AG_seat_peace = yes }
+            add_ideas = AG_course_peace
+            add_political_power = 35
+            country_event = { id = ag_bridge.100 }
+        }
+    }
+
+    focus = {
+        id = AUR_hop
+        icon = GFX_AG_bridge_hop
+        x = 6
+        y = 8
+        cost = 1
+        prerequisite = { focus = AUR_coup }
+        mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_freedom focus = AUR_bite }
+        available = { has_country_flag = AG_seated_election }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            custom_effect_tooltip = AG_hop_tt
+            hidden_effect = { AG_seat_hop = yes }
+            add_ideas = AG_course_hop
+            add_political_power = 35
+            country_event = { id = ag_bridge.110 }
+        }
+    }
+
+    focus = {
+        id = AUR_freedom
+        icon = GFX_AG_bridge_freedom
+        x = 9
+        y = 8
+        cost = 1
+        prerequisite = { focus = AUR_coup }
+        mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_hop focus = AUR_bite }
+        available = { has_country_flag = AG_seated_election }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            custom_effect_tooltip = AG_freedom_tt
+            hidden_effect = { AG_seat_freedom = yes }
+            add_ideas = AG_course_freedom
+            add_political_power = 35
+            country_event = { id = ag_bridge.120 }
+        }
+    }
+
+    focus = {
+        id = AUR_bite
+        icon = GFX_AG_bridge_bite
+        x = 12
+        y = 8
+        cost = 1
+        prerequisite = { focus = AUR_coup }
+        mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_hop focus = AUR_freedom }
+        available = { has_country_flag = AG_seated_election }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            custom_effect_tooltip = AG_bite_tt
+            hidden_effect = { AG_seat_bite = yes }
+            add_ideas = AG_course_bite
+            add_political_power = 35
+            country_event = { id = ag_bridge.130 }
+        }
+    }
+
+    focus = {
+        id = AUR_horizons
+        icon = GFX_AG_bridge_horizons
+        x = 14
+        y = 8
+        cost = 3
+        prerequisite = { focus = AUR_dialogue }
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_research_slot = 1
+            add_tech_bonus = { name = AG_horizons_bonus bonus = 0.75 uses = 1 category = electronics }
+            country_event = { id = ag_bridge.140 }
+        }
+    }
+
+    focus = {
+        id = AUR_legion
+        icon = GFX_AG_bridge_legion
+        x = 17
+        y = 8
+        cost = 2
+        prerequisite = { focus = AUR_dialogue }
+        available = { custom_trigger_tooltip = { tooltip = AG_legion_locked always = no } }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            army_experience = 10
+            add_war_support = 0.03
+            country_event = { id = ag_bridge.150 }
+        }
+    }
+
+}

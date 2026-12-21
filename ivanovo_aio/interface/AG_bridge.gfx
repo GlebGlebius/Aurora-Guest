@@ -1,0 +1,432 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AG_bridge_government"
+        texturefile = "gfx/interface/goals/AG_bridge_government.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_government_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_government.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_government.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_repair"
+        texturefile = "gfx/interface/goals/AG_bridge_repair.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_repair_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_repair.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_repair.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_contact"
+        texturefile = "gfx/interface/goals/AG_bridge_contact.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_contact_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_contact.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_contact.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_show"
+        texturefile = "gfx/interface/goals/AG_bridge_show.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_show_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_show.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_show.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_debate"
+        texturefile = "gfx/interface/goals/AG_bridge_debate.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_debate_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_debate.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_debate.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_argument"
+        texturefile = "gfx/interface/goals/AG_bridge_argument.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_argument_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_argument.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_argument.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_coup"
+        texturefile = "gfx/interface/goals/AG_bridge_coup.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_coup_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_coup.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_coup.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_dialogue"
+        texturefile = "gfx/interface/goals/AG_bridge_dialogue.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_dialogue_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_dialogue.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_dialogue.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_pilot"
+        texturefile = "gfx/interface/goals/AG_bridge_pilot.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_pilot_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_pilot.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_pilot.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_peace"
+        texturefile = "gfx/interface/goals/AG_bridge_peace.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_peace_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_peace.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_peace.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_hop"
+        texturefile = "gfx/interface/goals/AG_bridge_hop.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_hop_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_hop.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_hop.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_freedom"
+        texturefile = "gfx/interface/goals/AG_bridge_freedom.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_freedom_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_freedom.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_freedom.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_bite"
+        texturefile = "gfx/interface/goals/AG_bridge_bite.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_bite_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_bite.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_bite.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_horizons"
+        texturefile = "gfx/interface/goals/AG_bridge_horizons.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_horizons_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_horizons.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_horizons.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_legion"
+        texturefile = "gfx/interface/goals/AG_bridge_legion.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_bridge_legion_shine"
+        texturefile = "gfx/interface/goals/AG_bridge_legion.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_bridge_legion.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_idea_AG_bridge_show"
+        texturefile = "gfx/interface/ideas/AG_course_show.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_bridge_pilot"
+        texturefile = "gfx/interface/ideas/AG_course_pilot.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_bridge_peace"
+        texturefile = "gfx/interface/ideas/AG_course_peace.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_bridge_hop"
+        texturefile = "gfx/interface/ideas/AG_course_hop.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_bridge_freedom"
+        texturefile = "gfx/interface/ideas/AG_course_freedom.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_bridge_bite"
+        texturefile = "gfx/interface/ideas/AG_course_bite.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AG_bridge_dialogue"
+        texturefile = "gfx/interface/ideas/AG_course_dialogue.dds"
+    }
+    spriteType = {
+        name = "GFX_portrait_AUR_ballot"
+        texturefile = "gfx/leaders/AUR/Portrait_AUR_ballot.dds"
+    }
+    spriteType = {
+        name = "GFX_portrait_AUR_cyberfox"
+        texturefile = "gfx/leaders/AUR/Portrait_AUR_cyberfox.dds"
+    }
+    spriteType = {
+        name = "GFX_portrait_AUR_kreinch"
+        texturefile = "gfx/leaders/AUR/Portrait_AUR_kreinch.dds"
+    }
+    spriteType = {
+        name = "GFX_portrait_AUR_vladvll"
+        texturefile = "gfx/leaders/AUR/Portrait_AUR_vladvll.dds"
+    }
+    spriteType = {
+        name = "GFX_portrait_AUR_gleb"
+        texturefile = "gfx/leaders/AUR/Portrait_AUR_gleb.dds"
+    }
+    spriteType = {
+        name = "GFX_portrait_AUR_wol4ok"
+        texturefile = "gfx/leaders/AUR/Portrait_AUR_wol4ok.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_page_government"
+        texturefile = "gfx/event_pictures/AG_page_government.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_page_repair"
+        texturefile = "gfx/event_pictures/AG_page_repair.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_page_contact"
+        texturefile = "gfx/event_pictures/AG_page_contact.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_page_show"
+        texturefile = "gfx/event_pictures/AG_page_show.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_page_debate"
+        texturefile = "gfx/event_pictures/AG_page_debate.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_page_argument"
+        texturefile = "gfx/event_pictures/AG_page_argument.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_page_coup"
+        texturefile = "gfx/event_pictures/AG_page_coup.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_page_dialogue"
+        texturefile = "gfx/event_pictures/AG_page_dialogue.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_page_ballot"
+        texturefile = "gfx/event_pictures/AG_page_ballot.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_page_horizons"
+        texturefile = "gfx/event_pictures/AG_page_horizons.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wire_1"
+        texturefile = "gfx/event_pictures/AG_wire_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_wire_2"
+        texturefile = "gfx/event_pictures/AG_wire_2.dds"
+    }
+}

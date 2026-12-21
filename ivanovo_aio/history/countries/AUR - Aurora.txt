@@ -18,3 +18,11 @@ set_technology = {
     electronic_mechanical_engineering = 1
     radio = 1
 }
+
+# Crew and election commission. The political role is granted only upon election.
+recruit_character = AUR_ballot
+recruit_character = AUR_cyberfox
+recruit_character = AUR_kreinch
+recruit_character = AUR_vladvll
+recruit_character = AUR_gleb
+recruit_character = AUR_wol4ok

@@ -1,0 +1,46 @@
+ideas = {
+    country = {
+        AG_course_show = {
+            picture = AG_bridge_show
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = 0.05 consumer_goods_factor = -0.04 }
+        }
+        AG_course_pilot = {
+            picture = AG_bridge_pilot
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { research_speed_factor = 0.08 production_factory_efficiency_gain_factor = 0.08 }
+        }
+        AG_course_peace = {
+            picture = AG_bridge_peace
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = 0.08 political_power_gain = 0.15 }
+        }
+        AG_course_hop = {
+            picture = AG_bridge_hop
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = 0.10 production_factory_max_efficiency_factor = 0.05 }
+        }
+        AG_course_freedom = {
+            picture = AG_bridge_freedom
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { production_speed_industrial_complex_factor = 0.15 stability_factor = 0.06 }
+        }
+        AG_course_bite = {
+            picture = AG_bridge_bite
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { production_speed_buildings_factor = 0.10 consumer_goods_factor = -0.08 }
+        }
+        AG_course_dialogue = {
+            picture = AG_bridge_dialogue
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { political_power_gain = 0.12 stability_factor = 0.05 army_org_factor = 0.03 }
+        }
+    }
+}
