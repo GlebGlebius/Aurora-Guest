@@ -1,3 +1,17 @@
+# AUR scope. Use the engine's automatic annexation between the two combatants.
+AG_integrate_ivanovo = {
+    add_state_core = 253
+    add_state_core = 1082
+    add_state_core = 1083
+    add_state_core = 1084
+    add_state_core = 1085
+    if = {
+        limit = { has_war_with = AIO AIO = { has_country_flag = AG_first_contact } }
+        add_civil_war_target = AIO
+    }
+    set_country_flag = AG_ivanovo_settled
+}
+
 # Called in AIO scope as soon as the landing window opens, before either answer.
 AG_land_in_ivanovo = {
     set_country_flag = AG_first_contact
@@ -26,5 +40,6 @@ AG_land_in_ivanovo = {
         add_timed_idea = { idea = AG_field_barriers days = 90 }
         add_timed_idea = { idea = AG_flight_network days = 60 }
         declare_war_on = { target = AIO type = annex_everything }
+        AG_integrate_ivanovo = yes
     }
 }
