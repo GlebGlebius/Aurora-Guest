@@ -11,12 +11,13 @@ country_event = {
     trigger = { tag = AIO }
 
     immediate = {
-        set_country_flag = AG_signal_received
-        country_event = { id = aurora_guest.2 days = 7 }
+        hidden_effect = {
+            set_country_flag = AG_signal_received
+            country_event = { id = aurora_guest.2 days = 7 }
+        }
     }
     option = {
         name = aurora_guest.1.a
-        custom_effect_tooltip = AG_signal_tt
     }
 }
 
@@ -35,7 +36,7 @@ country_event = {
         NOT = { has_country_flag = AG_first_contact }
         NOT = { country_exists = AUR }
     }
-    immediate = { AG_land_in_ivanovo = yes }
+    immediate = { hidden_effect = { AG_land_in_ivanovo = yes } }
 
     option = {
         name = aurora_guest.2.a

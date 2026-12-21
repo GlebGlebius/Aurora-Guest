@@ -1,0 +1,10 @@
+AG_vlad_desk = {
+    icon = generic_political_actions
+    allowed = { original_tag = AUR }
+    visible_when_empty = no
+    visible = {
+        has_country_flag = AG_seated_hop
+        has_government = ag_communes
+        has_country_leader = { character = AUR_vladvll ruling_only = yes }
+    }
+}
