@@ -1,0 +1,115 @@
+add_namespace = ag_wolf
+
+country_event = {
+    id = ag_wolf.1
+    title = ag_wolf.1.t
+    desc = ag_wolf.1.d
+    picture = GFX_AG_wolf_scene_auction
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_wolf.1.a
+    }
+}
+
+country_event = {
+    id = ag_wolf.2
+    title = ag_wolf.2.t
+    desc = ag_wolf.2.d
+    picture = GFX_AG_page_show
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_wolf.2.a
+        custom_effect_tooltip = AG_wolf_dice_tt
+        hidden_effect = {
+            random_list = {
+                70 = { country_event = { id = ag_wolf.3 } }
+                30 = { country_event = { id = ag_wolf.4 } }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = ag_wolf.3
+    title = ag_wolf.3.t
+    desc = ag_wolf.3.d
+    picture = GFX_AG_wolf_scene_win
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_wolf.3.a
+        add_stability = 0.10
+    }
+}
+
+country_event = {
+    id = ag_wolf.4
+    title = ag_wolf.4.t
+    desc = ag_wolf.4.d
+    picture = GFX_AG_wolf_scene_loss
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_wolf.4.a
+        add_stability = -0.05
+        add_political_power = -50
+    }
+}
+
+country_event = {
+    id = ag_wolf.5
+    title = ag_wolf.5.t
+    desc = ag_wolf.5.d
+    picture = GFX_AG_wolf_scene_gif
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_wolf.5.a
+    }
+}
+
+country_event = {
+    id = ag_wolf.6
+    title = ag_wolf.6.t
+    desc = ag_wolf.6.d
+    picture = GFX_AG_wolf_scene_air
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_wolf.6.a
+    }
+}
+
+country_event = {
+    id = ag_wolf.7
+    title = ag_wolf.7.t
+    desc = ag_wolf.7.d
+    picture = GFX_AG_page_contact
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_wolf.7.a
+    }
+}
+
+country_event = {
+    id = ag_wolf.8
+    title = ag_wolf.8.t
+    desc = ag_wolf.8.d
+    picture = GFX_AG_wolf_scene_war
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    option = {
+        name = ag_wolf.8.a
+    }
+}

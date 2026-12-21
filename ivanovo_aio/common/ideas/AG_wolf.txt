@@ -1,0 +1,46 @@
+ideas = {
+    country = {
+        AG_wolf_auction = {
+            picture = AG_wolf_auction
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = {
+                industrial_capacity_factory = 0.20
+                consumer_goods_factor = -0.10
+                production_factory_efficiency_gain_factor = 0.20
+            }
+        }
+        AG_wolf_gif = {
+            picture = AG_wolf_gif
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = {
+                research_speed_factor = 0.08
+                army_morale_factor = 0.20
+                planning_speed = 0.25
+            }
+        }
+        AG_wolf_policy = {
+            picture = AG_wolf_policy
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = {
+                army_org_factor = 0.20
+                army_defence_factor = 0.25
+                supply_consumption_factor = -0.40
+                land_reinforce_rate = 0.06
+            }
+        }
+        AG_wolf_war = {
+            picture = AG_wolf_war
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = {
+                army_attack_factor = 0.45
+                breakthrough_factor = 0.40
+                army_speed_factor = 0.20
+                air_superiority_efficiency = 0.20
+            }
+        }
+    }
+}
