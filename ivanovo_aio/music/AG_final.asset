@@ -1,0 +1,5 @@
+music = {
+    name = "AG_wol4ok_ending"
+    file = "AG_wol4ok_ending.ogg"
+    volume = 0.45
+}

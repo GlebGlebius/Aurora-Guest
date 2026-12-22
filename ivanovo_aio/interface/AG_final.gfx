@@ -1,0 +1,41 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AG_final_discount"
+        texturefile = "gfx/interface/goals/AG_final_discount.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_final_discount_shine"
+        texturefile = "gfx/interface/goals/AG_final_discount.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_final_discount.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_idea_AG_final_discount"
+        texturefile = "gfx/interface/ideas/AG_idea_discount.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_final_panel"
+        texturefile = "gfx/interface/AG_ending/AG_final_panel.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_passenger"
+        texturefile = "gfx/interface/AG_ending/AG_passenger.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_depart"
+        texturefile = "gfx/interface/AG_ending/AG_depart.dds"
+        noOfFrames = 3
+    }
+}

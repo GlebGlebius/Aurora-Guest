@@ -725,4 +725,31 @@ focus_tree = {
             hidden_effect = { AG_front_gliders = yes }
         }
     }
+
+    focus = {
+        id = AUR_final_discount
+        icon = GFX_AG_final_discount
+        x = 11
+        y = 16
+        cost = 1
+        allow_branch = {
+            has_country_flag = AG_seated_bite
+            NOT = { has_country_flag = AG_wol4ok_barred }
+            has_completed_focus = AUR_wolf_war
+        }
+        prerequisite = { focus = AUR_front_hannibal }
+        prerequisite = { focus = AUR_front_wings }
+        available = {
+            has_country_flag = AG_seated_bite
+            has_country_leader = { character = AUR_wol4ok ruling_only = yes }
+            has_war_with = SOV
+            SOV = { has_capitulated = no }
+        }
+        cancel_if_invalid = yes
+        ai_will_do = { factor = 20 }
+        completion_reward = {
+            custom_effect_tooltip = AG_final_discount_tt
+            hidden_effect = { country_event = { id = ag_final.1 } }
+        }
+    }
 }
