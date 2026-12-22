@@ -1,0 +1,4 @@
+opinion_modifiers = {
+    AG_block_aurora_trade = { value = -2000 min_trust = -2000 trade = yes }
+    AG_block_aurora_exports = { value = -2000 min_trust = -2000 trade = yes }
+}

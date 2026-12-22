@@ -1,0 +1,17 @@
+on_actions = {
+    on_daily_AUR = {
+        effect = {
+            if = {
+                limit = {
+                    has_country_flag = AG_ivanovo_settled
+                    NOT = { has_country_flag = AG_encirclement_applied }
+                }
+                AG_apply_encirclement = yes
+            }
+            if = {
+                limit = { has_idea = AG_surrounded_by_ussr }
+                AG_close_trade = yes
+            }
+        }
+    }
+}

@@ -1,0 +1,2 @@
+# Intentionally no 1939 scenario. The dated card in the menu is decorative.
+bookmarks = { }

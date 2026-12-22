@@ -1,0 +1,36 @@
+bookmarks = {
+    bookmark = {
+        name = "AG_1936_TITLE"
+        desc = "AG_1936_DESC"
+        date = 1936.1.1.12
+        picture = "GFX_select_date_1936"
+        default_country = "AIO"
+        default = yes
+        include_majors_in_minor_list = no
+        "AIO" = {
+            history = "AG_1936_AIO"
+            ideology = communism
+            version = base_game
+            ideas = { AG_experiment }
+            focuses = { AIO_mandate AIO_weaving AIO_radio }
+        }
+        effect = { randomize_weather = 22345 }
+    }
+    # Layout companion, clipped by the date grid.
+    bookmark = {
+        name = "AG_1936_TITLE"
+        desc = "AG_1936_DESC"
+        date = 1936.1.1.12
+        picture = "GFX_select_date_1936"
+        default_country = "AIO"
+        include_majors_in_minor_list = no
+        "AIO" = {
+            history = "AG_1936_AIO"
+            ideology = communism
+            version = base_game
+            ideas = { AG_experiment }
+            focuses = { AIO_mandate AIO_weaving AIO_radio }
+        }
+        effect = { randomize_weather = 22345 }
+    }
+}

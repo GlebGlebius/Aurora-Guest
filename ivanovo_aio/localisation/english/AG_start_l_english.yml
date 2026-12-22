@@ -1,0 +1,10 @@
+﻿l_english:
+ AG_block_aurora_trade: "Surrounded by the USSR"
+ AG_block_aurora_exports: "Surrounded by the USSR"
+ AG_1936_TITLE: "The Ivanovo Experiment"
+ AG_1936_DESC: "On the first day of 1936 the direct line between Ivanovo and Moscow fell silent. The region now decides what to build, what to teach and where to spend its money. A final telegram from Moscow advised the province to rely on its own resources. At the university, a new radio receiver is nearly ready."
+ AG_1936_AIO: "Ivan Nosov has been entrusted with an unusual Soviet experiment in complete regional autonomy. Develop local workshops and help the university get its radio working. The first reply will come from an unexpected direction."
+ AG_1939_DATE: "§g14 August 1939§!"
+ AG_1939_LOCKED: "Not this time)"
+ AG_surrounded_by_ussr: "Surrounded by the USSR"
+ AG_surrounded_by_ussr_desc: "The northern checkpoint requires a Soviet pass. So does the southern one. After walking the whole border, Wol4ok refunded the tickets for his round-the-world tour.\n\n§RResource imports and exports, international market access, joining factions and sending volunteers are unavailable.§!"
