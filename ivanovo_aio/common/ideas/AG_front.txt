@@ -1,0 +1,68 @@
+ideas = {
+    country = {
+        AG_front_traps = {
+            picture = AG_front_traps
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            cancel = { NOT = { has_war_with = SOV } }
+            modifier = {
+                army_defence_factor = 0.15
+                max_dig_in = 4
+                dig_in_speed_factor = 0.40
+            }
+        }
+        AG_front_gas = {
+            picture = AG_front_gas
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            cancel = { NOT = { has_war_with = SOV } }
+            modifier = {
+                army_attack_factor = 0.12
+                breakthrough_factor = 0.10
+            }
+        }
+        AG_front_napalm = {
+            picture = AG_front_napalm
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            cancel = { NOT = { has_war_with = SOV } }
+            modifier = {
+                ground_attack_factor = 0.20
+                air_close_air_support_org_damage_factor = 0.25
+            }
+        }
+        AG_front_kamikaze = {
+            picture = AG_front_kamikaze
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            cancel = { NOT = { has_war_with = SOV } }
+            rule = { can_use_kamikaze_pilots = yes }
+            modifier = {
+                air_mission_efficiency = 0.15
+                naval_strike_attack_factor = 0.25
+            }
+        }
+        AG_front_hannibal = {
+            picture = AG_front_hannibal
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            cancel = { NOT = { has_war_with = SOV } }
+            modifier = {
+                supply_consumption_factor = -0.15
+                winter_attrition_factor = -0.40
+                army_morale_factor = 0.15
+            }
+        }
+        AG_front_wings = {
+            picture = AG_front_wings
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            cancel = { NOT = { has_war_with = SOV } }
+            modifier = {
+                air_cas_efficiency = 0.20
+                breakthrough_factor = 0.12
+                army_speed_factor = 0.10
+            }
+        }
+    }
+}

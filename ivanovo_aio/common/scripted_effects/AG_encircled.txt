@@ -17,8 +17,21 @@ AG_open_trade = {
 
 AG_apply_encirclement = {
     if = {
-        limit = { NOT = { has_idea = AG_surrounded_by_ussr } }
+        limit = {
+            NOT = { has_country_flag = AG_encirclement_applied }
+            NOT = { has_war_with = SOV }
+            NOT = { has_idea = AG_surrounded_by_ussr }
+        }
         add_ideas = AG_surrounded_by_ussr
         set_country_flag = AG_encirclement_applied
+    }
+}
+
+AG_end_encirclement = {
+    set_country_flag = AG_encirclement_applied
+    if = {
+        limit = { has_idea = AG_surrounded_by_ussr }
+        # The idea's on_remove clears both directions of the trade restrictions.
+        remove_ideas = AG_surrounded_by_ussr
     }
 }
