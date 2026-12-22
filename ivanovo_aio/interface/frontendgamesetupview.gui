@@ -133,6 +133,8 @@ guiTypes = {
 			position = { x = 17 y = 22 }
 			scale=0.75
 			clicksound = click_checkbox
+			pdx_tooltip = "AIO_ivan_nosov"
+			pdx_tooltip_delayed = "AIO_ivan_nosov_desc"
 		}
 
 		iconType = {
@@ -148,6 +150,8 @@ guiTypes = {
 			quadTextureSprite = "GFX_country_selection_entry"
 			position = { x=0 y =0 }
 			clicksound = click_checkbox
+			pdx_tooltip = "AIO_ivan_nosov"
+			pdx_tooltip_delayed = "AIO_ivan_nosov_desc"
 		}
 
 		iconType = {
@@ -898,6 +902,8 @@ guiTypes = {
 		
 		iconType = {
 			name = "minor_country_leader"
+			pdx_tooltip = "AIO_ivan_nosov"
+			pdx_tooltip_delayed = "AIO_ivan_nosov_desc"
 			quadTextureSprite ="GFX_leader_unknown"
 			position = { x = 289 y = 457 }
 			scale=0.696
@@ -906,6 +912,8 @@ guiTypes = {
 
 		iconType = {
 			name ="minor_portrait_overlay"
+			pdx_tooltip = "AIO_ivan_nosov"
+			pdx_tooltip_delayed = "AIO_ivan_nosov_desc"
 			spriteType = "GFX_minor_portrait_overlay"
 			position = { x= 280 y = 446 }
 		}

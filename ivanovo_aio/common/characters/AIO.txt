@@ -6,6 +6,7 @@ characters = {
         }
         country_leader = {
             ideology = stalinism
+            desc = AIO_ivan_nosov_desc
             expire = "1965.1.1.1"
             id = -1
         }
