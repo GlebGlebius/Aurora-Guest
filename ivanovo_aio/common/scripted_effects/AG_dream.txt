@@ -1,0 +1,13 @@
+# AIO scope. Start the 24-hour delay at actual annexation, after the surrender process.
+AG_queue_dream = {
+    if = {
+        limit = {
+            has_country_flag = AG_first_contact
+            NOT = { has_country_flag = AG_dream_pending }
+            country_exists = SOV
+            SOV = { is_ai = yes }
+        }
+        set_country_flag = AG_dream_pending
+        country_event = { id = ag_dream.2 days = 1 }
+    }
+}

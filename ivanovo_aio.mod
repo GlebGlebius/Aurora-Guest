@@ -1,4 +1,4 @@
-version="0.4.7 (Бета)"
+version="0.4.8 (Бета)"
 tags={
     "Alternative History"
     "Map"
