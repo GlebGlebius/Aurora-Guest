@@ -1,0 +1,54 @@
+add_namespace = ag_dream
+
+country_event = {
+    id = ag_dream.2
+    hidden = yes
+    is_triggered_only = yes
+    trigger = {
+        tag = AIO
+        has_country_flag = AG_dream_pending
+        has_capitulated = no
+        NOT = { country_exists = AUR }
+        owns_state = 253
+        country_exists = SOV
+        SOV = { is_ai = yes }
+        is_ai = no
+    }
+    immediate = {
+        SOV = {
+            country_event = { id = ag_dream.1 hours = 1 }
+            change_tag_from = ROOT
+        }
+    }
+}
+
+country_event = {
+    id = ag_dream.1
+    title = ag_dream.1.t
+    desc = ag_dream.1.d
+    picture = GFX_AG_event_signal
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV is_ai = no AIO = { has_country_flag = AG_dream_pending } }
+    immediate = {
+        hidden_effect = {
+            add_state_core = 253
+            add_state_core = 1082
+            add_state_core = 1083
+            add_state_core = 1084
+            add_state_core = 1085
+            annex_country = { target = AIO transfer_troops = yes }
+        }
+    }
+    option = {
+        name = ag_dream.1.a
+        hidden_effect = {
+            set_country_flag = AG_end_ivanovo_complete
+            if = {
+                limit = { is_ai = no }
+                set_country_flag = AG_end_ivanovo_screen
+                play_song = "AG_end_ivanovo_track"
+            }
+        }
+    }
+}

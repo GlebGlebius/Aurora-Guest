@@ -1,0 +1,15 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AG_end_ivanovo_panel"
+        texturefile = "gfx/interface/AG_end_ivanovo/AG_end_ivanovo_panel.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_end_ivanovo_passenger"
+        texturefile = "gfx/interface/AG_end_ivanovo/AG_end_ivanovo_passenger.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_end_ivanovo_depart"
+        texturefile = "gfx/interface/AG_end_ivanovo/AG_end_ivanovo_depart.dds"
+        noOfFrames = 3
+    }
+}
