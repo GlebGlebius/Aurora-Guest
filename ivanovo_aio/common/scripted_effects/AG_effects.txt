@@ -9,6 +9,7 @@ AG_integrate_ivanovo = {
         limit = { has_war_with = AIO AIO = { has_country_flag = AG_first_contact } }
         add_civil_war_target = AIO
     }
+    AG_apply_encirclement = yes
     set_country_flag = AG_ivanovo_settled
 }
 

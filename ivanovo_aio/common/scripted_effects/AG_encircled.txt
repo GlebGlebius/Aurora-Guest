@@ -1,0 +1,24 @@
+# Resource trade uses bilateral trade influence, distinct from arms market access.
+AG_close_trade = {
+    every_other_country = {
+        limit = { NOT = { has_opinion_modifier = AG_block_aurora_trade } }
+        add_opinion_modifier = { target = AUR modifier = AG_block_aurora_trade }
+        AUR = { add_opinion_modifier = { target = PREV modifier = AG_block_aurora_exports } }
+    }
+}
+
+AG_open_trade = {
+    every_other_country = {
+        limit = { has_opinion_modifier = AG_block_aurora_trade }
+        remove_opinion_modifier = { target = AUR modifier = AG_block_aurora_trade }
+        AUR = { remove_opinion_modifier = { target = PREV modifier = AG_block_aurora_exports } }
+    }
+}
+
+AG_apply_encirclement = {
+    if = {
+        limit = { NOT = { has_idea = AG_surrounded_by_ussr } }
+        add_ideas = AG_surrounded_by_ussr
+        set_country_flag = AG_encirclement_applied
+    }
+}
