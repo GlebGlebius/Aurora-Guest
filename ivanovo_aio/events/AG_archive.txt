@@ -1,0 +1,437 @@
+# Local, repeatable reading copies. No script is run from a source event.
+add_namespace = ag_read
+
+country_event = {
+    id = ag_read.1
+    title = aurora_guest.1.t
+    desc = aurora_guest.1.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = aurora_guest.1.a }
+}
+
+country_event = {
+    id = ag_read.2
+    title = aurora_guest.2.t
+    desc = aurora_guest.2.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = aurora_guest.2.a }
+    option = { name = aurora_guest.2.b }
+}
+
+country_event = {
+    id = ag_read.3
+    title = ag_wire.1.t
+    desc = ag_wire.1.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_wire.1.aur }
+    option = { name = ag_wire.1.sov }
+    option = { name = ag_wire.1.a }
+}
+
+country_event = {
+    id = ag_read.4
+    title = ag_wire.2.t
+    desc = ag_wire.2.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_wire.2.aur }
+    option = { name = ag_wire.2.sov }
+    option = { name = ag_wire.2.a }
+}
+
+country_event = {
+    id = ag_read.5
+    title = ag_bridge.10.t
+    desc = ag_bridge.10.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.10.a }
+}
+
+country_event = {
+    id = ag_read.6
+    title = ag_bridge.11.t
+    desc = ag_bridge.11.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.11.a }
+}
+
+country_event = {
+    id = ag_read.7
+    title = ag_bridge.20.t
+    desc = ag_bridge.20.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.20.a }
+}
+
+country_event = {
+    id = ag_read.8
+    title = ag_bridge.21.t
+    desc = ag_bridge.21.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.21.a }
+}
+
+country_event = {
+    id = ag_read.9
+    title = ag_bridge.30.t
+    desc = ag_bridge.30.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.30.a }
+}
+
+country_event = {
+    id = ag_read.10
+    title = ag_bridge.31.t
+    desc = ag_bridge.31.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.31.a }
+}
+
+country_event = {
+    id = ag_read.11
+    title = ag_bridge.40.t
+    desc = ag_bridge.40.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.40.a }
+}
+
+country_event = {
+    id = ag_read.12
+    title = ag_bridge.41.t
+    desc = ag_bridge.41.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.41.a }
+}
+
+country_event = {
+    id = ag_read.13
+    title = ag_bridge.50.t
+    desc = ag_bridge.50.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.50.a }
+}
+
+country_event = {
+    id = ag_read.14
+    title = ag_bridge.51.t
+    desc = ag_bridge.51.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.51.a }
+}
+
+country_event = {
+    id = ag_read.15
+    title = ag_bridge.60.t
+    desc = ag_bridge.60.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.60.a }
+}
+
+country_event = {
+    id = ag_read.16
+    title = ag_bridge.61.t
+    desc = ag_bridge.61.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.61.a }
+}
+
+country_event = {
+    id = ag_read.17
+    title = ag_bridge.70.t
+    desc = ag_bridge.70.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.70.a }
+}
+
+country_event = {
+    id = ag_read.18
+    title = ag_bridge.71.t
+    desc = ag_bridge.71.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.71.a }
+}
+
+country_event = {
+    id = ag_read.19
+    title = ag_bridge.90.t
+    desc = ag_bridge.90.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.90.a }
+}
+
+country_event = {
+    id = ag_read.20
+    title = ag_bridge.91.t
+    desc = ag_bridge.91.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.91.a }
+}
+
+country_event = {
+    id = ag_read.21
+    title = ag_bridge.100.t
+    desc = ag_bridge.100.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.100.a }
+}
+
+country_event = {
+    id = ag_read.22
+    title = ag_bridge.101.t
+    desc = ag_bridge.101.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.101.a }
+}
+
+country_event = {
+    id = ag_read.23
+    title = ag_bridge.110.t
+    desc = ag_bridge.110.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.110.a }
+}
+
+country_event = {
+    id = ag_read.24
+    title = ag_bridge.111.t
+    desc = ag_bridge.111.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.111.a }
+}
+
+country_event = {
+    id = ag_read.25
+    title = ag_bridge.112.t
+    desc = ag_bridge.112.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.112.a }
+}
+
+country_event = {
+    id = ag_read.26
+    title = ag_bridge.120.t
+    desc = ag_bridge.120.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.120.a }
+}
+
+country_event = {
+    id = ag_read.27
+    title = ag_bridge.121.t
+    desc = ag_bridge.121.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.121.a }
+}
+
+country_event = {
+    id = ag_read.28
+    title = ag_bridge.130.t
+    desc = ag_bridge.130.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.130.a }
+}
+
+country_event = {
+    id = ag_read.29
+    title = ag_bridge.131.t
+    desc = ag_bridge.131.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.131.a }
+}
+
+country_event = {
+    id = ag_read.30
+    title = ag_bridge.80.t
+    desc = ag_bridge.80.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.80.a }
+}
+
+country_event = {
+    id = ag_read.31
+    title = ag_bridge.81.t
+    desc = ag_bridge.81.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.81.a }
+}
+
+country_event = {
+    id = ag_read.32
+    title = ag_bridge.140.t
+    desc = ag_bridge.140.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.140.a }
+}
+
+country_event = {
+    id = ag_read.33
+    title = ag_bridge.141.t
+    desc = ag_bridge.141.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.141.a }
+}
+
+country_event = {
+    id = ag_read.34
+    title = ag_bridge.150.t
+    desc = ag_bridge.150.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.150.a }
+}
+
+country_event = {
+    id = ag_read.35
+    title = ag_bridge.151.t
+    desc = ag_bridge.151.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_bridge.151.a }
+}
+
+country_event = {
+    id = ag_read.36
+    title = ag_wolf.1.t
+    desc = ag_wolf.1.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_wolf.1.a }
+}
+
+country_event = {
+    id = ag_read.37
+    title = ag_wolf.2.t
+    desc = ag_wolf.2.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_wolf.2.a }
+}
+
+country_event = {
+    id = ag_read.38
+    title = ag_wolf.3.t
+    desc = ag_wolf.3.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_wolf.3.a }
+}
+
+country_event = {
+    id = ag_read.39
+    title = ag_wolf.4.t
+    desc = ag_wolf.4.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_wolf.4.a }
+}
+
+country_event = {
+    id = ag_read.40
+    title = ag_wolf.5.t
+    desc = ag_wolf.5.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_wolf.5.a }
+}
+
+country_event = {
+    id = ag_read.41
+    title = ag_wolf.6.t
+    desc = ag_wolf.6.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_wolf.6.a }
+}
+
+country_event = {
+    id = ag_read.42
+    title = ag_wolf.7.t
+    desc = ag_wolf.7.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_wolf.7.a }
+}
+
+country_event = {
+    id = ag_read.43
+    title = ag_wolf.8.t
+    desc = ag_wolf.8.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_wolf.8.a }
+}

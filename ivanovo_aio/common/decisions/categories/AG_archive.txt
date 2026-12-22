@@ -1,0 +1,7 @@
+AG_archive = {
+    icon = generic_propaganda
+    allowed = { original_tag = AUR }
+    visible = { tag = AUR is_ai = no }
+    visible_when_empty = no
+    priority = 1
+}

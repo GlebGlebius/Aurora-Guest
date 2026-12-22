@@ -1,0 +1,888 @@
+AG_archive = {
+
+    AG_archive_return = {
+        icon = generic_decision
+        priority = 150
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            OR = { has_country_flag = AG_archive_tab_arrival has_country_flag = AG_archive_tab_bridge has_country_flag = AG_archive_tab_vote has_country_flag = AG_archive_tab_talk has_country_flag = AG_archive_tab_wolf }
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                clr_country_flag = AG_archive_tab_arrival
+                clr_country_flag = AG_archive_tab_bridge
+                clr_country_flag = AG_archive_tab_vote
+                clr_country_flag = AG_archive_tab_talk
+                clr_country_flag = AG_archive_tab_wolf
+            }
+        }
+    }
+
+    AG_archive_open_arrival = {
+        icon = generic_research
+        priority = 130
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            NOT = { OR = { has_country_flag = AG_archive_tab_arrival has_country_flag = AG_archive_tab_bridge has_country_flag = AG_archive_tab_vote has_country_flag = AG_archive_tab_talk has_country_flag = AG_archive_tab_wolf } }
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AG_archive_tab_arrival
+            }
+        }
+    }
+
+    AG_archive_open_bridge = {
+        icon = generic_political_discourse
+        priority = 129
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            NOT = { OR = { has_country_flag = AG_archive_tab_arrival has_country_flag = AG_archive_tab_bridge has_country_flag = AG_archive_tab_vote has_country_flag = AG_archive_tab_talk has_country_flag = AG_archive_tab_wolf } }
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AG_archive_tab_bridge
+            }
+        }
+    }
+
+    AG_archive_open_vote = {
+        icon = generic_civil_support
+        priority = 128
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            NOT = { OR = { has_country_flag = AG_archive_tab_arrival has_country_flag = AG_archive_tab_bridge has_country_flag = AG_archive_tab_vote has_country_flag = AG_archive_tab_talk has_country_flag = AG_archive_tab_wolf } }
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AG_archive_tab_vote
+            }
+        }
+    }
+
+    AG_archive_open_talk = {
+        icon = generic_decision
+        priority = 127
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            NOT = { OR = { has_country_flag = AG_archive_tab_arrival has_country_flag = AG_archive_tab_bridge has_country_flag = AG_archive_tab_vote has_country_flag = AG_archive_tab_talk has_country_flag = AG_archive_tab_wolf } }
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AG_archive_tab_talk
+            }
+        }
+    }
+
+    AG_archive_open_wolf = {
+        icon = generic_army_support
+        priority = 126
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            NOT = { OR = { has_country_flag = AG_archive_tab_arrival has_country_flag = AG_archive_tab_bridge has_country_flag = AG_archive_tab_vote has_country_flag = AG_archive_tab_talk has_country_flag = AG_archive_tab_wolf } }
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AG_archive_tab_wolf
+            }
+        }
+    }
+
+    AG_archive_read_01 = {
+        icon = generic_research
+        priority = 99
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_arrival
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.1 }
+            }
+        }
+    }
+
+    AG_archive_read_02 = {
+        icon = generic_research
+        priority = 98
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_arrival
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.2 }
+            }
+        }
+    }
+
+    AG_archive_read_03 = {
+        icon = generic_research
+        priority = 97
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_arrival
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.3 }
+            }
+        }
+    }
+
+    AG_archive_read_04 = {
+        icon = generic_research
+        priority = 96
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_arrival
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.4 }
+            }
+        }
+    }
+
+    AG_archive_read_05 = {
+        icon = generic_political_discourse
+        priority = 95
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.5 }
+            }
+        }
+    }
+
+    AG_archive_read_06 = {
+        icon = generic_political_discourse
+        priority = 94
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.6 }
+            }
+        }
+    }
+
+    AG_archive_read_07 = {
+        icon = generic_political_discourse
+        priority = 93
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.7 }
+            }
+        }
+    }
+
+    AG_archive_read_08 = {
+        icon = generic_political_discourse
+        priority = 92
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.8 }
+            }
+        }
+    }
+
+    AG_archive_read_09 = {
+        icon = generic_political_discourse
+        priority = 91
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.9 }
+            }
+        }
+    }
+
+    AG_archive_read_10 = {
+        icon = generic_political_discourse
+        priority = 90
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.10 }
+            }
+        }
+    }
+
+    AG_archive_read_11 = {
+        icon = generic_political_discourse
+        priority = 89
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.11 }
+            }
+        }
+    }
+
+    AG_archive_read_12 = {
+        icon = generic_political_discourse
+        priority = 88
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.12 }
+            }
+        }
+    }
+
+    AG_archive_read_13 = {
+        icon = generic_political_discourse
+        priority = 87
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.13 }
+            }
+        }
+    }
+
+    AG_archive_read_14 = {
+        icon = generic_political_discourse
+        priority = 86
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.14 }
+            }
+        }
+    }
+
+    AG_archive_read_15 = {
+        icon = generic_political_discourse
+        priority = 85
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.15 }
+            }
+        }
+    }
+
+    AG_archive_read_16 = {
+        icon = generic_political_discourse
+        priority = 84
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_bridge
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.16 }
+            }
+        }
+    }
+
+    AG_archive_read_17 = {
+        icon = generic_civil_support
+        priority = 83
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.17 }
+            }
+        }
+    }
+
+    AG_archive_read_18 = {
+        icon = generic_civil_support
+        priority = 82
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.18 }
+            }
+        }
+    }
+
+    AG_archive_read_19 = {
+        icon = generic_civil_support
+        priority = 81
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.19 }
+            }
+        }
+    }
+
+    AG_archive_read_20 = {
+        icon = generic_civil_support
+        priority = 80
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.20 }
+            }
+        }
+    }
+
+    AG_archive_read_21 = {
+        icon = generic_civil_support
+        priority = 79
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.21 }
+            }
+        }
+    }
+
+    AG_archive_read_22 = {
+        icon = generic_civil_support
+        priority = 78
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.22 }
+            }
+        }
+    }
+
+    AG_archive_read_23 = {
+        icon = generic_civil_support
+        priority = 77
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.23 }
+            }
+        }
+    }
+
+    AG_archive_read_24 = {
+        icon = generic_civil_support
+        priority = 76
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.24 }
+            }
+        }
+    }
+
+    AG_archive_read_25 = {
+        icon = generic_civil_support
+        priority = 75
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.25 }
+            }
+        }
+    }
+
+    AG_archive_read_26 = {
+        icon = generic_civil_support
+        priority = 74
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.26 }
+            }
+        }
+    }
+
+    AG_archive_read_27 = {
+        icon = generic_civil_support
+        priority = 73
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.27 }
+            }
+        }
+    }
+
+    AG_archive_read_28 = {
+        icon = generic_civil_support
+        priority = 72
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.28 }
+            }
+        }
+    }
+
+    AG_archive_read_29 = {
+        icon = generic_civil_support
+        priority = 71
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_vote
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.29 }
+            }
+        }
+    }
+
+    AG_archive_read_30 = {
+        icon = generic_decision
+        priority = 70
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_talk
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.30 }
+            }
+        }
+    }
+
+    AG_archive_read_31 = {
+        icon = generic_decision
+        priority = 69
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_talk
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.31 }
+            }
+        }
+    }
+
+    AG_archive_read_32 = {
+        icon = generic_decision
+        priority = 68
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_talk
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.32 }
+            }
+        }
+    }
+
+    AG_archive_read_33 = {
+        icon = generic_decision
+        priority = 67
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_talk
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.33 }
+            }
+        }
+    }
+
+    AG_archive_read_34 = {
+        icon = generic_decision
+        priority = 66
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_talk
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.34 }
+            }
+        }
+    }
+
+    AG_archive_read_35 = {
+        icon = generic_decision
+        priority = 65
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_talk
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.35 }
+            }
+        }
+    }
+
+    AG_archive_read_36 = {
+        icon = generic_army_support
+        priority = 64
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.36 }
+            }
+        }
+    }
+
+    AG_archive_read_37 = {
+        icon = generic_army_support
+        priority = 63
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.37 }
+            }
+        }
+    }
+
+    AG_archive_read_38 = {
+        icon = generic_army_support
+        priority = 62
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.38 }
+            }
+        }
+    }
+
+    AG_archive_read_39 = {
+        icon = generic_army_support
+        priority = 61
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.39 }
+            }
+        }
+    }
+
+    AG_archive_read_40 = {
+        icon = generic_army_support
+        priority = 60
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.40 }
+            }
+        }
+    }
+
+    AG_archive_read_41 = {
+        icon = generic_army_support
+        priority = 59
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.41 }
+            }
+        }
+    }
+
+    AG_archive_read_42 = {
+        icon = generic_army_support
+        priority = 58
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.42 }
+            }
+        }
+    }
+
+    AG_archive_read_43 = {
+        icon = generic_army_support
+        priority = 57
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.43 }
+            }
+        }
+    }
+}
