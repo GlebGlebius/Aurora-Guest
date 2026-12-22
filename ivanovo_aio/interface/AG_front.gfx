@@ -1,0 +1,158 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AG_front_traps"
+        texturefile = "gfx/interface/goals/AG_front_traps.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_front_traps_shine"
+        texturefile = "gfx/interface/goals/AG_front_traps.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_front_traps.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_idea_AG_front_traps"
+        texturefile = "gfx/interface/ideas/AG_front_idea_traps.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_front_gas"
+        texturefile = "gfx/interface/goals/AG_front_gas.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_front_gas_shine"
+        texturefile = "gfx/interface/goals/AG_front_gas.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_front_gas.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_idea_AG_front_gas"
+        texturefile = "gfx/interface/ideas/AG_front_idea_gas.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_front_napalm"
+        texturefile = "gfx/interface/goals/AG_front_napalm.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_front_napalm_shine"
+        texturefile = "gfx/interface/goals/AG_front_napalm.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_front_napalm.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_idea_AG_front_napalm"
+        texturefile = "gfx/interface/ideas/AG_front_idea_napalm.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_front_kamikaze"
+        texturefile = "gfx/interface/goals/AG_front_kamikaze.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_front_kamikaze_shine"
+        texturefile = "gfx/interface/goals/AG_front_kamikaze.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_front_kamikaze.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_idea_AG_front_kamikaze"
+        texturefile = "gfx/interface/ideas/AG_front_idea_kamikaze.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_front_hannibal"
+        texturefile = "gfx/interface/goals/AG_front_hannibal.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_front_hannibal_shine"
+        texturefile = "gfx/interface/goals/AG_front_hannibal.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_front_hannibal.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_idea_AG_front_hannibal"
+        texturefile = "gfx/interface/ideas/AG_front_idea_hannibal.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_front_wings"
+        texturefile = "gfx/interface/goals/AG_front_wings.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_front_wings_shine"
+        texturefile = "gfx/interface/goals/AG_front_wings.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AG_front_wings.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_idea_AG_front_wings"
+        texturefile = "gfx/interface/ideas/AG_front_idea_wings.dds"
+    }
+}

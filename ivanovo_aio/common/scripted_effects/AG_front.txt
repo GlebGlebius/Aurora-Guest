@@ -1,0 +1,30 @@
+# AUR_wolf_air has already unlocked the early small airframe and AG-11.
+AG_front_aircraft = {
+    if = {
+        limit = { has_dlc = "By Blood Alone" }
+        set_technology = { suicide_charge = 1 popup = no }
+        create_equipment_variant = {
+            name = "AG-K"
+            type = small_plane_suicide_airframe_1
+            modules = {
+                fixed_main_weapon_slot = fixed_explosive_charge
+                engine_type_slot = engine_2_1x
+            }
+        }
+        add_equipment_to_stockpile = { type = small_plane_suicide_airframe_1 amount = 100 producer = AUR variant_name = "AG-K" }
+    }
+    else = {
+        set_technology = { suicide_craft = 1 popup = no }
+        add_equipment_to_stockpile = { type = rocket_suicide_equipment_1 amount = 100 producer = AUR }
+    }
+}
+
+AG_front_gliders = {
+    if = {
+        limit = { has_dlc = "By Blood Alone" }
+        add_equipment_to_stockpile = { type = small_plane_cas_airframe_1 amount = 200 producer = AUR variant_name = "AG-11" }
+    }
+    else = {
+        add_equipment_to_stockpile = { type = CAS_equipment_1 amount = 200 producer = AUR }
+    }
+}

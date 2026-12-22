@@ -1,6 +1,6 @@
 ﻿l_english:
  AG_wolf_wip: "§YIn development.§! For now, choose “Down with the Captain!” and elect Wol4ok to continue."
- AG_wolf_branch_tt: "Electing Wol4ok reveals §Y9 new focuses§!. The last one starts a war with the USSR."
+ AG_wolf_branch_tt: "Electing Wol4ok reveals §Y9 focuses§! preparing for war with the USSR. Completing “Collect the Soviet Debt” reveals §Y6 more§!."
  AG_wolf_dice_tt: "Wol4ok will run a D&D session.\n§G70%§! — a great evening. Stability §G+10%§!.\n§R30%§! — a disaster. Stability §R−5%§!, political power §R−50§!."
  AG_wolf_guard_tt: "Raise §G12§! equipped infantry divisions with artillery and engineers in Ivanovo and Kineshma. Unlock engineers and improved artillery."
  AG_wolf_convoy_tt: "Raise §G12§! more divisions with two artillery battalions and engineers in Teykovo, Shuya and Yuryevets. Unlock truck production."
@@ -22,7 +22,7 @@
  AUR_wolf_policy: "Soviet Insurance"
  AUR_wolf_policy_desc: "Ivanovo's private insurers have pooled their warehouses to cover combat losses out of pocket. Why is the caretaker of a Moscow office listed as the beneficiary? The first payouts will settle the unrest left over from the auction."
  AUR_wolf_war: "Collect the Soviet Debt"
- AUR_wolf_war_desc: "Moscow refuses to pay for two hundred metres of cotton. Wol4ok bought the claim for a single token and intends to deliver the notice in person.\n\n§RCompleting this focus immediately declares war on the USSR.§! Position your troops and deploy your aircraft in advance."
+ AUR_wolf_war_desc: "Moscow refuses to pay for two hundred metres of cotton. Wol4ok bought the claim for a single token and intends to deliver the notice in person.\n\n§RIf still at peace with the USSR, Aurora will immediately declare war on it.§! Deploy your troops and aircraft beforehand."
  AG_wolf_auction: "Deck Four Exchange"
  AG_wolf_auction_desc: "Anything goes here, from spare lathe time to a warm place in the queue. Brokerage fees are payable in carousel tokens. Children under seven ride free and consequently control the market."
  AG_wolf_gif: "One More Before Bed"

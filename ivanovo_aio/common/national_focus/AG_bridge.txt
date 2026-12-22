@@ -7,7 +7,7 @@ focus_tree = {
     default = no
     reset_on_civilwar = no
     initial_show_position = { focus = AUR_government }
-    continuous_focus_position = { x = 70 y = 1840 }
+    continuous_focus_position = { x = 70 y = 2040 }
 
     focus = {
         id = AUR_government
@@ -553,14 +553,176 @@ focus_tree = {
             country_exists = SOV
             is_subject = no
             NOT = { is_in_faction_with = SOV }
-            NOT = { has_war_with = SOV }
         }
         search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_WAR_SUPPORT }
         ai_will_do = { factor = 10 }
         completion_reward = {
             add_timed_idea = { idea = AG_wolf_war days = 365 }
-            declare_war_on = { target = SOV type = annex_everything }
+            if = {
+                limit = { NOT = { has_war_with = SOV } }
+                declare_war_on = { target = SOV type = annex_everything }
+            }
+            custom_effect_tooltip = AG_front_unlocked_tt
+            hidden_effect = { mark_focus_tree_layout_dirty = yes }
             country_event = { id = ag_wolf.8 }
+        }
+    }
+
+    focus = {
+        id = AUR_front_traps
+        icon = GFX_AG_front_traps
+        x = 5
+        y = 14
+        cost = 1
+        allow_branch = {
+            has_country_flag = AG_seated_bite
+            NOT = { has_country_flag = AG_wol4ok_barred }
+            has_completed_focus = AUR_wolf_war
+        }
+        prerequisite = { focus = AUR_wolf_war }
+        available = {
+            has_country_flag = AG_seated_bite
+            has_country_leader_ideology = AG_anarcho_capitalism
+            has_war_with = SOV
+        }
+        cancel_if_invalid = yes
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_ideas = AG_front_traps
+            army_experience = 25
+        }
+    }
+
+    focus = {
+        id = AUR_front_gas
+        icon = GFX_AG_front_gas
+        x = 9
+        y = 14
+        cost = 1
+        allow_branch = {
+            has_country_flag = AG_seated_bite
+            NOT = { has_country_flag = AG_wol4ok_barred }
+            has_completed_focus = AUR_wolf_war
+        }
+        prerequisite = { focus = AUR_wolf_war }
+        available = {
+            has_country_flag = AG_seated_bite
+            has_country_leader_ideology = AG_anarcho_capitalism
+            has_war_with = SOV
+        }
+        cancel_if_invalid = yes
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_ideas = AG_front_gas
+            army_experience = 25
+        }
+    }
+
+    focus = {
+        id = AUR_front_napalm
+        icon = GFX_AG_front_napalm
+        x = 13
+        y = 14
+        cost = 1
+        allow_branch = {
+            has_country_flag = AG_seated_bite
+            NOT = { has_country_flag = AG_wol4ok_barred }
+            has_completed_focus = AUR_wolf_war
+        }
+        prerequisite = { focus = AUR_wolf_war }
+        available = {
+            has_country_flag = AG_seated_bite
+            has_country_leader_ideology = AG_anarcho_capitalism
+            has_war_with = SOV
+        }
+        cancel_if_invalid = yes
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_ideas = AG_front_napalm
+            add_fuel = 40000
+        }
+    }
+
+    focus = {
+        id = AUR_front_kamikaze
+        icon = GFX_AG_front_kamikaze
+        x = 17
+        y = 14
+        cost = 1
+        allow_branch = {
+            has_country_flag = AG_seated_bite
+            NOT = { has_country_flag = AG_wol4ok_barred }
+            has_completed_focus = AUR_wolf_war
+        }
+        prerequisite = { focus = AUR_wolf_war }
+        available = {
+            has_country_flag = AG_seated_bite
+            has_country_leader_ideology = AG_anarcho_capitalism
+            has_war_with = SOV
+        }
+        cancel_if_invalid = yes
+        search_filters = { FOCUS_FILTER_AIR_XP }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_ideas = AG_front_kamikaze
+            air_experience = 30
+            custom_effect_tooltip = AG_front_kamikaze_tt
+            hidden_effect = { AG_front_aircraft = yes }
+        }
+    }
+
+    focus = {
+        id = AUR_front_hannibal
+        icon = GFX_AG_front_hannibal
+        x = 7
+        y = 15
+        cost = 1
+        allow_branch = {
+            has_country_flag = AG_seated_bite
+            NOT = { has_country_flag = AG_wol4ok_barred }
+            has_completed_focus = AUR_wolf_war
+        }
+        prerequisite = { focus = AUR_front_traps }
+        prerequisite = { focus = AUR_front_gas }
+        available = {
+            has_country_flag = AG_seated_bite
+            has_country_leader_ideology = AG_anarcho_capitalism
+            has_war_with = SOV
+        }
+        cancel_if_invalid = yes
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_ideas = AG_front_hannibal
+            add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 1000 producer = AUR }
+        }
+    }
+
+    focus = {
+        id = AUR_front_wings
+        icon = GFX_AG_front_wings
+        x = 15
+        y = 15
+        cost = 1
+        allow_branch = {
+            has_country_flag = AG_seated_bite
+            NOT = { has_country_flag = AG_wol4ok_barred }
+            has_completed_focus = AUR_wolf_war
+        }
+        prerequisite = { focus = AUR_front_napalm }
+        prerequisite = { focus = AUR_front_kamikaze }
+        available = {
+            has_country_flag = AG_seated_bite
+            has_country_leader_ideology = AG_anarcho_capitalism
+            has_war_with = SOV
+        }
+        cancel_if_invalid = yes
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_ideas = AG_front_wings
+            custom_effect_tooltip = AG_front_wings_tt
+            hidden_effect = { AG_front_gliders = yes }
         }
     }
 }
