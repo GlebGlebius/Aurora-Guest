@@ -1,0 +1,60 @@
+on_actions = {
+    # Include a Soviet capitulation to Aurora's allies in a shared war.
+    on_capitulation = {
+        effect = {
+            if = {
+                limit = {
+                    tag = SOV
+                    OR = { FROM = { tag = AUR } AUR = { has_war_with = SOV } }
+                }
+                AUR = { AG_final_register_defeat = yes }
+            }
+        }
+    }
+    on_annex = {
+        effect = {
+            if = {
+                limit = { tag = AUR FROM = { tag = SOV } }
+                AG_final_register_defeat = yes
+            }
+        }
+    }
+    on_daily_AUR = {
+        effect = {
+            if = {
+                limit = {
+                    has_country_flag = AG_seated_bite
+                    NOT = { has_country_flag = AG_final_discovered }
+                    has_country_leader = { character = AUR_wol4ok ruling_only = yes }
+                    has_capitulated = no
+                }
+                if = {
+                    limit = { has_war_with = SOV }
+                    if = {
+                        limit = { SOV = { has_capitulated = yes } }
+                        set_country_flag = AG_final_soviet_defeat
+                    }
+                    else_if = {
+                        limit = { has_country_flag = AG_final_soviet_defeat }
+                        clr_country_flag = AG_final_soviet_defeat
+                    }
+                }
+                else_if = {
+                    limit = {
+                        OR = {
+                            has_country_flag = AG_final_soviet_defeat
+                            AND = {
+                                has_completed_focus = AUR_wolf_war
+                                NOT = { country_exists = SOV }
+                                owns_state = 219
+                            }
+                        }
+                    }
+                    clr_country_flag = AG_final_soviet_defeat
+                    set_country_flag = AG_final_discovered
+                    country_event = { id = ag_final.2 }
+                }
+            }
+        }
+    }
+}

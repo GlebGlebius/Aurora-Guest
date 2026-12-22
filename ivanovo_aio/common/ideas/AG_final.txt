@@ -1,0 +1,11 @@
+ideas = {
+    country = {
+        AG_final_half_price = {
+            picture = AG_final_discount
+            allowed = { original_tag = SOV }
+            removal_cost = -1
+            cancel = { NOT = { has_war_with = AUR } }
+            modifier = { surrender_limit = -0.50 }
+        }
+    }
+}

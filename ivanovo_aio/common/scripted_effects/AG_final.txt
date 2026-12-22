@@ -1,0 +1,11 @@
+AG_final_register_defeat = {
+    if = {
+        limit = {
+            has_country_flag = AG_seated_bite
+            has_country_leader = { character = AUR_wol4ok ruling_only = yes }
+            NOT = { has_country_flag = AG_final_discovered }
+            has_capitulated = no
+        }
+        set_country_flag = AG_final_soviet_defeat
+    }
+}

@@ -885,4 +885,76 @@ AG_archive = {
             }
         }
     }
+
+    AG_archive_read_44 = {
+        icon = generic_army_support
+        priority = 56
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.44 }
+            }
+        }
+    }
+
+    AG_archive_read_45 = {
+        icon = generic_army_support
+        priority = 55
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.45 }
+            }
+        }
+    }
+
+    AG_archive_read_46 = {
+        icon = generic_army_support
+        priority = 54
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.46 }
+            }
+        }
+    }
+
+    AG_archive_read_47 = {
+        icon = generic_army_support
+        priority = 53
+        allowed = { original_tag = AUR }
+        visible = {
+            is_ai = no
+            has_country_flag = AG_archive_tab_wolf
+        }
+        cost = 0
+        fire_only_once = no
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_read.47 }
+            }
+        }
+    }
 }
