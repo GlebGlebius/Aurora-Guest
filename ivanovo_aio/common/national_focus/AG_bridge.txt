@@ -12,7 +12,7 @@ focus_tree = {
     focus = {
         id = AUR_government
         icon = GFX_AG_bridge_government
-        x = 9
+        x = 11
         y = 0
         cost = 2
         available = { NOT = { country_exists = AIO } owns_state = 253 owns_state = 1082 owns_state = 1083 owns_state = 1084 owns_state = 1085 }
@@ -28,7 +28,7 @@ focus_tree = {
     focus = {
         id = AUR_repair
         icon = GFX_AG_bridge_repair
-        x = 9
+        x = 11
         y = 1
         cost = 3
         prerequisite = { focus = AUR_government }
@@ -48,7 +48,7 @@ focus_tree = {
     focus = {
         id = AUR_contact
         icon = GFX_AG_bridge_contact
-        x = 9
+        x = 11
         y = 2
         cost = 2
         prerequisite = { focus = AUR_repair }
@@ -68,7 +68,7 @@ focus_tree = {
     focus = {
         id = AUR_show
         icon = GFX_AG_bridge_show
-        x = 9
+        x = 11
         y = 3
         cost = 2
         prerequisite = { focus = AUR_contact }
@@ -83,7 +83,7 @@ focus_tree = {
     focus = {
         id = AUR_debate
         icon = GFX_AG_bridge_debate
-        x = 9
+        x = 11
         y = 4
         cost = 2
         prerequisite = { focus = AUR_show }
@@ -99,7 +99,7 @@ focus_tree = {
     focus = {
         id = AUR_argument
         icon = GFX_AG_bridge_argument
-        x = 9
+        x = 11
         y = 5
         cost = 2
         prerequisite = { focus = AUR_debate }
@@ -119,7 +119,7 @@ focus_tree = {
         y = 6
         cost = 2
         allow_branch = { NOT = { has_country_flag = AG_dialogue_result } }
-        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result } }
+        offset = { x = 5 y = 0 trigger = { has_country_flag = AG_coup_result } }
         prerequisite = { focus = AUR_argument }
         mutually_exclusive = { focus = AUR_dialogue }
         search_filters = { FOCUS_FILTER_POLITICAL }
@@ -136,11 +136,11 @@ focus_tree = {
     focus = {
         id = AUR_dialogue
         icon = GFX_AG_bridge_dialogue
-        x = 15
+        x = 16
         y = 6
         cost = 2
         allow_branch = { NOT = { has_country_flag = AG_coup_result } }
-        offset = { x = -6 y = 0 trigger = { has_country_flag = AG_dialogue_result } }
+        offset = { x = -5 y = 0 trigger = { has_country_flag = AG_dialogue_result } }
         prerequisite = { focus = AUR_argument }
         mutually_exclusive = { focus = AUR_coup }
         search_filters = { FOCUS_FILTER_POLITICAL }
@@ -161,8 +161,8 @@ focus_tree = {
         y = 8
         cost = 1
         allow_branch = { NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_pilot } }
-        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
-        offset = { x = 9 y = 0 trigger = { has_country_flag = AG_choice_final } }
+        offset = { x = 5 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
+        offset = { x = 11 y = 0 trigger = { has_country_flag = AG_choice_final } }
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_peace focus = AUR_hop focus = AUR_freedom focus = AUR_bite }
         search_filters = { FOCUS_FILTER_RESEARCH }
@@ -186,8 +186,8 @@ focus_tree = {
         y = 8
         cost = 1
         allow_branch = { NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_peace } }
-        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
-        offset = { x = 6 y = 0 trigger = { has_country_flag = AG_choice_final } }
+        offset = { x = 5 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
+        offset = { x = 8 y = 0 trigger = { has_country_flag = AG_choice_final } }
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_pilot focus = AUR_hop focus = AUR_freedom focus = AUR_bite }
         search_filters = { FOCUS_FILTER_POLITICAL }
@@ -211,8 +211,8 @@ focus_tree = {
         y = 8
         cost = 1
         allow_branch = { NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_hop } }
-        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
-        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_choice_final } }
+        offset = { x = 5 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
+        offset = { x = 5 y = 0 trigger = { has_country_flag = AG_choice_final } }
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_freedom focus = AUR_bite }
         search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -237,7 +237,8 @@ focus_tree = {
         y = 8
         cost = 1
         allow_branch = { NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_freedom } }
-        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
+        offset = { x = 5 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
+        offset = { x = 2 y = 0 trigger = { has_country_flag = AG_choice_final } }
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_hop focus = AUR_bite }
         search_filters = { FOCUS_FILTER_POLITICAL }
@@ -261,8 +262,8 @@ focus_tree = {
         y = 8
         cost = 1
         allow_branch = { NOT = { has_country_flag = AG_wol4ok_barred } NOT = { has_country_flag = AG_dialogue_result } OR = { NOT = { has_country_flag = AG_choice_final } has_country_flag = AG_seated_bite } }
-        offset = { x = 3 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
-        offset = { x = -3 y = 0 trigger = { has_country_flag = AG_choice_final } }
+        offset = { x = 5 y = 0 trigger = { has_country_flag = AG_coup_result NOT = { has_country_flag = AG_choice_final } } }
+        offset = { x = -1 y = 0 trigger = { has_country_flag = AG_choice_final } }
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_hop focus = AUR_freedom }
         available = { has_country_flag = AG_seated_election NOT = { has_country_flag = AG_wol4ok_barred } }
@@ -287,7 +288,7 @@ focus_tree = {
         y = 8
         cost = 3
         allow_branch = { NOT = { has_country_flag = AG_coup_result } }
-        offset = { x = -7 y = 0 trigger = { has_country_flag = AG_dialogue_result } }
+        offset = { x = -5 y = 0 trigger = { has_country_flag = AG_dialogue_result } }
         prerequisite = { focus = AUR_dialogue }
         search_filters = { FOCUS_FILTER_RESEARCH }
         available = { custom_trigger_tooltip = { tooltip = AG_wolf_wip always = no } }
@@ -302,11 +303,11 @@ focus_tree = {
     focus = {
         id = AUR_legion
         icon = GFX_AG_bridge_legion
-        x = 17
+        x = 18
         y = 8
         cost = 2
         allow_branch = { NOT = { has_country_flag = AG_coup_result } }
-        offset = { x = -6 y = 0 trigger = { has_country_flag = AG_dialogue_result } }
+        offset = { x = -5 y = 0 trigger = { has_country_flag = AG_dialogue_result } }
         prerequisite = { focus = AUR_dialogue }
         search_filters = { FOCUS_FILTER_POLITICAL }
         available = { custom_trigger_tooltip = { tooltip = AG_wolf_wip always = no } }
@@ -328,7 +329,7 @@ focus_tree = {
     focus = {
         id = AUR_wolf_auction
         icon = GFX_AG_wolf_auction
-        x = 9
+        x = 11
         y = 9
         cost = 1
         allow_branch = { has_country_flag = AG_seated_bite NOT = { has_country_flag = AG_wol4ok_barred } }
@@ -350,7 +351,7 @@ focus_tree = {
     focus = {
         id = AUR_wolf_meme
         icon = GFX_AG_wolf_meme
-        x = 6
+        x = 8
         y = 10
         cost = 2
         allow_branch = { has_country_flag = AG_seated_bite NOT = { has_country_flag = AG_wol4ok_barred } }
@@ -370,7 +371,7 @@ focus_tree = {
     focus = {
         id = AUR_wolf_mills
         icon = GFX_AG_wolf_mills
-        x = 9
+        x = 11
         y = 10
         cost = 3
         allow_branch = { has_country_flag = AG_seated_bite NOT = { has_country_flag = AG_wol4ok_barred } }
@@ -405,7 +406,7 @@ focus_tree = {
     focus = {
         id = AUR_wolf_guard
         icon = GFX_AG_wolf_guard
-        x = 12
+        x = 14
         y = 10
         cost = 2
         allow_branch = { has_country_flag = AG_seated_bite NOT = { has_country_flag = AG_wol4ok_barred } }
@@ -435,7 +436,7 @@ focus_tree = {
     focus = {
         id = AUR_wolf_gif
         icon = GFX_AG_wolf_gif
-        x = 6
+        x = 8
         y = 11
         cost = 1
         allow_branch = { has_country_flag = AG_seated_bite NOT = { has_country_flag = AG_wol4ok_barred } }
@@ -455,7 +456,7 @@ focus_tree = {
     focus = {
         id = AUR_wolf_air
         icon = GFX_AG_wolf_air
-        x = 9
+        x = 11
         y = 11
         cost = 3
         allow_branch = { has_country_flag = AG_seated_bite NOT = { has_country_flag = AG_wol4ok_barred } }
@@ -483,7 +484,7 @@ focus_tree = {
     focus = {
         id = AUR_wolf_convoy
         icon = GFX_AG_wolf_convoy
-        x = 12
+        x = 14
         y = 11
         cost = 2
         allow_branch = { has_country_flag = AG_seated_bite NOT = { has_country_flag = AG_wol4ok_barred } }
@@ -515,7 +516,7 @@ focus_tree = {
     focus = {
         id = AUR_wolf_policy
         icon = GFX_AG_wolf_policy
-        x = 9
+        x = 11
         y = 12
         cost = 2
         allow_branch = { has_country_flag = AG_seated_bite NOT = { has_country_flag = AG_wol4ok_barred } }
@@ -541,7 +542,7 @@ focus_tree = {
     focus = {
         id = AUR_wolf_war
         icon = GFX_AG_wolf_war
-        x = 9
+        x = 11
         y = 13
         cost = 2
         allow_branch = { has_country_flag = AG_seated_bite NOT = { has_country_flag = AG_wol4ok_barred } }
