@@ -1,0 +1,11 @@
+scripted_gui = {
+    AG_end_ivanovo_gui = {
+        context_type = player_context
+        window_name = "AG_end_ivanovo_window"
+        visible = { tag = SOV has_country_flag = AG_end_ivanovo_screen }
+        ai_enabled = { always = no }
+        effects = {
+            AG_end_ivanovo_depart_click = { clr_country_flag = AG_end_ivanovo_screen }
+        }
+    }
+}
