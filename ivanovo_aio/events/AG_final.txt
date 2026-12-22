@@ -1,0 +1,55 @@
+add_namespace = ag_final
+
+country_event = {
+    id = ag_final.1
+    title = ag_final.1.t
+    desc = ag_final.1.d
+    picture = GFX_AG_wolf_scene_auction
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_bite has_war_with = SOV }
+    option = {
+        name = ag_final.1.a
+        if = {
+            limit = { has_war_with = SOV SOV = { has_capitulated = no } }
+            SOV = { add_ideas = AG_final_half_price }
+        }
+    }
+}
+
+country_event = {
+    id = ag_final.2
+    title = ag_final.2.t
+    desc = ag_final.2.d
+    picture = GFX_AG_page_repair
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR has_country_flag = AG_final_discovered }
+    immediate = {
+        hidden_effect = { country_event = { id = ag_final.3 days = 30 } }
+    }
+    option = {
+        name = ag_final.2.a
+    }
+}
+
+country_event = {
+    id = ag_final.3
+    title = ag_final.3.t
+    desc = ag_final.3.d
+    picture = GFX_AG_page_horizons
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR has_country_flag = AG_final_discovered has_country_flag = AG_seated_bite }
+    option = {
+        name = ag_final.3.a
+        hidden_effect = {
+            set_country_flag = AG_final_complete
+            if = {
+                limit = { is_ai = no }
+                set_country_flag = AG_final_screen
+                play_song = "AG_wol4ok_ending"
+            }
+        }
+    }
+}

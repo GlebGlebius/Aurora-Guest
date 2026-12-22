@@ -435,3 +435,43 @@ country_event = {
     trigger = { tag = AUR is_ai = no }
     option = { name = ag_wolf.8.a }
 }
+
+country_event = {
+    id = ag_read.44
+    title = ag_final.1.t
+    desc = ag_final.1.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_final.1.a }
+}
+
+country_event = {
+    id = ag_read.45
+    title = ag_final.2.t
+    desc = ag_final.2.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_final.2.a }
+}
+
+country_event = {
+    id = ag_read.46
+    title = ag_final.3.t
+    desc = ag_final.3.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_final.3.a }
+}
+
+country_event = {
+    id = ag_read.47
+    title = ag_final.4.t
+    desc = ag_final.4.d
+    picture = GFX_skill_transparent
+    is_triggered_only = yes
+    trigger = { tag = AUR is_ai = no }
+    option = { name = ag_final.4.a }
+}

@@ -1,0 +1,5 @@
+music_station = "base_music"
+music = {
+    song = "AG_wol4ok_ending"
+    chance = { factor = 0 }
+}
