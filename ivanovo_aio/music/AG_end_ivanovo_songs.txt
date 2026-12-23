@@ -1,5 +1,5 @@
-music_station = "base_music"
+music_station = "ag_aurora"
 music = {
     song = "AG_end_ivanovo_track"
-    chance = { factor = 0 }
+    chance = { modifier = { factor = 0 } }
 }
