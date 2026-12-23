@@ -1,0 +1,7 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_ag_aurora_album_art"
+        texturefile = "gfx/interface/AG_music/AG_aurora_album.dds"
+        noOfFrames = 2
+    }
+}
