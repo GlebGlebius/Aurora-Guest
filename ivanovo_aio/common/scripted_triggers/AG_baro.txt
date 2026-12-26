@@ -1,0 +1,33 @@
+AGB_online = {
+    has_country_flag = AGB_ready
+    check_variable = { agb_down = 0 }
+}
+
+AGB_running = {
+    AGB_online = yes
+    check_variable = { agb_boost > 0 }
+}
+
+AGB_can_start = {
+    AGB_online = yes
+    check_variable = { agb_boost = 0 }
+    check_variable = { agb_heat < 70 }
+    check_variable = { agb_hp > 34 }
+}
+
+AGB_can_scan = {
+    AGB_running = yes
+    has_completed_focus = AUR_b_ring
+    NOT = { has_country_flag = AGB_calibrated }
+    has_idea = AGV_warp
+    has_idea = AGV_lab
+    check_variable = { agb_load > 89 }
+}
+
+AGB_danger = {
+    OR = { check_variable = { agb_heat > 79 } check_variable = { agb_hp < 26 } }
+}
+
+AGB_critical = {
+    OR = { check_variable = { agb_heat > 99 } check_variable = { agb_hp < 1 } }
+}

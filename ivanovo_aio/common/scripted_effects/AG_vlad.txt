@@ -17,55 +17,103 @@ AGV_scan_fx = {
 }
 
 AGV_start_grid = {
-    set_variable = { agv_mw = 70 }
+    AGB_install = yes
 }
 
 AGV_housing_on_fx = {
-    if = { limit = { NOT = { has_idea = AGV_housing } check_variable = { agv_mw > 14 } } hidden_effect = { subtract_from_variable = { agv_mw = 15 } } add_ideas = AGV_housing }
+    if = {
+        limit = { AGB_online = yes NOT = { has_idea = AGV_housing } check_variable = { agv_mw > 14 } }
+        add_ideas = AGV_housing
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_housing_off_fx = {
-    if = { limit = { has_idea = AGV_housing } hidden_effect = { add_to_variable = { agv_mw = 15 } } remove_ideas = AGV_housing }
+    if = {
+        limit = { has_idea = AGV_housing }
+        remove_ideas = AGV_housing
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_lab_on_fx = {
-    if = { limit = { NOT = { has_idea = AGV_lab } check_variable = { agv_mw > 24 } } hidden_effect = { subtract_from_variable = { agv_mw = 25 } } add_ideas = AGV_lab }
+    if = {
+        limit = { AGB_online = yes NOT = { has_idea = AGV_lab } check_variable = { agv_mw > 24 } }
+        add_ideas = AGV_lab
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_lab_off_fx = {
-    if = { limit = { has_idea = AGV_lab } hidden_effect = { add_to_variable = { agv_mw = 25 } } remove_ideas = AGV_lab }
+    if = {
+        limit = { has_idea = AGV_lab }
+        remove_ideas = AGV_lab
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_factory_on_fx = {
-    if = { limit = { NOT = { has_idea = AGV_factory } check_variable = { agv_mw > 29 } } hidden_effect = { subtract_from_variable = { agv_mw = 30 } } add_ideas = AGV_factory }
+    if = {
+        limit = { AGB_online = yes NOT = { has_idea = AGV_factory } check_variable = { agv_mw > 29 } }
+        add_ideas = AGV_factory
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_factory_off_fx = {
-    if = { limit = { has_idea = AGV_factory } hidden_effect = { add_to_variable = { agv_mw = 30 } } remove_ideas = AGV_factory }
+    if = {
+        limit = { has_idea = AGV_factory }
+        remove_ideas = AGV_factory
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_defence_on_fx = {
-    if = { limit = { NOT = { has_idea = AGV_defence } check_variable = { agv_mw > 24 } } hidden_effect = { subtract_from_variable = { agv_mw = 25 } } add_ideas = AGV_defence }
+    if = {
+        limit = { AGB_online = yes NOT = { has_idea = AGV_defence } check_variable = { agv_mw > 24 } }
+        add_ideas = AGV_defence
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_defence_off_fx = {
-    if = { limit = { has_idea = AGV_defence } hidden_effect = { add_to_variable = { agv_mw = 25 } } remove_ideas = AGV_defence }
+    if = {
+        limit = { has_idea = AGV_defence }
+        remove_ideas = AGV_defence
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_fun_on_fx = {
-    if = { limit = { NOT = { has_idea = AGV_fun } check_variable = { agv_mw > 19 } } hidden_effect = { subtract_from_variable = { agv_mw = 20 } } add_ideas = AGV_fun }
+    if = {
+        limit = { AGB_online = yes NOT = { has_idea = AGV_fun } check_variable = { agv_mw > 19 } }
+        add_ideas = AGV_fun
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_fun_off_fx = {
-    if = { limit = { has_idea = AGV_fun } hidden_effect = { add_to_variable = { agv_mw = 20 } } remove_ideas = AGV_fun }
+    if = {
+        limit = { has_idea = AGV_fun }
+        remove_ideas = AGV_fun
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_warp_on_fx = {
-    if = { limit = { NOT = { has_idea = AGV_warp } check_variable = { agv_mw > 39 } } hidden_effect = { subtract_from_variable = { agv_mw = 40 } } add_ideas = AGV_warp }
+    if = {
+        limit = { AGB_online = yes NOT = { has_idea = AGV_warp } check_variable = { agv_mw > 39 } }
+        add_ideas = AGV_warp
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_warp_off_fx = {
-    if = { limit = { has_idea = AGV_warp } hidden_effect = { add_to_variable = { agv_mw = 40 } } remove_ideas = AGV_warp }
+    if = {
+        limit = { has_idea = AGV_warp }
+        remove_ideas = AGV_warp
+        hidden_effect = { AGB_refresh = yes }
+    }
 }
 
 AGV_track_init = {

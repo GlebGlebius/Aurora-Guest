@@ -1,0 +1,11 @@
+scripted_gui = {
+    AGB_control_ui = {
+        context_type = decision_category
+        window_name = "AGB_switchboard"
+        properties = {
+            AGB_meter_load = { frame = agb_load_bar }
+            AGB_meter_heat = { frame = agb_heat_bar }
+            AGB_meter_hp = { frame = agb_hp_bar }
+        }
+    }
+}

@@ -1,0 +1,37 @@
+defined_text = {
+    name = GetAGBWatch
+    text = { trigger = { check_variable = { agb_watch = 2 } } localization_key = AGB_text_kirill }
+    text = { trigger = { check_variable = { agb_watch = 3 } } localization_key = AGB_text_fox }
+    text = { localization_key = AGB_text_vlad }
+}
+
+defined_text = {
+    name = GetAGBMode
+    text = { trigger = { has_country_flag = AGB_broken } localization_key = AGB_text_broken }
+    text = { trigger = { check_variable = { agb_down > 0 } } localization_key = AGB_text_service }
+    text = { trigger = { check_variable = { agb_boost > 0 } } localization_key = AGB_text_boost }
+    text = { localization_key = AGB_text_normal }
+}
+
+defined_text = {
+    name = GetAGBGoal
+    text = { trigger = { check_variable = { agb_down > 0 } } localization_key = AGB_text_offline }
+    text = { trigger = { AGB_danger = yes } localization_key = AGB_text_danger }
+    text = { trigger = { has_country_flag = AGB_calibrated } localization_key = AGB_text_done }
+    text = { trigger = { AGB_can_scan = yes } localization_key = AGB_text_scan }
+    text = { trigger = { has_completed_focus = AUR_b_ring } localization_key = AGB_text_task }
+    text = { localization_key = AGB_text_wait }
+}
+
+defined_text = {
+    name = GetAGBRate
+    text = { trigger = { check_variable = { agb_down > 0 } } localization_key = AGB_text_nochange }
+    text = { trigger = { AGB_running = yes check_variable = { agb_load > 100 } check_variable = { agb_watch = 2 } } localization_key = AGB_text_rate3 }
+    text = { trigger = { AGB_running = yes check_variable = { agb_load > 100 } } localization_key = AGB_text_rate2 }
+    text = { trigger = { AGB_running = yes check_variable = { agb_load > 70 } check_variable = { agb_watch = 2 } } localization_key = AGB_text_rate1 }
+    text = { trigger = { AGB_running = yes check_variable = { agb_load > 70 } } localization_key = AGB_text_rate4 }
+    text = { trigger = { AGB_running = yes check_variable = { agb_watch = 2 } } localization_key = AGB_text_rate5 }
+    text = { trigger = { AGB_running = yes } localization_key = AGB_text_rate6 }
+    text = { trigger = { check_variable = { agb_load < 41 } } localization_key = AGB_text_rate7 }
+    text = { localization_key = AGB_text_rate8 }
+}
