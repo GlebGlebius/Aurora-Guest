@@ -1,0 +1,18 @@
+on_actions = {
+    on_daily = {
+        effect = {
+            # on_daily already runs in each country's scope.
+            if = {
+                limit = {
+                    has_country_flag = AGK_visible
+                    OR = { is_ai = yes AGK_uncovered = yes }
+                }
+                add_to_variable = { agk_age = 1 }
+                if = {
+                    limit = { OR = { is_ai = yes check_variable = { agk_age > 12 } } }
+                    AGK_confirm = yes
+                }
+            }
+        }
+    }
+}
