@@ -1,0 +1,136 @@
+ideas = {
+    country = {
+        AGV_free = {
+            picture = AGV_i_crown
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = 0.10 political_power_factor = -0.15 }
+        }
+        AGV_cat = {
+            picture = AGV_i_cat
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = 0.04 }
+        }
+        AGV_proof = {
+            picture = AGV_i_watch
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { research_speed_factor = 0.15 }
+        }
+        AGV_planning = {
+            picture = AGV_i_vote
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { production_speed_buildings_factor = 0.10 }
+        }
+        AGV_power = {
+            picture = AGV_i_core
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = 0.20 }
+        }
+        AGV_shields = {
+            picture = AGV_i_shield
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_infantry_defence_factor = 0.30 }
+        }
+        AGV_view = {
+            picture = AGV_i_sight
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { breakthrough_factor = 0.15 recon_factor = 0.15 }
+        }
+        AGV_traps = {
+            picture = AGV_i_trap
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { max_dig_in = 3 dig_in_speed_factor = 0.20 }
+        }
+        AGV_guard = {
+            picture = AGV_i_wood
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_core_defence_factor = 0.12 }
+        }
+        AGV_rush = {
+            picture = AGV_i_five
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_infantry_attack_factor = 0.12 }
+        }
+        AGV_scan = {
+            picture = AGV_i_phones
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_org_factor = 0.10 }
+        }
+        AGV_housing = {
+            picture = AGV_i_bread
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = 0.10 }
+        }
+        AGV_lab = {
+            picture = AGV_i_bulb
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { research_speed_factor = 0.20 }
+        }
+        AGV_factory = {
+            picture = AGV_i_fan
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = 0.35 }
+        }
+        AGV_defence = {
+            picture = AGV_i_shield
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_defence_factor = 0.20 }
+        }
+        AGV_fun = {
+            picture = AGV_i_hedge
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { political_power_gain = 0.50 }
+        }
+        AGV_warp = {
+            picture = AGV_i_void
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { production_factory_efficiency_gain_factor = 0.20 }
+        }
+        AGV_supper = {
+            picture = AGV_i_bread
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { consumer_goods_factor = -0.08 }
+        }
+        AGV_labvote = {
+            picture = AGV_i_bulb
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { research_speed_factor = 0.10 }
+        }
+        AGV_market = {
+            picture = AGV_i_cart
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = 0.12 }
+        }
+        AGV_nap = {
+            picture = AGV_i_cat
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = 0.06 }
+        }
+        AGV_busy = {
+            picture = AGV_i_phones
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { research_speed_factor = -0.05 }
+        }
+    }
+}

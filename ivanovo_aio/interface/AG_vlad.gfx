@@ -1,0 +1,734 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AGV_crown"
+        texturefile = "gfx/interface/goals/AGV_crown.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_crown_shine"
+        texturefile = "gfx/interface/goals/AGV_crown.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_crown.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_vote"
+        texturefile = "gfx/interface/goals/AGV_vote.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_vote_shine"
+        texturefile = "gfx/interface/goals/AGV_vote.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_vote.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_cat"
+        texturefile = "gfx/interface/goals/AGV_cat.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_cat_shine"
+        texturefile = "gfx/interface/goals/AGV_cat.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_cat.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_watch"
+        texturefile = "gfx/interface/goals/AGV_watch.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_watch_shine"
+        texturefile = "gfx/interface/goals/AGV_watch.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_watch.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_sheet"
+        texturefile = "gfx/interface/goals/AGV_sheet.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_sheet_shine"
+        texturefile = "gfx/interface/goals/AGV_sheet.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_sheet.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_bread"
+        texturefile = "gfx/interface/goals/AGV_bread.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_bread_shine"
+        texturefile = "gfx/interface/goals/AGV_bread.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_bread.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_hedge"
+        texturefile = "gfx/interface/goals/AGV_hedge.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_hedge_shine"
+        texturefile = "gfx/interface/goals/AGV_hedge.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_hedge.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_sub"
+        texturefile = "gfx/interface/goals/AGV_sub.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_sub_shine"
+        texturefile = "gfx/interface/goals/AGV_sub.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_sub.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_core"
+        texturefile = "gfx/interface/goals/AGV_core.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_core_shine"
+        texturefile = "gfx/interface/goals/AGV_core.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_core.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_lever"
+        texturefile = "gfx/interface/goals/AGV_lever.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_lever_shine"
+        texturefile = "gfx/interface/goals/AGV_lever.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_lever.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_five"
+        texturefile = "gfx/interface/goals/AGV_five.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_five_shine"
+        texturefile = "gfx/interface/goals/AGV_five.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_five.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_wood"
+        texturefile = "gfx/interface/goals/AGV_wood.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_wood_shine"
+        texturefile = "gfx/interface/goals/AGV_wood.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_wood.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_phones"
+        texturefile = "gfx/interface/goals/AGV_phones.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_phones_shine"
+        texturefile = "gfx/interface/goals/AGV_phones.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_phones.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_shield"
+        texturefile = "gfx/interface/goals/AGV_shield.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_shield_shine"
+        texturefile = "gfx/interface/goals/AGV_shield.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_shield.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_wall"
+        texturefile = "gfx/interface/goals/AGV_wall.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_wall_shine"
+        texturefile = "gfx/interface/goals/AGV_wall.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_wall.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_sight"
+        texturefile = "gfx/interface/goals/AGV_sight.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_sight_shine"
+        texturefile = "gfx/interface/goals/AGV_sight.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_sight.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_horse"
+        texturefile = "gfx/interface/goals/AGV_horse.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_horse_shine"
+        texturefile = "gfx/interface/goals/AGV_horse.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_horse.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_spring"
+        texturefile = "gfx/interface/goals/AGV_spring.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_spring_shine"
+        texturefile = "gfx/interface/goals/AGV_spring.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_spring.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_saw"
+        texturefile = "gfx/interface/goals/AGV_saw.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_saw_shine"
+        texturefile = "gfx/interface/goals/AGV_saw.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_saw.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_coin"
+        texturefile = "gfx/interface/goals/AGV_coin.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_coin_shine"
+        texturefile = "gfx/interface/goals/AGV_coin.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_coin.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_trap"
+        texturefile = "gfx/interface/goals/AGV_trap.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_trap_shine"
+        texturefile = "gfx/interface/goals/AGV_trap.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_trap.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_cart"
+        texturefile = "gfx/interface/goals/AGV_cart.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_cart_shine"
+        texturefile = "gfx/interface/goals/AGV_cart.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGV_cart.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_boot"
+        texturefile = "gfx/event_pictures/AGV_scene_boot.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_bread"
+        texturefile = "gfx/event_pictures/AGV_scene_bread.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_cart"
+        texturefile = "gfx/event_pictures/AGV_scene_cart.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_cat"
+        texturefile = "gfx/event_pictures/AGV_scene_cat.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_comms"
+        texturefile = "gfx/event_pictures/AGV_scene_comms.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_core"
+        texturefile = "gfx/event_pictures/AGV_scene_core.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_door"
+        texturefile = "gfx/event_pictures/AGV_scene_door.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_five"
+        texturefile = "gfx/event_pictures/AGV_scene_five.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_flags"
+        texturefile = "gfx/event_pictures/AGV_scene_flags.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_handles"
+        texturefile = "gfx/event_pictures/AGV_scene_handles.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_horse"
+        texturefile = "gfx/event_pictures/AGV_scene_horse.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_notes"
+        texturefile = "gfx/event_pictures/AGV_scene_notes.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_prize"
+        texturefile = "gfx/event_pictures/AGV_scene_prize.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_ring"
+        texturefile = "gfx/event_pictures/AGV_scene_ring.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_sausage"
+        texturefile = "gfx/event_pictures/AGV_scene_sausage.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_saw"
+        texturefile = "gfx/event_pictures/AGV_scene_saw.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_sheet"
+        texturefile = "gfx/event_pictures/AGV_scene_sheet.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_shift"
+        texturefile = "gfx/event_pictures/AGV_scene_shift.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_sub"
+        texturefile = "gfx/event_pictures/AGV_scene_sub.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_tamara"
+        texturefile = "gfx/event_pictures/AGV_scene_tamara.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_tape"
+        texturefile = "gfx/event_pictures/AGV_scene_tape.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_tram"
+        texturefile = "gfx/event_pictures/AGV_scene_tram.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_vote"
+        texturefile = "gfx/event_pictures/AGV_scene_vote.dds"
+    }
+    spriteType = {
+        name = "GFX_AGV_scene_wall"
+        texturefile = "gfx/event_pictures/AGV_scene_wall.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_bread"
+        texturefile = "gfx/interface/ideas/AGV_i_bread.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_bulb"
+        texturefile = "gfx/interface/ideas/AGV_i_bulb.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_cart"
+        texturefile = "gfx/interface/ideas/AGV_i_cart.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_cat"
+        texturefile = "gfx/interface/ideas/AGV_i_cat.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_core"
+        texturefile = "gfx/interface/ideas/AGV_i_core.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_crown"
+        texturefile = "gfx/interface/ideas/AGV_i_crown.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_fan"
+        texturefile = "gfx/interface/ideas/AGV_i_fan.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_five"
+        texturefile = "gfx/interface/ideas/AGV_i_five.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_hedge"
+        texturefile = "gfx/interface/ideas/AGV_i_hedge.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_phones"
+        texturefile = "gfx/interface/ideas/AGV_i_phones.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_shield"
+        texturefile = "gfx/interface/ideas/AGV_i_shield.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_sight"
+        texturefile = "gfx/interface/ideas/AGV_i_sight.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_spring"
+        texturefile = "gfx/interface/ideas/AGV_i_spring.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_trap"
+        texturefile = "gfx/interface/ideas/AGV_i_trap.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_void"
+        texturefile = "gfx/interface/ideas/AGV_i_void.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_vote"
+        texturefile = "gfx/interface/ideas/AGV_i_vote.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_watch"
+        texturefile = "gfx/interface/ideas/AGV_i_watch.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGV_i_wood"
+        texturefile = "gfx/interface/ideas/AGV_i_wood.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_bread"
+        texturefile = "gfx/interface/decisions/AGV_d_bread.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_bulb"
+        texturefile = "gfx/interface/decisions/AGV_d_bulb.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_cart"
+        texturefile = "gfx/interface/decisions/AGV_d_cart.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_coin"
+        texturefile = "gfx/interface/decisions/AGV_d_coin.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_fan"
+        texturefile = "gfx/interface/decisions/AGV_d_fan.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_five"
+        texturefile = "gfx/interface/decisions/AGV_d_five.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_hedge"
+        texturefile = "gfx/interface/decisions/AGV_d_hedge.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_phones"
+        texturefile = "gfx/interface/decisions/AGV_d_phones.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_saw"
+        texturefile = "gfx/interface/decisions/AGV_d_saw.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_sheet"
+        texturefile = "gfx/interface/decisions/AGV_d_sheet.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_shield"
+        texturefile = "gfx/interface/decisions/AGV_d_shield.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_spring"
+        texturefile = "gfx/interface/decisions/AGV_d_spring.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_trap"
+        texturefile = "gfx/interface/decisions/AGV_d_trap.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_void"
+        texturefile = "gfx/interface/decisions/AGV_d_void.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_vote"
+        texturefile = "gfx/interface/decisions/AGV_d_vote.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGV_d_wood"
+        texturefile = "gfx/interface/decisions/AGV_d_wood.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_category_AGV_c_cat"
+        texturefile = "gfx/interface/decisions/AGV_c_cat.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_category_AGV_c_core"
+        texturefile = "gfx/interface/decisions/AGV_c_core.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_category_AGV_c_horse"
+        texturefile = "gfx/interface/decisions/AGV_c_horse.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_category_AGV_c_shield"
+        texturefile = "gfx/interface/decisions/AGV_c_shield.dds"
+    }
+}

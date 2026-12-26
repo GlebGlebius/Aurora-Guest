@@ -216,8 +216,8 @@ focus_tree = {
         prerequisite = { focus = AUR_coup }
         mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_freedom focus = AUR_bite }
         search_filters = { FOCUS_FILTER_INDUSTRY }
-        available = { custom_trigger_tooltip = { tooltip = AG_wolf_wip always = no } }
-        ai_will_do = { factor = 0 }
+        available = { has_country_flag = AG_seated_election }
+        ai_will_do = { factor = 10 }
         completion_reward = {
             custom_effect_tooltip = AG_hop_tt
             custom_effect_tooltip = AG_captain_cabinet_tt
@@ -752,6 +752,367 @@ focus_tree = {
         completion_reward = {
             custom_effect_tooltip = AG_final_discount_tt
             hidden_effect = { country_event = { id = ag_final.1 } }
+        }
+    }
+
+    focus = {
+        id = AUR_v_crown
+        icon = GFX_AGV_crown
+        x = 16
+        y = 9
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_hop }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_ideas = AGV_free
+            country_event = { id = ag_vlad.1 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_vote
+        icon = GFX_AGV_vote
+        x = 14
+        y = 10
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_crown }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_political_power = 55 custom_effect_tooltip = AGV_vote_tt
+            country_event = { id = ag_vlad.2 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_cat
+        icon = GFX_AGV_cat
+        x = 12
+        y = 11
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_vote }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_ideas = AGV_cat
+            country_event = { id = ag_vlad.3 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_watch
+        icon = GFX_AGV_watch
+        x = 18
+        y = 10
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_crown }
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_ideas = AGV_proof
+            country_event = { id = ag_vlad.4 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_sheet
+        icon = GFX_AGV_sheet
+        x = 20
+        y = 11
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_watch }
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            custom_effect_tooltip = AGV_sheet_tt
+            country_event = { id = ag_vlad.5 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_bread
+        icon = GFX_AGV_bread
+        x = 16
+        y = 11
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_vote }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            253 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } add_stability = 0.05
+            country_event = { id = ag_vlad.6 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_hedge
+        icon = GFX_AGV_hedge
+        x = 16
+        y = 12
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_cat }
+        prerequisite = { focus = AUR_v_bread }
+        prerequisite = { focus = AUR_v_sheet }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_ideas = AGV_planning add_political_power = 45
+            country_event = { id = ag_vlad.7 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_sub
+        icon = GFX_AGV_sub
+        x = 16
+        y = 13
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_hedge }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_tech_bonus = { name = AGV_supply_bonus bonus = 0.5 uses = 1 category = industry }
+            country_event = { id = ag_vlad.8 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_core
+        icon = GFX_AGV_core
+        x = 16
+        y = 14
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_sub }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_ideas = AGV_power
+            country_event = { id = ag_vlad.9 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_lever
+        icon = GFX_AGV_lever
+        x = 16
+        y = 15
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_core }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            hidden_effect = { AGV_start_grid = yes } custom_effect_tooltip = AGV_grid_tt
+            country_event = { id = ag_vlad.10 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_five
+        icon = GFX_AGV_five
+        x = 22
+        y = 13
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_hedge }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            army_experience = 25
+            country_event = { id = ag_vlad.11 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_wood
+        icon = GFX_AGV_wood
+        x = 20
+        y = 14
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_five }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            253 = { add_building_construction = { type = bunker level = 2 province = 6269 instant_build = yes } }
+            1082 = { add_building_construction = { type = bunker level = 2 province = 11338 instant_build = yes } }
+            1083 = { add_building_construction = { type = bunker level = 2 province = 357 instant_build = yes } }
+            1084 = { add_building_construction = { type = bunker level = 2 province = 9257 instant_build = yes } }
+            1085 = { add_building_construction = { type = bunker level = 2 province = 11239 instant_build = yes } }
+            country_event = { id = ag_vlad.12 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_phones
+        icon = GFX_AGV_phones
+        x = 24
+        y = 14
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_five }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            custom_effect_tooltip = AGV_teams_tt
+            country_event = { id = ag_vlad.13 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_shield
+        icon = GFX_AGV_shield
+        x = 24
+        y = 15
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_phones }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_ideas = AGV_shields
+            country_event = { id = ag_vlad.14 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_wall
+        icon = GFX_AGV_wall
+        x = 20
+        y = 15
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_wood }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            custom_effect_tooltip = AGV_breach_tt hidden_effect = { set_technology = { AGV_breach = 1 popup = no } }
+            country_event = { id = ag_vlad.15 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_sight
+        icon = GFX_AGV_sight
+        x = 22
+        y = 16
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_wall }
+        prerequisite = { focus = AUR_v_shield }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_ideas = AGV_view
+            country_event = { id = ag_vlad.16 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_horse
+        icon = GFX_AGV_horse
+        x = 10
+        y = 13
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_hedge }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            hidden_effect = { AGV_track_init = yes } add_political_power = 35
+            country_event = { id = ag_vlad.17 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_spring
+        icon = GFX_AGV_spring
+        x = 10
+        y = 14
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_horse }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_tech_bonus = { name = AGV_track_bonus bonus = 0.5 uses = 1 category = industry } custom_effect_tooltip = AGV_shuya_tt
+            country_event = { id = ag_vlad.18 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_saw
+        icon = GFX_AGV_saw
+        x = 8
+        y = 15
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_spring }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            army_experience = 15 custom_effect_tooltip = AGV_kineshma_tt
+            country_event = { id = ag_vlad.19 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_coin
+        icon = GFX_AGV_coin
+        x = 12
+        y = 15
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_spring }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_political_power = 25 custom_effect_tooltip = AGV_yur_tt
+            country_event = { id = ag_vlad.20 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_trap
+        icon = GFX_AGV_trap
+        x = 8
+        y = 16
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_saw }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_ideas = AGV_traps
+            country_event = { id = ag_vlad.21 }
+        }
+    }
+
+    focus = {
+        id = AUR_v_cart
+        icon = GFX_AGV_cart
+        x = 10
+        y = 17
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_coin }
+        prerequisite = { focus = AUR_v_trap }
+        available = { custom_trigger_tooltip = { tooltip = AGV_need_test has_country_flag = AGV_test_done } }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            custom_effect_tooltip = AGV_return_tt
+            country_event = { id = ag_vlad.22 }
         }
     }
 }
