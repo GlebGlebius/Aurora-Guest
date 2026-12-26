@@ -1,0 +1,88 @@
+ideas = {
+    country = {
+        AGM_rail = {
+            picture = AGV_i_cart
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { supply_consumption_factor = -0.08 }
+        }
+        AGM_commute = {
+            picture = AGV_i_watch
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = 0.06 }
+        }
+        AGM_bridge = {
+            picture = AGV_i_wood
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { production_speed_buildings_factor = 0.08 }
+        }
+        AGM_washer = {
+            picture = AGV_i_fan
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { production_factory_efficiency_gain_factor = 0.12 }
+        }
+        AGM_archive = {
+            picture = AGV_i_bulb
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { research_speed_factor = 0.06 }
+        }
+        AGM_clinic = {
+            picture = AGV_i_phones
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_morale_factor = 0.10 }
+        }
+        AGM_paper = {
+            picture = AGV_i_vote
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { consumer_goods_factor = -0.20 }
+        }
+        AGM_hop = {
+            picture = AGV_i_spring
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = 0.04 }
+        }
+        AGM_wind = {
+            picture = AGV_i_sight
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { air_mission_efficiency = 0.06 }
+        }
+        AGM_open = {
+            picture = AGV_i_crown
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { political_power_gain = 0.4 }
+        }
+        AGM_flour = {
+            picture = AGV_i_cat
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { recon_factor = 0.15 }
+        }
+        AGM_horse = {
+            picture = AGV_i_hedge
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = 0.05 }
+        }
+        AGM_laps = {
+            picture = AGV_i_five
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_speed_factor = 0.06 }
+        }
+        AGM_orbit = {
+            picture = AGV_i_void
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { research_speed_factor = 0.05 }
+        }
+    }
+}

@@ -267,6 +267,12 @@ AGK_confirm = {
         else_if = { limit = { check_variable = { agk_id = 5036 } } AGK_answer_5036 = yes }
         else_if = { limit = { check_variable = { agk_id = 5055 } } AGK_answer_5055 = yes }
         else_if = { limit = { check_variable = { agk_id = 5057 } } AGK_answer_5057 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5061 } } AGK_answer_5061 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5064 } } AGK_answer_5064 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5065 } } AGK_answer_5065 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5067 } } AGK_answer_5067 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5069 } } AGK_answer_5069 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5071 } } AGK_answer_5071 = yes }
         else_if = { limit = { check_variable = { agk_id = 7002 } } AGK_answer_7002 = yes }
         else_if = { limit = { check_variable = { agk_id = 7003 } } AGK_answer_7003 = yes }
         else_if = { limit = { check_variable = { agk_id = 7004 } } AGK_answer_7004 = yes }
