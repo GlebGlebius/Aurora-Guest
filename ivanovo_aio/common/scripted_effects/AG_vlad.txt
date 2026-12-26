@@ -1,0 +1,123 @@
+AGV_guard_fx = {
+    if = { limit = { has_idea = AGV_rush } remove_ideas = AGV_rush }
+    if = { limit = { has_idea = AGV_scan } remove_ideas = AGV_scan }
+    add_ideas = AGV_guard
+}
+
+AGV_rush_fx = {
+    if = { limit = { has_idea = AGV_guard } remove_ideas = AGV_guard }
+    if = { limit = { has_idea = AGV_scan } remove_ideas = AGV_scan }
+    add_ideas = AGV_rush
+}
+
+AGV_scan_fx = {
+    if = { limit = { has_idea = AGV_guard } remove_ideas = AGV_guard }
+    if = { limit = { has_idea = AGV_rush } remove_ideas = AGV_rush }
+    add_ideas = AGV_scan
+}
+
+AGV_start_grid = {
+    set_variable = { agv_mw = 70 }
+}
+
+AGV_housing_on_fx = {
+    if = { limit = { NOT = { has_idea = AGV_housing } check_variable = { agv_mw > 14 } } hidden_effect = { subtract_from_variable = { agv_mw = 15 } } add_ideas = AGV_housing }
+}
+
+AGV_housing_off_fx = {
+    if = { limit = { has_idea = AGV_housing } hidden_effect = { add_to_variable = { agv_mw = 15 } } remove_ideas = AGV_housing }
+}
+
+AGV_lab_on_fx = {
+    if = { limit = { NOT = { has_idea = AGV_lab } check_variable = { agv_mw > 24 } } hidden_effect = { subtract_from_variable = { agv_mw = 25 } } add_ideas = AGV_lab }
+}
+
+AGV_lab_off_fx = {
+    if = { limit = { has_idea = AGV_lab } hidden_effect = { add_to_variable = { agv_mw = 25 } } remove_ideas = AGV_lab }
+}
+
+AGV_factory_on_fx = {
+    if = { limit = { NOT = { has_idea = AGV_factory } check_variable = { agv_mw > 29 } } hidden_effect = { subtract_from_variable = { agv_mw = 30 } } add_ideas = AGV_factory }
+}
+
+AGV_factory_off_fx = {
+    if = { limit = { has_idea = AGV_factory } hidden_effect = { add_to_variable = { agv_mw = 30 } } remove_ideas = AGV_factory }
+}
+
+AGV_defence_on_fx = {
+    if = { limit = { NOT = { has_idea = AGV_defence } check_variable = { agv_mw > 24 } } hidden_effect = { subtract_from_variable = { agv_mw = 25 } } add_ideas = AGV_defence }
+}
+
+AGV_defence_off_fx = {
+    if = { limit = { has_idea = AGV_defence } hidden_effect = { add_to_variable = { agv_mw = 25 } } remove_ideas = AGV_defence }
+}
+
+AGV_fun_on_fx = {
+    if = { limit = { NOT = { has_idea = AGV_fun } check_variable = { agv_mw > 19 } } hidden_effect = { subtract_from_variable = { agv_mw = 20 } } add_ideas = AGV_fun }
+}
+
+AGV_fun_off_fx = {
+    if = { limit = { has_idea = AGV_fun } hidden_effect = { add_to_variable = { agv_mw = 20 } } remove_ideas = AGV_fun }
+}
+
+AGV_warp_on_fx = {
+    if = { limit = { NOT = { has_idea = AGV_warp } check_variable = { agv_mw > 39 } } hidden_effect = { subtract_from_variable = { agv_mw = 40 } } add_ideas = AGV_warp }
+}
+
+AGV_warp_off_fx = {
+    if = { limit = { has_idea = AGV_warp } hidden_effect = { add_to_variable = { agv_mw = 40 } } remove_ideas = AGV_warp }
+}
+
+AGV_track_init = {
+    set_variable = { agv_grip = 3 }
+    set_variable = { agv_coins = 0 }
+    set_variable = { agv_sections = 0 }
+}
+
+AGV_track_platform_fx = {
+    hidden_effect = { set_country_flag = AGV_shu set_country_flag = AGV_built_platform add_to_variable = { agv_sections = 1 } add_to_variable = { agv_grip = 2 } add_to_variable = { agv_coins = 0 } }
+}
+
+AGV_track_spring_fx = {
+    hidden_effect = { set_country_flag = AGV_shu set_country_flag = AGV_built_spring add_to_variable = { agv_sections = 1 } add_to_variable = { agv_grip = -1 } add_to_variable = { agv_coins = 1 } }
+}
+
+AGV_track_fan_fx = {
+    hidden_effect = { set_country_flag = AGV_kin set_country_flag = AGV_built_fan add_to_variable = { agv_sections = 1 } add_to_variable = { agv_grip = 1 } add_to_variable = { agv_coins = 1 } }
+}
+
+AGV_track_saw_fx = {
+    hidden_effect = { set_country_flag = AGV_kin set_country_flag = AGV_built_saw add_to_variable = { agv_sections = 1 } add_to_variable = { agv_grip = -2 } add_to_variable = { agv_coins = 3 } }
+}
+
+AGV_track_coin_fx = {
+    hidden_effect = { set_country_flag = AGV_yur set_country_flag = AGV_built_coin add_to_variable = { agv_sections = 1 } add_to_variable = { agv_grip = 1 } add_to_variable = { agv_coins = 1 } }
+}
+
+AGV_track_void_fx = {
+    hidden_effect = { set_country_flag = AGV_yur set_country_flag = AGV_built_void add_to_variable = { agv_sections = 1 } add_to_variable = { agv_grip = -1 } add_to_variable = { agv_coins = 3 } random_list = { 50 = { add_to_variable = { agv_grip = -3 } } 50 = { add_to_variable = { agv_grip = 0 } } } }
+}
+
+AGV_brace_fx = {
+    add_to_variable = { agv_grip = 2 }
+}
+
+AGV_test_fx = {
+    set_country_flag = AGV_test_done country_event = { id = ag_vlad.43 }
+}
+
+AGV_deliver_fx = {
+    custom_effect_tooltip = AGV_bonus
+    custom_effect_tooltip = AGV_module
+    hidden_effect = {
+        set_country_flag = AGV_delivered
+        if = { limit = { check_variable = { agv_coins > 0 } } add_political_power = 12 }
+        if = { limit = { check_variable = { agv_coins > 1 } } add_political_power = 12 }
+        if = { limit = { check_variable = { agv_coins > 2 } } add_political_power = 12 }
+        if = { limit = { check_variable = { agv_coins > 3 } } add_political_power = 12 }
+        if = { limit = { check_variable = { agv_coins > 4 } } add_political_power = 12 }
+        if = { limit = { check_variable = { agv_coins > 5 } } add_political_power = 12 }
+        if = { limit = { check_variable = { agv_coins > 6 } } add_political_power = 12 }
+    }
+    country_event = { id = ag_vlad.44 }
+}

@@ -1,0 +1,491 @@
+add_namespace = ag_vlad
+
+country_event = {
+    id = ag_vlad.1
+    title = ag_vlad.1.t
+    desc = ag_vlad.1.d
+    picture = GFX_AGV_scene_door
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.1.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.2
+    title = ag_vlad.2.t
+    desc = ag_vlad.2.d
+    picture = GFX_AGV_scene_tamara
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.2.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.3
+    title = ag_vlad.3.t
+    desc = ag_vlad.3.d
+    picture = GFX_AGV_scene_cat
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.3.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.4
+    title = ag_vlad.4.t
+    desc = ag_vlad.4.d
+    picture = GFX_AGV_scene_tram
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.4.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.5
+    title = ag_vlad.5.t
+    desc = ag_vlad.5.d
+    picture = GFX_AGV_scene_sheet
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.5.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.6
+    title = ag_vlad.6.t
+    desc = ag_vlad.6.d
+    picture = GFX_AGV_scene_bread
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.6.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.7
+    title = ag_vlad.7.t
+    desc = ag_vlad.7.d
+    picture = GFX_AGV_scene_notes
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.7.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.8
+    title = ag_vlad.8.t
+    desc = ag_vlad.8.d
+    picture = GFX_AGV_scene_sub
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.8.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.9
+    title = ag_vlad.9.t
+    desc = ag_vlad.9.d
+    picture = GFX_AGV_scene_tape
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.9.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.10
+    title = ag_vlad.10.t
+    desc = ag_vlad.10.d
+    picture = GFX_AGV_scene_core
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.10.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.11
+    title = ag_vlad.11.t
+    desc = ag_vlad.11.d
+    picture = GFX_AGV_scene_shift
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.11.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.12
+    title = ag_vlad.12.t
+    desc = ag_vlad.12.d
+    picture = GFX_AGV_scene_handles
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.12.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.14
+    title = ag_vlad.14.t
+    desc = ag_vlad.14.d
+    picture = GFX_AGV_scene_five
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.14.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.15
+    title = ag_vlad.15.t
+    desc = ag_vlad.15.d
+    picture = GFX_AGV_scene_wall
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.15.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.16
+    title = ag_vlad.16.t
+    desc = ag_vlad.16.d
+    picture = GFX_AGV_scene_sausage
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.16.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.17
+    title = ag_vlad.17.t
+    desc = ag_vlad.17.d
+    picture = GFX_AGV_scene_horse
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.17.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.18
+    title = ag_vlad.18.t
+    desc = ag_vlad.18.d
+    picture = GFX_AGV_scene_flags
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.18.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.19
+    title = ag_vlad.19.t
+    desc = ag_vlad.19.d
+    picture = GFX_AGV_scene_saw
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.19.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.20
+    title = ag_vlad.20.t
+    desc = ag_vlad.20.d
+    picture = GFX_AGV_scene_prize
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.20.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.21
+    title = ag_vlad.21.t
+    desc = ag_vlad.21.d
+    picture = GFX_AGV_scene_boot
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.21.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.43
+    title = ag_vlad.43.t
+    desc = ag_vlad.43.d
+    picture = GFX_AGV_scene_flags
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.43.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.44
+    title = ag_vlad.44.t
+    desc = ag_vlad.44.d
+    picture = GFX_AGV_scene_ring
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.44.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.13
+    title = ag_vlad.13.t
+    desc = ag_vlad.13.d
+    picture = GFX_AGV_scene_comms
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.13.option_a
+        ai_chance = { factor = 10 }
+        set_country_flag = AGV_team_ready AGV_guard_fx = yes
+    }
+    option = {
+        name = ag_vlad.13.option_b
+        ai_chance = { factor = 10 }
+        set_country_flag = AGV_team_ready AGV_rush_fx = yes
+    }
+    option = {
+        name = ag_vlad.13.option_c
+        ai_chance = { factor = 10 }
+        set_country_flag = AGV_team_ready AGV_scan_fx = yes
+    }
+}
+
+country_event = {
+    id = ag_vlad.22
+    title = ag_vlad.22.t
+    desc = ag_vlad.22.d
+    picture = GFX_AGV_scene_cart
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.22.option_a
+        trigger = { check_variable = { agv_grip > 2 } }
+        ai_chance = { factor = 10 }
+        army_experience = 20 AGV_deliver_fx = yes
+    }
+    option = {
+        name = ag_vlad.22.option_b
+        trigger = { check_variable = { agv_grip < 3 } check_variable = { agv_coins > 1 } }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGV_spent hidden_effect = { subtract_from_variable = { agv_coins = 2 } } AGV_deliver_fx = yes
+    }
+    option = {
+        name = ag_vlad.22.option_c
+        trigger = { check_variable = { agv_grip < 3 } }
+        ai_chance = { factor = 10 }
+        add_political_power = -30 AGV_deliver_fx = yes
+    }
+}
+
+country_event = {
+    id = ag_vlad.30
+    title = ag_vlad.30.t
+    desc = ag_vlad.30.d
+    picture = GFX_AGV_scene_vote
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.30.option_a
+        ai_chance = { factor = 10 }
+        random_list = { 65 = { country_event = { id = ag_vlad.32 } } 20 = { country_event = { id = ag_vlad.33 } } 15 = { country_event = { id = ag_vlad.35 } } }
+    }
+    option = {
+        name = ag_vlad.30.option_b
+        ai_chance = { factor = 10 }
+        random_list = { 65 = { country_event = { id = ag_vlad.33 } } 20 = { country_event = { id = ag_vlad.34 } } 15 = { country_event = { id = ag_vlad.35 } } }
+    }
+    option = {
+        name = ag_vlad.30.option_c
+        ai_chance = { factor = 10 }
+        random_list = { 65 = { country_event = { id = ag_vlad.34 } } 20 = { country_event = { id = ag_vlad.32 } } 15 = { country_event = { id = ag_vlad.35 } } }
+    }
+}
+
+country_event = {
+    id = ag_vlad.32
+    title = ag_vlad.32.t
+    desc = ag_vlad.32.d
+    picture = GFX_AGV_scene_bread
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.32.option_a
+        add_timed_idea = { idea = AGV_supper days = 60 }
+    }
+}
+
+country_event = {
+    id = ag_vlad.33
+    title = ag_vlad.33.t
+    desc = ag_vlad.33.d
+    picture = GFX_AGV_scene_sheet
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.33.option_a
+        add_timed_idea = { idea = AGV_labvote days = 60 }
+    }
+}
+
+country_event = {
+    id = ag_vlad.34
+    title = ag_vlad.34.t
+    desc = ag_vlad.34.d
+    picture = GFX_AGV_scene_cart
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.34.option_a
+        add_timed_idea = { idea = AGV_market days = 60 }
+    }
+}
+
+country_event = {
+    id = ag_vlad.35
+    title = ag_vlad.35.t
+    desc = ag_vlad.35.d
+    picture = GFX_AGV_scene_cat
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.35.option_a
+        add_timed_idea = { idea = AGV_nap days = 60 }
+    }
+}
+
+country_event = {
+    id = ag_vlad.31
+    title = ag_vlad.31.t
+    desc = ag_vlad.31.d
+    picture = GFX_AGV_scene_sheet
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.31.option_a
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGV_wait_tt hidden_effect = { country_event = { id = ag_vlad.36 days = 10 } }
+    }
+    option = {
+        name = ag_vlad.31.option_b
+        ai_chance = { factor = 10 }
+        add_timed_idea = { idea = AGV_busy days = 7 } add_tech_bonus = { name = AGV_patience bonus = 0.75 uses = 1 category = industry }
+    }
+    option = {
+        name = ag_vlad.31.option_c
+        ai_chance = { factor = 10 }
+        random_list = { 40 = { add_tech_bonus = { name = AGV_patience bonus = 1 uses = 1 category = industry } } 60 = { army_experience = 10 } }
+    }
+    option = {
+        name = ag_vlad.31.option_d
+        ai_chance = { factor = 10 }
+        random_list = { 20 = { add_tech_bonus = { name = AGV_patience bonus = 1 uses = 2 category = industry } } 80 = { add_political_power = 5 } }
+    }
+}
+
+country_event = {
+    id = ag_vlad.36
+    title = ag_vlad.36.t
+    desc = ag_vlad.36.d
+    picture = GFX_AGV_scene_sheet
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.36.option_a
+        add_tech_bonus = { name = AGV_patience bonus = 0.5 uses = 1 category = industry }
+    }
+}
+
+country_event = {
+    id = ag_vlad.40
+    title = ag_vlad.40.t
+    desc = ag_vlad.40.d
+    picture = GFX_AGV_scene_horse
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.40.option_a
+        ai_chance = { factor = 100 }
+        AGV_track_platform_fx = yes
+    }
+    option = {
+        name = ag_vlad.40.option_b
+        ai_chance = { factor = 0 }
+        AGV_track_spring_fx = yes
+    }
+}
+
+country_event = {
+    id = ag_vlad.41
+    title = ag_vlad.41.t
+    desc = ag_vlad.41.d
+    picture = GFX_AGV_scene_saw
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.41.option_a
+        ai_chance = { factor = 100 }
+        AGV_track_fan_fx = yes
+    }
+    option = {
+        name = ag_vlad.41.option_b
+        ai_chance = { factor = 0 }
+        AGV_track_saw_fx = yes
+    }
+}
+
+country_event = {
+    id = ag_vlad.42
+    title = ag_vlad.42.t
+    desc = ag_vlad.42.d
+    picture = GFX_AGV_scene_cart
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.42.option_a
+        ai_chance = { factor = 100 }
+        AGV_track_coin_fx = yes
+    }
+    option = {
+        name = ag_vlad.42.option_b
+        ai_chance = { factor = 0 }
+        AGV_track_void_fx = yes
+    }
+}

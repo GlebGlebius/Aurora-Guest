@@ -1,0 +1,12 @@
+technologies = {
+    AGV_breach = {
+        category_all_infantry = {
+            fort = { attack = 0.25 }
+            urban = { attack = 0.20 }
+        }
+        research_cost = 1
+        start_year = 1936
+        allow = { always = no }
+        ai_will_do = { factor = 0 }
+    }
+}
