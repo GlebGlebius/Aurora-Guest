@@ -1026,3 +1026,252 @@ country_event = {
         }
     }
 }
+
+# Monthly interludes. Recheck leadership on delivery, including after reloads.
+country_event = {
+    id = ag_vlad.72
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    immediate = { AGM_draw_story = yes }
+}
+
+country_event = {
+    id = ag_vlad.60
+    title = ag_vlad.60.t
+    desc = ag_vlad.60.d
+    picture = GFX_AGV_scene_tram
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
+    option = {
+        name = ag_vlad.60.option_a
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        add_timed_idea = { idea = AGM_rail days = 28 }
+    }
+    option = {
+        name = ag_vlad.60.option_b
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        add_timed_idea = { idea = AGM_commute days = 28 }
+    }
+}
+
+country_event = {
+    id = ag_vlad.61
+    title = ag_vlad.61.t
+    desc = ag_vlad.61.d
+    picture = GFX_AGV_scene_bread
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5061 }
+            AGK_queue = yes
+        }
+        else = { AGK_answer_5061 = yes }
+    }
+}
+
+country_event = {
+    id = ag_vlad.62
+    title = ag_vlad.62.t
+    desc = ag_vlad.62.d
+    picture = GFX_AGV_scene_notes
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
+    option = {
+        name = ag_vlad.62.option_a
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        add_timed_idea = { idea = AGM_washer days = 28 }
+    }
+    option = {
+        name = ag_vlad.62.option_b
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        add_timed_idea = { idea = AGM_archive days = 28 }
+    }
+}
+
+country_event = {
+    id = ag_vlad.63
+    title = ag_vlad.63.t
+    desc = ag_vlad.63.d
+    picture = GFX_AGV_scene_comms
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
+    option = {
+        name = ag_vlad.63.option_a
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        add_timed_idea = { idea = AGM_clinic days = 28 }
+    }
+    option = {
+        name = ag_vlad.63.option_b
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        army_experience = 6
+    }
+}
+
+country_event = {
+    id = ag_vlad.64
+    title = ag_vlad.64.t
+    desc = ag_vlad.64.d
+    picture = GFX_AGV_scene_sheet
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5064 }
+            AGK_queue = yes
+        }
+        else = { AGK_answer_5064 = yes }
+    }
+}
+
+country_event = {
+    id = ag_vlad.65
+    title = ag_vlad.65.t
+    desc = ag_vlad.65.d
+    picture = GFX_AGV_scene_shift
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5065 }
+            AGK_queue = yes
+        }
+        else = { AGK_answer_5065 = yes }
+    }
+}
+
+country_event = {
+    id = ag_vlad.66
+    title = ag_vlad.66.t
+    desc = ag_vlad.66.d
+    picture = GFX_AGV_scene_boot
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
+    option = {
+        name = ag_vlad.66.option_a
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        air_experience = 7
+    }
+    option = {
+        name = ag_vlad.66.option_b
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        add_timed_idea = { idea = AGM_wind days = 28 }
+    }
+}
+
+country_event = {
+    id = ag_vlad.67
+    title = ag_vlad.67.t
+    desc = ag_vlad.67.d
+    picture = GFX_AGV_scene_handles
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5067 }
+            AGK_queue = yes
+        }
+        else = { AGK_answer_5067 = yes }
+    }
+}
+
+country_event = {
+    id = ag_vlad.68
+    title = ag_vlad.68.t
+    desc = ag_vlad.68.d
+    picture = GFX_AGV_scene_sausage
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
+    option = {
+        name = ag_vlad.68.option_a
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        add_timed_idea = { idea = AGM_flour days = 28 }
+    }
+    option = {
+        name = ag_vlad.68.option_b
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        add_political_power = 10
+    }
+}
+
+country_event = {
+    id = ag_vlad.69
+    title = ag_vlad.69.t
+    desc = ag_vlad.69.d
+    picture = GFX_AGV_scene_tape
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5069 }
+            AGK_queue = yes
+        }
+        else = { AGK_answer_5069 = yes }
+    }
+}
+
+country_event = {
+    id = ag_vlad.70
+    title = ag_vlad.70.t
+    desc = ag_vlad.70.d
+    picture = GFX_AGV_scene_horse
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
+    option = {
+        name = ag_vlad.70.option_a
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        add_timed_idea = { idea = AGM_horse days = 28 }
+    }
+    option = {
+        name = ag_vlad.70.option_b
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        add_timed_idea = { idea = AGM_laps days = 28 }
+    }
+}
+
+country_event = {
+    id = ag_vlad.71
+    title = ag_vlad.71.t
+    desc = ag_vlad.71.d
+    picture = GFX_AGV_scene_prize
+    is_triggered_only = yes
+    trigger = { AGM_vlad_in_charge = yes }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5071 }
+            AGK_queue = yes
+        }
+        else = { AGK_answer_5071 = yes }
+    }
+}
