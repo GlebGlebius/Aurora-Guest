@@ -1,0 +1,9 @@
+AG_susi_contact_possible = {
+    has_war_with = SOV
+    SOV = { has_capitulated = no }
+    NOT = { country_exists = SUS }
+    260 = {
+        OR = { is_owned_by = SOV is_owned_by = AUR }
+        OR = { is_controlled_by = SOV is_controlled_by = AUR }
+    }
+}

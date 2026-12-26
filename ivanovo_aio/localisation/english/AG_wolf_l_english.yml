@@ -1,7 +1,7 @@
 ﻿l_english:
  AG_wolf_wip: "§YIn development.§! For now, choose “Down with the Captain!” and elect Wol4ok to continue."
  AG_wolf_branch_tt: "Electing Wol4ok reveals §Y9 focuses§! preparing for war with the USSR. Completing “Collect the Soviet Debt” reveals §Y7 more§!."
- AG_wolf_dice_tt: "Wol4ok will run a D&D session.\n§G70%§! — a great evening. Stability §G+10%§!.\n§R30%§! — a disaster. Stability §R−5%§!, political power §R−50§!."
+ AG_wolf_dice_tt: "Wol4ok will run a D&D session.\n§G70%§! — a great evening. Stability §G+10%§!.\n§R30%§! — a disaster. Stability §R-5%§!, political power §R-50§!."
  AG_wolf_guard_tt: "Raise §G12§! equipped infantry divisions with artillery and engineers in Ivanovo and Kineshma. Unlock engineers and improved artillery."
  AG_wolf_convoy_tt: "Raise §G12§! more divisions with two artillery battalions and engineers in Teykovo, Shuya and Yuryevets. Unlock truck production."
  AG_wolf_air_tt: "Receive §G400§! fighters and §G200§! close air support planes in reserve. Deploy them at Ivanovo airfield."
@@ -34,7 +34,7 @@
  ag_wolf.1.t: "Lot No. 1. Everything"
  ag_wolf.1.d: "“Can I buy the whole government?”\nWol4ok lifted his gas mask. The boy who exchanged roubles for tokens outside the hangar was standing on a chair with his hand raised.\n\n“Will you take the debts too?”\nThe boy climbed down, consulted his mother and got back up.\n\n“One token. Hurry, my ride starts in five minutes.”\n\nDown came the gavel. Five minutes later the new owner returned in tears. The carousel attendant wanted a token."
  ag_wolf.1.a: "Give him one on credit."
- ag_wolf.2.t: "Previously on Memetics…"
+ ag_wolf.2.t: "Previously on Memetics..."
  ag_wolf.2.d: "“Gleb, will you run Memetics 2?”\n“No. I spent three evenings drawing a dungeon and you opened a kebab shop in the first room. I never even got to show you the stairs.”\n\nWol4ok quietly took the screen. At seven everyone was there, even Gleb. His character sheet listed his class as Small Business Owner.\n\n“You wake up in the kebab shop. Something is scratching at the door. Gleb, roll Perception.”"
  ag_wolf.2.a: "Roll the d20."
  ag_wolf.3.t: "Preved, Medved!"

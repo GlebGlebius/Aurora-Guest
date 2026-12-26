@@ -204,6 +204,8 @@ ideologies = {
 
 		types = {
 
+			AG_principate = { can_be_randomly_selected = no }
+
 			despotism  = {
 			}
 

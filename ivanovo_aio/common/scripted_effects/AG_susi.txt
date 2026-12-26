@@ -1,0 +1,74 @@
+AG_susi_air = {
+    if = {
+        limit = { has_dlc = "By Blood Alone" }
+        set_technology = {
+            aircraft_construction = 1 iw_small_airframe = 1 basic_small_airframe = 1
+            aa_lmg = 1 early_bombs = 1 engines_1 = 1 engines_2 = 1
+        }
+        create_equipment_variant = {
+            name = "Aquila IX"
+            type = small_plane_airframe_1
+            modules = {
+                fixed_main_weapon_slot = light_mg_4x
+                fixed_auxiliary_weapon_slot_1 = light_mg_4x
+                engine_type_slot = engine_2_1x
+            }
+        }
+        create_equipment_variant = {
+            name = "Aquila XI"
+            type = small_plane_cas_airframe_1
+            modules = {
+                fixed_main_weapon_slot = bomb_locks
+                fixed_auxiliary_weapon_slot_1 = light_mg_2x
+                engine_type_slot = engine_2_1x
+            }
+        }
+        add_equipment_to_stockpile = { type = small_plane_airframe_1 amount = 400 producer = SUS variant_name = "Aquila IX" }
+        add_equipment_to_stockpile = { type = small_plane_cas_airframe_1 amount = 400 producer = SUS variant_name = "Aquila XI" }
+    }
+    else = {
+        set_technology = { early_fighter = 1 fighter1 = 1 CAS1 = 1 }
+        add_equipment_to_stockpile = { type = fighter_equipment_1 amount = 400 producer = SUS }
+        add_equipment_to_stockpile = { type = CAS_equipment_1 amount = 400 producer = SUS }
+    }
+}
+
+# AUR scope. Ownership precedes the subject relationship and the call into the existing war.
+AG_susi_campaign = {
+    260 = { add_core_of = SUS }
+    SUS = {
+        transfer_state = 260
+        set_capital = { state = 260 remember_old_capital = no }
+    }
+    set_autonomy = { target = SUS autonomy_state = autonomy_puppet freedom_level = 0.50 }
+    SUS = {
+        set_politics = { ruling_party = neutrality elections_allowed = no }
+        set_popularities = { neutrality = 100 }
+        set_stability = 0.85
+        set_war_support = 0.95
+        activate_advisor = SUS_passres
+        activate_advisor = SUS_saphels
+        add_ideas = AG_susi_legions
+        add_manpower = 480000
+        army_experience = 125
+        260 = {
+            add_extra_state_shared_building_slots = 5
+            add_building_construction = { type = arms_factory level = 4 instant_build = yes }
+            add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+            add_building_construction = { type = air_base level = 4 instant_build = yes }
+        }
+        load_oob = "SUS_campaign"
+        add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 24000 producer = SUS }
+        add_equipment_to_stockpile = { type = artillery_equipment_2 amount = 2200 producer = SUS }
+        add_equipment_to_stockpile = { type = support_equipment_1 amount = 1300 producer = SUS }
+        add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 2500 producer = SUS }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 50 producer = SUS }
+        AG_susi_air = yes
+        if = {
+            limit = { NOT = { has_war_with = SOV } }
+            add_to_war = { targeted_alliance = AUR enemy = SOV hostility_reason = asked_to_join }
+        }
+    }
+    SOV = { add_ideas = AG_final_half_price }
+    set_country_flag = AG_susi_deployed
+}
