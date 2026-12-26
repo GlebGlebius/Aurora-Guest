@@ -1,0 +1,181 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AGB_saline"
+        texturefile = "gfx/interface/goals/AGB_saline.dds"
+    }
+    spriteType = {
+        name = "GFX_AGB_saline_shine"
+        texturefile = "gfx/interface/goals/AGB_saline.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGB_saline.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGB_mate"
+        texturefile = "gfx/interface/goals/AGB_mate.dds"
+    }
+    spriteType = {
+        name = "GFX_AGB_mate_shine"
+        texturefile = "gfx/interface/goals/AGB_mate.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGB_mate.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGB_paw"
+        texturefile = "gfx/interface/goals/AGB_paw.dds"
+    }
+    spriteType = {
+        name = "GFX_AGB_paw_shine"
+        texturefile = "gfx/interface/goals/AGB_paw.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGB_paw.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGB_ring"
+        texturefile = "gfx/interface/goals/AGB_ring.dds"
+    }
+    spriteType = {
+        name = "GFX_AGB_ring_shine"
+        texturefile = "gfx/interface/goals/AGB_ring.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGB_ring.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_baro_event_fault"
+        texturefile = "gfx/event_pictures/AGB_fault.dds"
+    }
+    spriteType = {
+        name = "GFX_baro_event_mate"
+        texturefile = "gfx/event_pictures/AGB_mate.dds"
+    }
+    spriteType = {
+        name = "GFX_baro_event_paw"
+        texturefile = "gfx/event_pictures/AGB_paw.dds"
+    }
+    spriteType = {
+        name = "GFX_baro_event_repair"
+        texturefile = "gfx/event_pictures/AGB_repair.dds"
+    }
+    spriteType = {
+        name = "GFX_baro_event_ring"
+        texturefile = "gfx/event_pictures/AGB_ring.dds"
+    }
+    spriteType = {
+        name = "GFX_baro_event_saline"
+        texturefile = "gfx/event_pictures/AGB_saline.dds"
+    }
+    spriteType = {
+        name = "GFX_baro_event_tape"
+        texturefile = "gfx/event_pictures/AGB_tape.dds"
+    }
+    spriteType = {
+        name = "GFX_baro_event_warn"
+        texturefile = "gfx/event_pictures/AGB_warn.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGB_alarm"
+        texturefile = "gfx/interface/ideas/AGB_alarm.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGB_ring"
+        texturefile = "gfx/interface/ideas/AGB_ring.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGB_saline"
+        texturefile = "gfx/interface/ideas/AGB_saline.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGB_alarm"
+        texturefile = "gfx/interface/decisions/AGB_alarm.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGB_boost"
+        texturefile = "gfx/interface/decisions/AGB_boost.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGB_cold"
+        texturefile = "gfx/interface/decisions/AGB_cold.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGB_mate"
+        texturefile = "gfx/interface/decisions/AGB_mate.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGB_ring"
+        texturefile = "gfx/interface/decisions/AGB_ring.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGB_vlad"
+        texturefile = "gfx/interface/decisions/AGB_vlad.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGB_wrench"
+        texturefile = "gfx/interface/decisions/AGB_wrench.dds"
+    }
+    spriteType = {
+        name = "GFX_AGB_gui_heat"
+        texturefile = "gfx/interface/AG_baro/AGB_heat.dds"
+        noOfFrames = 11
+    }
+    spriteType = {
+        name = "GFX_AGB_gui_hp"
+        texturefile = "gfx/interface/AG_baro/AGB_hp.dds"
+        noOfFrames = 11
+    }
+    spriteType = {
+        name = "GFX_AGB_gui_load"
+        texturefile = "gfx/interface/AG_baro/AGB_load.dds"
+        noOfFrames = 11
+    }
+    spriteType = {
+        name = "GFX_AGB_gui_panel"
+        texturefile = "gfx/interface/AG_baro/AGB_panel.dds"
+    }
+}

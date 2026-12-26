@@ -1,0 +1,258 @@
+AGB_capacity = {
+    set_variable = { agb_cap = 70 }
+    if = { limit = { check_variable = { agb_watch = 1 } } set_variable = { agb_peak = 110 } }
+    else = { set_variable = { agb_peak = 100 } }
+    if = { limit = { has_completed_focus = AUR_b_ring } add_to_variable = { agb_peak = 20 } }
+    if = { limit = { check_variable = { agb_down > 0 } } set_variable = { agb_cap = 0 } }
+    else_if = { limit = { check_variable = { agb_boost > 0 } } set_variable = { agb_cap = agb_peak } }
+}
+
+AGB_tally = {
+    set_variable = { agb_load = 0 }
+    if = { limit = { has_idea = AGV_housing } add_to_variable = { agb_load = 15 } }
+    if = { limit = { has_idea = AGV_lab } add_to_variable = { agb_load = 25 } }
+    if = { limit = { has_idea = AGV_factory } add_to_variable = { agb_load = 30 } }
+    if = { limit = { has_idea = AGV_defence } add_to_variable = { agb_load = 25 } }
+    if = { limit = { has_idea = AGV_fun } add_to_variable = { agb_load = 20 } }
+    if = { limit = { has_idea = AGV_warp } add_to_variable = { agb_load = 40 } }
+    set_variable = { agv_mw = agb_cap }
+    subtract_from_variable = { agv_mw = agb_load }
+}
+
+AGB_gauges = {
+    set_temp_variable = { agb_pct = agb_load }
+    if = { limit = { check_variable = { agb_cap > 0 } } multiply_temp_variable = { agb_pct = 100 } divide_temp_variable = { agb_pct = agb_cap } }
+    if = { limit = { check_variable = { agb_pct < 1 } } set_variable = { agb_load_bar = 1 } }
+    else_if = { limit = { check_variable = { agb_pct < 11 } } set_variable = { agb_load_bar = 2 } }
+    else_if = { limit = { check_variable = { agb_pct < 21 } } set_variable = { agb_load_bar = 3 } }
+    else_if = { limit = { check_variable = { agb_pct < 31 } } set_variable = { agb_load_bar = 4 } }
+    else_if = { limit = { check_variable = { agb_pct < 41 } } set_variable = { agb_load_bar = 5 } }
+    else_if = { limit = { check_variable = { agb_pct < 51 } } set_variable = { agb_load_bar = 6 } }
+    else_if = { limit = { check_variable = { agb_pct < 61 } } set_variable = { agb_load_bar = 7 } }
+    else_if = { limit = { check_variable = { agb_pct < 71 } } set_variable = { agb_load_bar = 8 } }
+    else_if = { limit = { check_variable = { agb_pct < 81 } } set_variable = { agb_load_bar = 9 } }
+    else_if = { limit = { check_variable = { agb_pct < 91 } } set_variable = { agb_load_bar = 10 } }
+    else = { set_variable = { agb_load_bar = 11 } }
+    if = { limit = { check_variable = { agb_heat < 1 } } set_variable = { agb_heat_bar = 1 } }
+    else_if = { limit = { check_variable = { agb_heat < 11 } } set_variable = { agb_heat_bar = 2 } }
+    else_if = { limit = { check_variable = { agb_heat < 21 } } set_variable = { agb_heat_bar = 3 } }
+    else_if = { limit = { check_variable = { agb_heat < 31 } } set_variable = { agb_heat_bar = 4 } }
+    else_if = { limit = { check_variable = { agb_heat < 41 } } set_variable = { agb_heat_bar = 5 } }
+    else_if = { limit = { check_variable = { agb_heat < 51 } } set_variable = { agb_heat_bar = 6 } }
+    else_if = { limit = { check_variable = { agb_heat < 61 } } set_variable = { agb_heat_bar = 7 } }
+    else_if = { limit = { check_variable = { agb_heat < 71 } } set_variable = { agb_heat_bar = 8 } }
+    else_if = { limit = { check_variable = { agb_heat < 81 } } set_variable = { agb_heat_bar = 9 } }
+    else_if = { limit = { check_variable = { agb_heat < 91 } } set_variable = { agb_heat_bar = 10 } }
+    else = { set_variable = { agb_heat_bar = 11 } }
+    if = { limit = { check_variable = { agb_hp < 1 } } set_variable = { agb_hp_bar = 1 } }
+    else_if = { limit = { check_variable = { agb_hp < 11 } } set_variable = { agb_hp_bar = 2 } }
+    else_if = { limit = { check_variable = { agb_hp < 21 } } set_variable = { agb_hp_bar = 3 } }
+    else_if = { limit = { check_variable = { agb_hp < 31 } } set_variable = { agb_hp_bar = 4 } }
+    else_if = { limit = { check_variable = { agb_hp < 41 } } set_variable = { agb_hp_bar = 5 } }
+    else_if = { limit = { check_variable = { agb_hp < 51 } } set_variable = { agb_hp_bar = 6 } }
+    else_if = { limit = { check_variable = { agb_hp < 61 } } set_variable = { agb_hp_bar = 7 } }
+    else_if = { limit = { check_variable = { agb_hp < 71 } } set_variable = { agb_hp_bar = 8 } }
+    else_if = { limit = { check_variable = { agb_hp < 81 } } set_variable = { agb_hp_bar = 9 } }
+    else_if = { limit = { check_variable = { agb_hp < 91 } } set_variable = { agb_hp_bar = 10 } }
+    else = { set_variable = { agb_hp_bar = 11 } }
+}
+
+AGB_refresh = {
+    AGB_capacity = yes
+    AGB_tally = yes
+    if = { limit = { check_variable = { agv_mw < 0 } has_idea = AGV_fun } remove_ideas = AGV_fun AGB_tally = yes }
+    if = { limit = { check_variable = { agv_mw < 0 } has_idea = AGV_factory } remove_ideas = AGV_factory AGB_tally = yes }
+    if = { limit = { check_variable = { agv_mw < 0 } has_idea = AGV_defence } remove_ideas = AGV_defence AGB_tally = yes }
+    if = { limit = { check_variable = { agv_mw < 0 } has_idea = AGV_housing } remove_ideas = AGV_housing AGB_tally = yes }
+    if = { limit = { check_variable = { agv_mw < 0 } has_idea = AGV_lab } remove_ideas = AGV_lab AGB_tally = yes }
+    if = { limit = { check_variable = { agv_mw < 0 } has_idea = AGV_warp } remove_ideas = AGV_warp AGB_tally = yes }
+    AGB_gauges = yes
+}
+
+AGB_install = {
+    if = {
+        limit = { NOT = { has_country_flag = AGB_ready } }
+        set_country_flag = AGB_ready
+        set_variable = { agb_heat = 20 }
+        set_variable = { agb_hp = 100 }
+        set_variable = { agb_boost = 0 }
+        set_variable = { agb_down = 0 }
+        set_variable = { agb_watch = 1 }
+        set_variable = { agb_scan = 0 }
+        set_variable = { agb_paw_timer = 21 }
+        set_variable = { agb_faults = 0 }
+        set_variable = { agb_pet = 0 }
+        set_variable = { agb_last = 0 }
+        AGB_refresh = yes
+    }
+}
+
+AGB_begin = {
+    if = { limit = { AGB_can_start = yes } set_variable = { agb_boost = 7 } AGB_refresh = yes }
+}
+
+AGB_stop = {
+    set_variable = { agb_boost = 0 }
+    if = { limit = { NOT = { has_country_flag = AGB_calibrated } } set_variable = { agb_scan = 0 } }
+    AGB_refresh = yes
+}
+
+AGB_cool = {
+    add_to_variable = { agb_heat = -30 }
+    clamp_variable = { var = agb_heat min = 20 max = 100 }
+    AGB_gauges = yes
+}
+
+AGB_isolate = {
+    if = { limit = { has_idea = AGV_power } remove_ideas = AGV_power }
+    AGB_stop = yes
+}
+
+AGB_service = {
+    set_variable = { agb_down = 3 }
+    AGB_isolate = yes
+}
+
+AGB_reboot = {
+    set_variable = { agb_down = 0 }
+    set_variable = { agb_heat = 20 }
+    set_variable = { agb_hp = 100 }
+    if = {
+        limit = { has_country_flag = AGB_broken }
+        set_variable = { agb_hp = 75 }
+        remove_ideas = AGB_blackout
+        clr_country_flag = AGB_broken
+    }
+    clr_country_flag = AGB_alert
+    if = { limit = { NOT = { has_idea = AGV_power } } add_ideas = AGV_power }
+    AGB_refresh = yes
+    country_event = { id = ag_vlad.53 }
+}
+
+AGB_fault = {
+    add_to_variable = { agb_faults = 1 }
+    set_country_flag = AGB_broken
+    set_variable = { agb_down = 5 }
+    AGB_isolate = yes
+    add_ideas = AGB_blackout
+    add_stability = -0.03
+    if = { limit = { check_variable = { agb_watch = 1 } } country_event = { id = ag_vlad.50 } }
+    else = { country_event = { id = ag_vlad.51 } }
+}
+
+AGB_safety = {
+    if = {
+        limit = { check_variable = { agb_watch = 3 } AGB_running = yes AGB_danger = yes }
+        set_country_flag = AGB_alert
+        AGB_stop = yes
+        country_event = { id = ag_vlad.52 }
+    }
+    else_if = {
+        limit = { AGB_critical = yes }
+        AGB_fault = yes
+    }
+    else_if = {
+        limit = { AGB_danger = yes NOT = { has_country_flag = AGB_alert } }
+        set_country_flag = AGB_alert
+        country_event = { id = ag_vlad.49 }
+    }
+    else_if = {
+        limit = { check_variable = { agb_heat < 70 } check_variable = { agb_hp > 34 } }
+        clr_country_flag = AGB_alert
+    }
+}
+
+AGB_advance = {
+    if = {
+        limit = { AGB_running = yes }
+        if = {
+            limit = { check_variable = { agb_load > 100 } }
+            add_to_variable = { agb_heat = 15 }
+            add_to_variable = { agb_hp = -3 }
+        }
+        else_if = {
+            limit = { check_variable = { agb_load > 70 } }
+            add_to_variable = { agb_heat = 11 }
+            add_to_variable = { agb_hp = -2 }
+        }
+        else = {
+            add_to_variable = { agb_heat = 8 }
+            add_to_variable = { agb_hp = -1 }
+        }
+        if = {
+            limit = { check_variable = { agb_watch = 2 } }
+            add_to_variable = { agb_heat = -2 }
+            add_to_variable = { agb_hp = 1 }
+        }
+    }
+    else_if = {
+        limit = { check_variable = { agb_load < 41 } }
+        add_to_variable = { agb_heat = -6 }
+        add_to_variable = { agb_hp = 1 }
+    }
+    else = { add_to_variable = { agb_heat = -2 } }
+    clamp_variable = { var = agb_heat min = 20 max = 100 }
+    clamp_variable = { var = agb_hp min = 0 max = 100 }
+}
+
+AGB_calibrate = {
+    if = {
+        limit = { NOT = { has_country_flag = AGB_calibrated } }
+        if = {
+            limit = { AGB_can_scan = yes }
+            add_to_variable = { agb_scan = 1 }
+            if = {
+                limit = { check_variable = { agb_scan > 4 } }
+                set_country_flag = AGB_calibrated
+                add_ideas = AGB_reference
+                add_political_power = 60
+                country_event = { id = ag_vlad.54 }
+            }
+        }
+        else = { set_variable = { agb_scan = 0 } }
+    }
+}
+
+AGB_pet = {
+    if = {
+        limit = { has_completed_focus = AUR_b_paw }
+        add_to_variable = { agb_paw_timer = -1 }
+        if = {
+            limit = { check_variable = { agb_paw_timer < 1 } NOT = { AGB_danger = yes } }
+            set_variable = { agb_paw_timer = 45 }
+            random_list = {
+                10 = { modifier = { factor = 0 check_variable = { agb_pet = 1 } } set_variable = { agb_pet = 1 } country_event = { id = ag_vlad.55 } }
+                10 = { modifier = { factor = 0 check_variable = { agb_pet = 2 } } set_variable = { agb_pet = 2 } country_event = { id = ag_vlad.56 } }
+                10 = { modifier = { factor = 0 check_variable = { agb_pet = 3 } } set_variable = { agb_pet = 3 } country_event = { id = ag_vlad.57 } }
+            }
+        }
+    }
+}
+
+AGB_day = {
+    if = {
+        limit = { NOT = { has_country_flag = AGB_ready } }
+        AGB_install = yes
+    }
+    else_if = {
+        limit = { check_variable = { agb_down > 0 } }
+        add_to_variable = { agb_down = -1 }
+        if = { limit = { check_variable = { agb_down < 1 } } AGB_reboot = yes }
+    }
+    else = {
+        AGB_refresh = yes
+        AGB_advance = yes
+        AGB_safety = yes
+        if = {
+            limit = { AGB_online = yes }
+            AGB_calibrate = yes
+            if = {
+                limit = { AGB_running = yes }
+                add_to_variable = { agb_boost = -1 }
+                if = { limit = { check_variable = { agb_boost = 0 } } AGB_stop = yes }
+            }
+            AGB_pet = yes
+        }
+        AGB_gauges = yes
+    }
+}

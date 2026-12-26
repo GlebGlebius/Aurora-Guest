@@ -1,0 +1,22 @@
+ideas = {
+    country = {
+        AGB_saline = {
+            picture = AGB_saline
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { attrition = -0.20 army_morale_factor = 0.15 }
+        }
+        AGB_blackout = {
+            picture = AGB_alarm
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = -0.15 }
+        }
+        AGB_reference = {
+            picture = AGB_ring
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { research_speed_factor = 0.05 production_speed_buildings_factor = 0.05 }
+        }
+    }
+}
