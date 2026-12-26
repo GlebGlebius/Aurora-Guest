@@ -1,0 +1,11 @@
+on_actions = {
+    on_monthly_AUR = {
+        effect = {
+            if = {
+                limit = { AGM_vlad_in_charge = yes }
+                # One delivery per calendar month. Delay is shorter than February.
+                country_event = { id = ag_vlad.72 days = 3 random_days = 14 }
+            }
+        }
+    }
+}

@@ -1,0 +1,170 @@
+AGM_draw_story = {
+    if = {
+        limit = {
+            has_country_flag = AGM_seen_60
+            has_country_flag = AGM_seen_61
+            has_country_flag = AGM_seen_62
+            has_country_flag = AGM_seen_63
+            has_country_flag = AGM_seen_64
+            has_country_flag = AGM_seen_65
+            has_country_flag = AGM_seen_66
+            has_country_flag = AGM_seen_67
+            has_country_flag = AGM_seen_68
+            has_country_flag = AGM_seen_69
+            has_country_flag = AGM_seen_70
+            has_country_flag = AGM_seen_71
+        }
+        clr_country_flag = AGM_seen_60
+        clr_country_flag = AGM_seen_61
+        clr_country_flag = AGM_seen_62
+        clr_country_flag = AGM_seen_63
+        clr_country_flag = AGM_seen_64
+        clr_country_flag = AGM_seen_65
+        clr_country_flag = AGM_seen_66
+        clr_country_flag = AGM_seen_67
+        clr_country_flag = AGM_seen_68
+        clr_country_flag = AGM_seen_69
+        clr_country_flag = AGM_seen_70
+        clr_country_flag = AGM_seen_71
+    }
+    random_list = {
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_60 check_variable = { agm_last = 60 } }
+            }
+            set_country_flag = AGM_seen_60
+            set_variable = { agm_last = 60 }
+            country_event = { id = ag_vlad.60 }
+        }
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_61 check_variable = { agm_last = 61 } }
+            }
+            set_country_flag = AGM_seen_61
+            set_variable = { agm_last = 61 }
+            country_event = { id = ag_vlad.61 }
+        }
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_62 check_variable = { agm_last = 62 } }
+            }
+            set_country_flag = AGM_seen_62
+            set_variable = { agm_last = 62 }
+            country_event = { id = ag_vlad.62 }
+        }
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_63 check_variable = { agm_last = 63 } }
+            }
+            set_country_flag = AGM_seen_63
+            set_variable = { agm_last = 63 }
+            country_event = { id = ag_vlad.63 }
+        }
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_64 check_variable = { agm_last = 64 } }
+            }
+            set_country_flag = AGM_seen_64
+            set_variable = { agm_last = 64 }
+            country_event = { id = ag_vlad.64 }
+        }
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_65 check_variable = { agm_last = 65 } }
+            }
+            set_country_flag = AGM_seen_65
+            set_variable = { agm_last = 65 }
+            country_event = { id = ag_vlad.65 }
+        }
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_66 check_variable = { agm_last = 66 } }
+            }
+            set_country_flag = AGM_seen_66
+            set_variable = { agm_last = 66 }
+            country_event = { id = ag_vlad.66 }
+        }
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_67 check_variable = { agm_last = 67 } }
+            }
+            set_country_flag = AGM_seen_67
+            set_variable = { agm_last = 67 }
+            country_event = { id = ag_vlad.67 }
+        }
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_68 check_variable = { agm_last = 68 } }
+            }
+            set_country_flag = AGM_seen_68
+            set_variable = { agm_last = 68 }
+            country_event = { id = ag_vlad.68 }
+        }
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_69 check_variable = { agm_last = 69 } }
+            }
+            set_country_flag = AGM_seen_69
+            set_variable = { agm_last = 69 }
+            country_event = { id = ag_vlad.69 }
+        }
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_70 check_variable = { agm_last = 70 } }
+            }
+            set_country_flag = AGM_seen_70
+            set_variable = { agm_last = 70 }
+            country_event = { id = ag_vlad.70 }
+        }
+        10 = {
+            modifier = {
+                factor = 0
+                OR = { has_country_flag = AGM_seen_71 check_variable = { agm_last = 71 } }
+            }
+            set_country_flag = AGM_seen_71
+            set_variable = { agm_last = 71 }
+            country_event = { id = ag_vlad.71 }
+        }
+    }
+}
+
+# ag_vlad.61.option_a
+AGK_answer_5061 = {
+    add_timed_idea = { idea = AGM_bridge days = 28 }
+}
+
+# ag_vlad.64.option_a
+AGK_answer_5064 = {
+    add_timed_idea = { idea = AGM_paper days = 28 }
+}
+
+# ag_vlad.65.option_a
+AGK_answer_5065 = {
+    add_timed_idea = { idea = AGM_hop days = 28 }
+}
+
+# ag_vlad.67.option_a
+AGK_answer_5067 = {
+    add_timed_idea = { idea = AGM_open days = 28 }
+}
+
+# ag_vlad.69.option_a
+AGK_answer_5069 = {
+    add_political_power = 9
+}
+
+# ag_vlad.71.option_a
+AGK_answer_5071 = {
+    add_timed_idea = { idea = AGM_orbit days = 28 }
+}
