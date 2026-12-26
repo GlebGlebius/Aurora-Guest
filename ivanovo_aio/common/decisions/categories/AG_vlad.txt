@@ -1,0 +1,27 @@
+AGV_council = {
+    icon = AGV_c_cat
+    allowed = { original_tag = AUR }
+    visible_when_empty = no
+    visible = { has_country_flag = AG_seated_hop has_government = ag_communes has_completed_focus = AUR_v_vote }
+}
+
+AGV_squad = {
+    icon = AGV_c_shield
+    allowed = { original_tag = AUR }
+    visible_when_empty = no
+    visible = { has_country_flag = AG_seated_hop has_government = ag_communes has_completed_focus = AUR_v_phones }
+}
+
+AGV_grid = {
+    icon = AGV_c_core
+    allowed = { original_tag = AUR }
+    visible_when_empty = no
+    visible = { has_country_flag = AG_seated_hop has_government = ag_communes has_completed_focus = AUR_v_lever }
+}
+
+AGV_course = {
+    icon = AGV_c_horse
+    allowed = { original_tag = AUR }
+    visible_when_empty = no
+    visible = { has_country_flag = AG_seated_hop has_government = ag_communes has_completed_focus = AUR_v_spring }
+}

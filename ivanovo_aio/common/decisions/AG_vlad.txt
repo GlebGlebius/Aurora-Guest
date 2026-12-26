@@ -1,0 +1,208 @@
+AGV_council = {
+    AGV_d_assembly = {
+        icon = AGV_d_vote
+        allowed = { original_tag = AUR }
+        days_re_enable = 60
+        cost = 0
+        complete_effect = { country_event = { id = ag_vlad.30 } }
+        ai_will_do = { factor = 2 }
+    }
+    AGV_d_paper = {
+        icon = AGV_d_sheet
+        allowed = { original_tag = AUR }
+        visible = { has_completed_focus = AUR_v_sheet }
+        days_re_enable = 45
+        cost = 0
+        complete_effect = { country_event = { id = ag_vlad.31 } }
+        ai_will_do = { factor = 1 }
+    }
+}
+
+AGV_squad = {
+    AGV_d_guard = {
+        icon = AGV_d_wood
+        allowed = { original_tag = AUR }
+        visible = { NOT = { has_idea = AGV_guard } has_country_flag = AGV_team_ready }
+        cost = 15
+        complete_effect = { AGV_guard_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+    AGV_d_rush = {
+        icon = AGV_d_five
+        allowed = { original_tag = AUR }
+        visible = { NOT = { has_idea = AGV_rush } has_country_flag = AGV_team_ready }
+        cost = 15
+        complete_effect = { AGV_rush_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+    AGV_d_scan = {
+        icon = AGV_d_phones
+        allowed = { original_tag = AUR }
+        visible = { NOT = { has_idea = AGV_scan } has_country_flag = AGV_team_ready }
+        cost = 15
+        complete_effect = { AGV_scan_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+}
+
+AGV_grid = {
+    AGV_d_housing_on = {
+        icon = AGV_d_bread
+        allowed = { original_tag = AUR }
+        visible = { NOT = { has_idea = AGV_housing } }
+        available = { custom_trigger_tooltip = { tooltip = AGV_need_housing check_variable = { agv_mw > 14 } } }
+        cost = 0
+        complete_effect = { AGV_housing_on_fx = yes }
+        ai_will_do = { factor = 2 }
+    }
+    AGV_d_housing_off = {
+        icon = AGV_d_bread
+        allowed = { original_tag = AUR }
+        visible = { has_idea = AGV_housing }
+        cost = 0
+        complete_effect = { AGV_housing_off_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+    AGV_d_lab_on = {
+        icon = AGV_d_bulb
+        allowed = { original_tag = AUR }
+        visible = { NOT = { has_idea = AGV_lab } }
+        available = { custom_trigger_tooltip = { tooltip = AGV_need_lab check_variable = { agv_mw > 24 } } }
+        cost = 0
+        complete_effect = { AGV_lab_on_fx = yes }
+        ai_will_do = { factor = 2 }
+    }
+    AGV_d_lab_off = {
+        icon = AGV_d_bulb
+        allowed = { original_tag = AUR }
+        visible = { has_idea = AGV_lab }
+        cost = 0
+        complete_effect = { AGV_lab_off_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+    AGV_d_factory_on = {
+        icon = AGV_d_fan
+        allowed = { original_tag = AUR }
+        visible = { NOT = { has_idea = AGV_factory } }
+        available = { custom_trigger_tooltip = { tooltip = AGV_need_factory check_variable = { agv_mw > 29 } } }
+        cost = 0
+        complete_effect = { AGV_factory_on_fx = yes }
+        ai_will_do = { factor = 2 }
+    }
+    AGV_d_factory_off = {
+        icon = AGV_d_fan
+        allowed = { original_tag = AUR }
+        visible = { has_idea = AGV_factory }
+        cost = 0
+        complete_effect = { AGV_factory_off_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+    AGV_d_defence_on = {
+        icon = AGV_d_shield
+        allowed = { original_tag = AUR }
+        visible = { NOT = { has_idea = AGV_defence } }
+        available = { custom_trigger_tooltip = { tooltip = AGV_need_defence check_variable = { agv_mw > 24 } } }
+        cost = 0
+        complete_effect = { AGV_defence_on_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+    AGV_d_defence_off = {
+        icon = AGV_d_shield
+        allowed = { original_tag = AUR }
+        visible = { has_idea = AGV_defence }
+        cost = 0
+        complete_effect = { AGV_defence_off_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+    AGV_d_fun_on = {
+        icon = AGV_d_hedge
+        allowed = { original_tag = AUR }
+        visible = { NOT = { has_idea = AGV_fun } }
+        available = { custom_trigger_tooltip = { tooltip = AGV_need_fun check_variable = { agv_mw > 19 } } }
+        cost = 0
+        complete_effect = { AGV_fun_on_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+    AGV_d_fun_off = {
+        icon = AGV_d_hedge
+        allowed = { original_tag = AUR }
+        visible = { has_idea = AGV_fun }
+        cost = 0
+        complete_effect = { AGV_fun_off_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+    AGV_d_warp_on = {
+        icon = AGV_d_void
+        allowed = { original_tag = AUR }
+        visible = { NOT = { has_idea = AGV_warp } }
+        available = { custom_trigger_tooltip = { tooltip = AGV_need_warp check_variable = { agv_mw > 39 } } }
+        cost = 0
+        complete_effect = { AGV_warp_on_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+    AGV_d_warp_off = {
+        icon = AGV_d_void
+        allowed = { original_tag = AUR }
+        visible = { has_idea = AGV_warp }
+        cost = 0
+        complete_effect = { AGV_warp_off_fx = yes }
+        ai_will_do = { factor = 0 }
+    }
+}
+
+AGV_course = {
+    AGV_d_shu = {
+        icon = AGV_d_spring
+        allowed = { original_tag = AUR }
+        state_target = yes
+        targets = { 1083 }
+        on_map_mode = map_and_decisions_view
+        visible = { has_completed_focus = AUR_v_spring NOT = { has_country_flag = AGV_shu } }
+        fire_only_once = yes
+        cost = 0
+        complete_effect = { country_event = { id = ag_vlad.40 } }
+        ai_will_do = { factor = 5 }
+    }
+    AGV_d_kin = {
+        icon = AGV_d_saw
+        allowed = { original_tag = AUR }
+        state_target = yes
+        targets = { 1084 }
+        on_map_mode = map_and_decisions_view
+        visible = { has_completed_focus = AUR_v_saw NOT = { has_country_flag = AGV_kin } }
+        fire_only_once = yes
+        cost = 0
+        complete_effect = { country_event = { id = ag_vlad.41 } }
+        ai_will_do = { factor = 5 }
+    }
+    AGV_d_yur = {
+        icon = AGV_d_coin
+        allowed = { original_tag = AUR }
+        state_target = yes
+        targets = { 1085 }
+        on_map_mode = map_and_decisions_view
+        visible = { has_completed_focus = AUR_v_coin NOT = { has_country_flag = AGV_yur } }
+        fire_only_once = yes
+        cost = 0
+        complete_effect = { country_event = { id = ag_vlad.42 } }
+        ai_will_do = { factor = 5 }
+    }
+    AGV_d_brace = {
+        icon = AGV_d_trap
+        allowed = { original_tag = AUR }
+        visible = { check_variable = { agv_grip < 3 } NOT = { has_country_flag = AGV_delivered } }
+        days_re_enable = 1
+        cost = 10
+        complete_effect = { AGV_brace_fx = yes }
+        ai_will_do = { factor = 2 }
+    }
+    AGV_d_test = {
+        icon = AGV_d_cart
+        allowed = { original_tag = AUR }
+        available = { custom_trigger_tooltip = { tooltip = AGV_three check_variable = { agv_sections > 2 } } custom_trigger_tooltip = { tooltip = AGV_min check_variable = { agv_grip > -1 } } }
+        fire_only_once = yes
+        cost = 0
+        complete_effect = { AGV_test_fx = yes }
+        ai_will_do = { factor = 5 }
+    }
+}
