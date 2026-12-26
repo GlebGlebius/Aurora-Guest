@@ -7,8 +7,12 @@ country_event = {
     picture = GFX_AGV_scene_door
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.1.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5001 } AGK_queue = yes
+        }
     }
 }
 
@@ -19,8 +23,12 @@ country_event = {
     picture = GFX_AGV_scene_tamara
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.2.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5002 } AGK_queue = yes
+        }
     }
 }
 
@@ -31,8 +39,12 @@ country_event = {
     picture = GFX_AGV_scene_cat
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.3.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5003 } AGK_queue = yes
+        }
     }
 }
 
@@ -43,8 +55,12 @@ country_event = {
     picture = GFX_AGV_scene_tram
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.4.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5004 } AGK_queue = yes
+        }
     }
 }
 
@@ -55,8 +71,12 @@ country_event = {
     picture = GFX_AGV_scene_sheet
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.5.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5005 } AGK_queue = yes
+        }
     }
 }
 
@@ -67,8 +87,12 @@ country_event = {
     picture = GFX_AGV_scene_bread
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.6.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5006 } AGK_queue = yes
+        }
     }
 }
 
@@ -79,8 +103,12 @@ country_event = {
     picture = GFX_AGV_scene_notes
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.7.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5007 } AGK_queue = yes
+        }
     }
 }
 
@@ -91,8 +119,12 @@ country_event = {
     picture = GFX_AGV_scene_sub
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.8.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5008 } AGK_queue = yes
+        }
     }
 }
 
@@ -103,8 +135,12 @@ country_event = {
     picture = GFX_AGV_scene_tape
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.9.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5009 } AGK_queue = yes
+        }
     }
 }
 
@@ -115,8 +151,12 @@ country_event = {
     picture = GFX_AGV_scene_core
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.10.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5010 } AGK_queue = yes
+        }
     }
 }
 
@@ -127,8 +167,12 @@ country_event = {
     picture = GFX_AGV_scene_shift
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.11.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5011 } AGK_queue = yes
+        }
     }
 }
 
@@ -139,8 +183,12 @@ country_event = {
     picture = GFX_AGV_scene_handles
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.12.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5012 } AGK_queue = yes
+        }
     }
 }
 
@@ -151,8 +199,12 @@ country_event = {
     picture = GFX_AGV_scene_five
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.14.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5014 } AGK_queue = yes
+        }
     }
 }
 
@@ -163,8 +215,12 @@ country_event = {
     picture = GFX_AGV_scene_wall
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.15.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5015 } AGK_queue = yes
+        }
     }
 }
 
@@ -175,8 +231,12 @@ country_event = {
     picture = GFX_AGV_scene_sausage
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.16.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5016 } AGK_queue = yes
+        }
     }
 }
 
@@ -187,8 +247,12 @@ country_event = {
     picture = GFX_AGV_scene_horse
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.17.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5017 } AGK_queue = yes
+        }
     }
 }
 
@@ -199,8 +263,12 @@ country_event = {
     picture = GFX_AGV_scene_flags
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.18.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5018 } AGK_queue = yes
+        }
     }
 }
 
@@ -211,8 +279,12 @@ country_event = {
     picture = GFX_AGV_scene_saw
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.19.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5019 } AGK_queue = yes
+        }
     }
 }
 
@@ -223,8 +295,12 @@ country_event = {
     picture = GFX_AGV_scene_prize
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.20.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5020 } AGK_queue = yes
+        }
     }
 }
 
@@ -235,8 +311,12 @@ country_event = {
     picture = GFX_AGV_scene_boot
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.21.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5021 } AGK_queue = yes
+        }
     }
 }
 
@@ -247,8 +327,12 @@ country_event = {
     picture = GFX_AGV_scene_flags
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.43.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5043 } AGK_queue = yes
+        }
     }
 }
 
@@ -259,8 +343,12 @@ country_event = {
     picture = GFX_AGV_scene_ring
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.44.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5044 } AGK_queue = yes
+        }
     }
 }
 
@@ -271,18 +359,22 @@ country_event = {
     picture = GFX_AGV_scene_comms
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.13.option_a
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         set_country_flag = AGV_team_ready AGV_guard_fx = yes
     }
     option = {
         name = ag_vlad.13.option_b
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         set_country_flag = AGV_team_ready AGV_rush_fx = yes
     }
     option = {
         name = ag_vlad.13.option_c
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         set_country_flag = AGV_team_ready AGV_scan_fx = yes
     }
@@ -295,20 +387,56 @@ country_event = {
     picture = GFX_AGV_scene_cart
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = {
+                is_ai = no
+                check_variable = { agv_grip > 2 }
+                NOT = { AND = { check_variable = { agv_grip < 3 } check_variable = { agv_coins > 1 } } }
+                NOT = { AND = { check_variable = { agv_grip < 3 } } }
+            }
+            set_temp_variable = { agk_page = 5022 } AGK_queue = yes
+        }
+        else_if = {
+            limit = {
+                is_ai = no
+                check_variable = { agv_grip < 3 }
+                NOT = { AND = { check_variable = { agv_grip > 2 } } }
+                NOT = { AND = { check_variable = { agv_grip < 3 } check_variable = { agv_coins > 1 } } }
+            }
+            set_temp_variable = { agk_page = 5122 } AGK_queue = yes
+        }
+        else = { country_event = { id = ag_vlad.1022 } }
+    }
+}
+
+# Multiple valid answers or AI: standard event window.
+country_event = {
+    id = ag_vlad.1022
+    title = ag_vlad.22.t
+    desc = ag_vlad.22.d
+    picture = GFX_AGV_scene_cart
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.22.option_a
+        hidden_effect = { AGK_choice_end = yes }
         trigger = { check_variable = { agv_grip > 2 } }
         ai_chance = { factor = 10 }
         army_experience = 20 AGV_deliver_fx = yes
     }
     option = {
         name = ag_vlad.22.option_b
+        hidden_effect = { AGK_choice_end = yes }
         trigger = { check_variable = { agv_grip < 3 } check_variable = { agv_coins > 1 } }
         ai_chance = { factor = 10 }
         custom_effect_tooltip = AGV_spent hidden_effect = { subtract_from_variable = { agv_coins = 2 } } AGV_deliver_fx = yes
     }
     option = {
         name = ag_vlad.22.option_c
+        hidden_effect = { AGK_choice_end = yes }
         trigger = { check_variable = { agv_grip < 3 } }
         ai_chance = { factor = 10 }
         add_political_power = -30 AGV_deliver_fx = yes
@@ -322,18 +450,22 @@ country_event = {
     picture = GFX_AGV_scene_vote
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.30.option_a
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         random_list = { 65 = { country_event = { id = ag_vlad.32 } } 20 = { country_event = { id = ag_vlad.33 } } 15 = { country_event = { id = ag_vlad.35 } } }
     }
     option = {
         name = ag_vlad.30.option_b
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         random_list = { 65 = { country_event = { id = ag_vlad.33 } } 20 = { country_event = { id = ag_vlad.34 } } 15 = { country_event = { id = ag_vlad.35 } } }
     }
     option = {
         name = ag_vlad.30.option_c
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         random_list = { 65 = { country_event = { id = ag_vlad.34 } } 20 = { country_event = { id = ag_vlad.32 } } 15 = { country_event = { id = ag_vlad.35 } } }
     }
@@ -346,9 +478,13 @@ country_event = {
     picture = GFX_AGV_scene_bread
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.32.option_a
-        add_timed_idea = { idea = AGV_supper days = 60 }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5032 } AGK_queue = yes
+        }
+        else = { AGK_answer_5032 = yes }
     }
 }
 
@@ -359,9 +495,13 @@ country_event = {
     picture = GFX_AGV_scene_sheet
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.33.option_a
-        add_timed_idea = { idea = AGV_labvote days = 60 }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5033 } AGK_queue = yes
+        }
+        else = { AGK_answer_5033 = yes }
     }
 }
 
@@ -372,9 +512,13 @@ country_event = {
     picture = GFX_AGV_scene_cart
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.34.option_a
-        add_timed_idea = { idea = AGV_market days = 60 }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5034 } AGK_queue = yes
+        }
+        else = { AGK_answer_5034 = yes }
     }
 }
 
@@ -385,9 +529,13 @@ country_event = {
     picture = GFX_AGV_scene_cat
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.35.option_a
-        add_timed_idea = { idea = AGV_nap days = 60 }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5035 } AGK_queue = yes
+        }
+        else = { AGK_answer_5035 = yes }
     }
 }
 
@@ -398,23 +546,28 @@ country_event = {
     picture = GFX_AGV_scene_sheet
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.31.option_a
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         custom_effect_tooltip = AGV_wait_tt hidden_effect = { country_event = { id = ag_vlad.36 days = 10 } }
     }
     option = {
         name = ag_vlad.31.option_b
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         add_timed_idea = { idea = AGV_busy days = 7 } add_tech_bonus = { name = AGV_patience bonus = 0.75 uses = 1 category = industry }
     }
     option = {
         name = ag_vlad.31.option_c
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         random_list = { 40 = { add_tech_bonus = { name = AGV_patience bonus = 1 uses = 1 category = industry } } 60 = { army_experience = 10 } }
     }
     option = {
         name = ag_vlad.31.option_d
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         random_list = { 20 = { add_tech_bonus = { name = AGV_patience bonus = 1 uses = 2 category = industry } } 80 = { add_political_power = 5 } }
     }
@@ -427,9 +580,13 @@ country_event = {
     picture = GFX_AGV_scene_sheet
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.36.option_a
-        add_tech_bonus = { name = AGV_patience bonus = 0.5 uses = 1 category = industry }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5036 } AGK_queue = yes
+        }
+        else = { AGK_answer_5036 = yes }
     }
 }
 
@@ -440,13 +597,16 @@ country_event = {
     picture = GFX_AGV_scene_horse
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.40.option_a
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 100 }
         AGV_track_platform_fx = yes
     }
     option = {
         name = ag_vlad.40.option_b
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 0 }
         AGV_track_spring_fx = yes
     }
@@ -459,13 +619,16 @@ country_event = {
     picture = GFX_AGV_scene_saw
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.41.option_a
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 100 }
         AGV_track_fan_fx = yes
     }
     option = {
         name = ag_vlad.41.option_b
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 0 }
         AGV_track_saw_fx = yes
     }
@@ -478,13 +641,16 @@ country_event = {
     picture = GFX_AGV_scene_cart
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.42.option_a
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 100 }
         AGV_track_coin_fx = yes
     }
     option = {
         name = ag_vlad.42.option_b
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 0 }
         AGV_track_void_fx = yes
     }
@@ -497,8 +663,12 @@ country_event = {
     picture = GFX_baro_event_saline
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.45.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5045 } AGK_queue = yes
+        }
     }
 }
 
@@ -509,8 +679,12 @@ country_event = {
     picture = GFX_baro_event_mate
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.46.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5046 } AGK_queue = yes
+        }
     }
 }
 
@@ -521,8 +695,12 @@ country_event = {
     picture = GFX_baro_event_paw
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.47.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5047 } AGK_queue = yes
+        }
     }
 }
 
@@ -533,8 +711,12 @@ country_event = {
     picture = GFX_baro_event_ring
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.48.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5048 } AGK_queue = yes
+        }
     }
 }
 
@@ -545,14 +727,38 @@ country_event = {
     picture = GFX_baro_event_warn
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = {
+                is_ai = no
+                NOT = { AND = { AGB_running = yes } }
+            }
+            set_temp_variable = { agk_page = 5049 } AGK_queue = yes
+        }
+        else = { country_event = { id = ag_vlad.1049 } }
+    }
+}
+
+# Multiple valid answers or AI: standard event window.
+country_event = {
+    id = ag_vlad.1049
+    title = ag_vlad.49.t
+    desc = ag_vlad.49.d
+    picture = GFX_baro_event_warn
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.49.option_a
+        hidden_effect = { AGK_choice_end = yes }
         trigger = { AGB_running = yes }
         ai_chance = { factor = 100 }
         custom_effect_tooltip = AGB_stop_tt hidden_effect = { AGB_stop = yes }
     }
     option = {
         name = ag_vlad.49.option_b
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 1 }
     }
 }
@@ -564,8 +770,12 @@ country_event = {
     picture = GFX_baro_event_fault
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.50.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5050 } AGK_queue = yes
+        }
     }
 }
 
@@ -576,8 +786,12 @@ country_event = {
     picture = GFX_baro_event_warn
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.51.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5051 } AGK_queue = yes
+        }
     }
 }
 
@@ -588,8 +802,12 @@ country_event = {
     picture = GFX_baro_event_warn
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.52.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5052 } AGK_queue = yes
+        }
     }
 }
 
@@ -600,8 +818,12 @@ country_event = {
     picture = GFX_baro_event_repair
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.53.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5053 } AGK_queue = yes
+        }
     }
 }
 
@@ -612,8 +834,12 @@ country_event = {
     picture = GFX_baro_event_tape
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.54.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5054 } AGK_queue = yes
+        }
     }
 }
 
@@ -624,13 +850,37 @@ country_event = {
     picture = GFX_baro_event_paw
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = {
+                is_ai = no
+                NOT = { AND = { AGB_online = yes check_variable = { agb_hp < 100 } } }
+            }
+            set_temp_variable = { agk_page = 5055 } AGK_queue = yes
+        }
+        else = { country_event = { id = ag_vlad.1055 } }
+    }
+}
+
+# Multiple valid answers or AI: standard event window.
+country_event = {
+    id = ag_vlad.1055
+    title = ag_vlad.55.t
+    desc = ag_vlad.55.d
+    picture = GFX_baro_event_paw
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.55.option_a
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         add_political_power = 15
     }
     option = {
         name = ag_vlad.55.option_b
+        hidden_effect = { AGK_choice_end = yes }
         trigger = { AGB_online = yes check_variable = { agb_hp < 100 } }
         ai_chance = { factor = 10 }
         custom_effect_tooltip = AGB_gift_tt hidden_effect = { add_to_variable = { agb_hp = 15 } clamp_variable = { var = agb_hp min = 0 max = 100 } AGB_gauges = yes }
@@ -644,13 +894,16 @@ country_event = {
     picture = GFX_baro_event_saline
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.56.option_a
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         add_stability = 0.01
     }
     option = {
         name = ag_vlad.56.option_b
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         army_experience = 10
     }
@@ -663,13 +916,37 @@ country_event = {
     picture = GFX_baro_event_paw
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = {
+                is_ai = no
+                NOT = { AND = { AGB_online = yes check_variable = { agb_heat > 20 } } }
+            }
+            set_temp_variable = { agk_page = 5057 } AGK_queue = yes
+        }
+        else = { country_event = { id = ag_vlad.1057 } }
+    }
+}
+
+# Multiple valid answers or AI: standard event window.
+country_event = {
+    id = ag_vlad.1057
+    title = ag_vlad.57.t
+    desc = ag_vlad.57.d
+    picture = GFX_baro_event_paw
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.57.option_a
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
         add_political_power = 12
     }
     option = {
         name = ag_vlad.57.option_b
+        hidden_effect = { AGK_choice_end = yes }
         trigger = { AGB_online = yes check_variable = { agb_heat > 20 } }
         ai_chance = { factor = 10 }
         custom_effect_tooltip = AGB_cool_tt hidden_effect = { AGB_cool = yes }
@@ -683,26 +960,53 @@ country_event = {
     picture = GFX_baro_event_warn
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = {
+                is_ai = no
+                NOT = { AND = { AGB_online = yes check_variable = { agb_boost = 0 } } }
+                NOT = { AND = { AGB_online = yes check_variable = { agb_boost = 0 } has_completed_focus = AUR_b_mate } }
+            }
+            set_temp_variable = { agk_page = 5058 } AGK_queue = yes
+        }
+        else = { country_event = { id = ag_vlad.1058 } }
+    }
+}
+
+# Multiple valid answers or AI: standard event window.
+country_event = {
+    id = ag_vlad.1058
+    title = ag_vlad.58.t
+    desc = ag_vlad.58.d
+    picture = GFX_baro_event_warn
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
     option = {
         name = ag_vlad.58.option_a
+        hidden_effect = { AGK_choice_end = yes }
         trigger = { AGB_online = yes check_variable = { agb_boost = 0 } }
         ai_chance = { factor = 10 }
         custom_effect_tooltip = AGB_vlad_tt hidden_effect = { if = { limit = { AGB_online = yes check_variable = { agb_boost = 0 } } set_variable = { agb_watch = 1 } AGB_refresh = yes } }
     }
     option = {
         name = ag_vlad.58.option_b
+        hidden_effect = { AGK_choice_end = yes }
         trigger = { AGB_online = yes check_variable = { agb_boost = 0 } has_completed_focus = AUR_b_mate }
         ai_chance = { factor = 10 }
         custom_effect_tooltip = AGB_kirill_tt hidden_effect = { if = { limit = { AGB_online = yes check_variable = { agb_boost = 0 } } set_variable = { agb_watch = 2 } AGB_refresh = yes } }
     }
     option = {
         name = ag_vlad.58.option_c
+        hidden_effect = { AGK_choice_end = yes }
         trigger = { AGB_online = yes check_variable = { agb_boost = 0 } }
         ai_chance = { factor = 10 }
         custom_effect_tooltip = AGB_fox_tt hidden_effect = { if = { limit = { AGB_online = yes check_variable = { agb_boost = 0 } } set_variable = { agb_watch = 3 } AGB_refresh = yes } }
     }
     option = {
         name = ag_vlad.58.option_d
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 10 }
     }
 }
@@ -714,7 +1018,11 @@ country_event = {
     picture = GFX_baro_event_repair
     is_triggered_only = yes
     trigger = { tag = AUR has_country_flag = AG_seated_hop }
-    option = {
-        name = ag_vlad.59.option_a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5059 } AGK_queue = yes
+        }
     }
 }

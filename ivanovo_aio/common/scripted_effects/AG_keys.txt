@@ -1,0 +1,275 @@
+# An active report and its waiting list belong to the receiving country.
+# Multi-answer events keep their native UI and temporarily have priority.
+AGK_choice_begin = {
+    if = {
+        limit = { is_ai = no }
+        add_to_variable = { agk_choices = 1 }
+        set_country_flag = AGK_choosing
+    }
+}
+AGK_choice_end = {
+    if = {
+        limit = { has_country_flag = AGK_choosing }
+        subtract_from_variable = { agk_choices = 1 }
+        if = {
+            limit = { check_variable = { agk_choices < 1 } }
+            clr_country_flag = AGK_choosing
+            clear_variable = agk_choices
+        }
+    }
+}
+
+AGK_present = {
+    set_country_flag = AGK_visible
+    set_variable = { agk_age = 0 }
+    clr_country_flag = AGK_folded
+    if = {
+        limit = { check_variable = { agk_id > 6000 } check_variable = { agk_id < 7000 } }
+        set_country_flag = AGK_news
+    }
+    else = { clr_country_flag = AGK_news }
+}
+AGK_queue = {
+    if = {
+        limit = { has_country_flag = AGK_visible }
+        add_to_array = { array = agk_inbox value = agk_page }
+    }
+    else = {
+        set_variable = { agk_id = agk_page }
+        AGK_present = yes
+    }
+}
+AGK_next = {
+    clear_variable = agk_age
+    if = {
+        limit = { check_variable = { agk_inbox^num > 0 } }
+        set_variable = { agk_id = agk_inbox^0 }
+        remove_from_array = { array = agk_inbox index = 0 }
+        AGK_present = yes
+    }
+    else = {
+        clr_country_flag = AGK_visible
+        clr_country_flag = AGK_folded
+        clr_country_flag = AGK_news
+        set_variable = { agk_id = 0 }
+    }
+}
+
+# ag_bridge.10.a
+AGK_answer_1010 = {
+    hidden_effect = { country_event = { id = ag_bridge.11 } }
+}
+
+# ag_bridge.20.a
+AGK_answer_1020 = {
+    hidden_effect = { country_event = { id = ag_bridge.21 } }
+}
+
+# ag_bridge.30.a
+AGK_answer_1030 = {
+    hidden_effect = { country_event = { id = ag_bridge.31 } }
+}
+
+# ag_bridge.40.a
+AGK_answer_1040 = {
+    hidden_effect = { country_event = { id = ag_bridge.41 } }
+}
+
+# ag_bridge.50.a
+AGK_answer_1050 = {
+    hidden_effect = { country_event = { id = ag_bridge.51 } }
+}
+
+# ag_bridge.60.a
+AGK_answer_1060 = {
+    hidden_effect = { country_event = { id = ag_bridge.61 } }
+}
+
+# ag_bridge.70.a
+AGK_answer_1070 = {
+    hidden_effect = { country_event = { id = ag_bridge.71 } }
+}
+
+# ag_bridge.80.a
+AGK_answer_1080 = {
+    hidden_effect = { country_event = { id = ag_bridge.81 } }
+}
+
+# ag_bridge.90.a
+AGK_answer_1090 = {
+    hidden_effect = { country_event = { id = ag_bridge.91 } }
+}
+
+# ag_bridge.100.a
+AGK_answer_1100 = {
+    hidden_effect = { country_event = { id = ag_bridge.101 } }
+}
+
+# ag_bridge.110.a
+AGK_answer_1110 = {
+    hidden_effect = { country_event = { id = ag_bridge.111 } }
+}
+
+# ag_bridge.111.a
+AGK_answer_1111 = {
+    hidden_effect = { country_event = { id = ag_bridge.112 } }
+}
+
+# ag_bridge.120.a
+AGK_answer_1120 = {
+    hidden_effect = { country_event = { id = ag_bridge.121 } }
+}
+
+# ag_bridge.130.a
+AGK_answer_1130 = {
+    hidden_effect = { country_event = { id = ag_bridge.131 } }
+}
+
+# ag_bridge.140.a
+AGK_answer_1140 = {
+    hidden_effect = { country_event = { id = ag_bridge.141 } }
+}
+
+# ag_bridge.150.a
+AGK_answer_1150 = {
+    hidden_effect = { country_event = { id = ag_bridge.151 } }
+}
+
+# ag_dream.1.a
+AGK_answer_2001 = {
+    hidden_effect = {
+        set_country_flag = AG_end_ivanovo_complete
+        if = {
+            limit = { is_ai = no }
+            set_country_flag = AG_end_ivanovo_screen
+            play_song = "AG_end_ivanovo_track"
+        }
+    }
+}
+
+# ag_final.1.a
+AGK_answer_3001 = {
+    if = {
+        limit = { AG_susi_contact_possible = yes }
+        custom_effect_tooltip = AG_susi_reply_tt
+        hidden_effect = { AG_susi_campaign = yes }
+    }
+}
+
+# ag_final.3.a
+AGK_answer_3003 = {
+    hidden_effect = {
+        set_country_flag = AG_final_complete
+        if = {
+            limit = { is_ai = no }
+            set_country_flag = AG_final_screen
+            play_song = "AG_wol4ok_ending"
+        }
+    }
+}
+
+# ag_vlad.22.option_a
+AGK_answer_5022 = {
+    army_experience = 20 AGV_deliver_fx = yes
+}
+
+# ag_vlad.22.option_c
+AGK_answer_5122 = {
+    add_political_power = -30 AGV_deliver_fx = yes
+}
+
+# ag_vlad.32.option_a
+AGK_answer_5032 = {
+    add_timed_idea = { idea = AGV_supper days = 60 }
+}
+
+# ag_vlad.33.option_a
+AGK_answer_5033 = {
+    add_timed_idea = { idea = AGV_labvote days = 60 }
+}
+
+# ag_vlad.34.option_a
+AGK_answer_5034 = {
+    add_timed_idea = { idea = AGV_market days = 60 }
+}
+
+# ag_vlad.35.option_a
+AGK_answer_5035 = {
+    add_timed_idea = { idea = AGV_nap days = 60 }
+}
+
+# ag_vlad.36.option_a
+AGK_answer_5036 = {
+    add_tech_bonus = { name = AGV_patience bonus = 0.5 uses = 1 category = industry }
+}
+
+# ag_vlad.55.option_a
+AGK_answer_5055 = {
+    add_political_power = 15
+}
+
+# ag_vlad.57.option_a
+AGK_answer_5057 = {
+    add_political_power = 12
+}
+
+# ag_wolf.2.a
+AGK_answer_7002 = {
+    custom_effect_tooltip = AG_wolf_dice_tt
+    hidden_effect = {
+        random_list = {
+            70 = { country_event = { id = ag_wolf.3 } }
+            30 = { country_event = { id = ag_wolf.4 } }
+        }
+    }
+}
+
+# ag_wolf.3.a
+AGK_answer_7003 = {
+    add_stability = 0.10
+}
+
+# ag_wolf.4.a
+AGK_answer_7004 = {
+    add_stability = -0.05
+    add_political_power = -50
+}
+
+# Resolve the same effect for mouse, RETURN and the ordinary unattended timeout.
+AGK_confirm = {
+    if = {
+        limit = { has_country_flag = AGK_visible }
+        if = { limit = { check_variable = { agk_id = 1010 } } AGK_answer_1010 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1020 } } AGK_answer_1020 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1030 } } AGK_answer_1030 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1040 } } AGK_answer_1040 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1050 } } AGK_answer_1050 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1060 } } AGK_answer_1060 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1070 } } AGK_answer_1070 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1080 } } AGK_answer_1080 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1090 } } AGK_answer_1090 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1100 } } AGK_answer_1100 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1110 } } AGK_answer_1110 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1111 } } AGK_answer_1111 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1120 } } AGK_answer_1120 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1130 } } AGK_answer_1130 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1140 } } AGK_answer_1140 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1150 } } AGK_answer_1150 = yes }
+        else_if = { limit = { check_variable = { agk_id = 2001 } } AGK_answer_2001 = yes }
+        else_if = { limit = { check_variable = { agk_id = 3001 } } AGK_answer_3001 = yes }
+        else_if = { limit = { check_variable = { agk_id = 3003 } } AGK_answer_3003 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5022 } } AGK_answer_5022 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5122 } } AGK_answer_5122 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5032 } } AGK_answer_5032 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5033 } } AGK_answer_5033 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5034 } } AGK_answer_5034 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5035 } } AGK_answer_5035 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5036 } } AGK_answer_5036 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5055 } } AGK_answer_5055 = yes }
+        else_if = { limit = { check_variable = { agk_id = 5057 } } AGK_answer_5057 = yes }
+        else_if = { limit = { check_variable = { agk_id = 7002 } } AGK_answer_7002 = yes }
+        else_if = { limit = { check_variable = { agk_id = 7003 } } AGK_answer_7003 = yes }
+        else_if = { limit = { check_variable = { agk_id = 7004 } } AGK_answer_7004 = yes }
+        hidden_effect = { AGK_next = yes }
+    }
+}

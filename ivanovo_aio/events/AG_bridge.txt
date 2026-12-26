@@ -9,9 +9,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.10.a
-        hidden_effect = { country_event = { id = ag_bridge.11 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1010 } AGK_queue = yes
+        }
+        else = { AGK_answer_1010 = yes }
     }
 }
 
@@ -24,8 +28,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.11.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1011 } AGK_queue = yes
+        }
     }
 }
 
@@ -38,9 +46,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.20.a
-        hidden_effect = { country_event = { id = ag_bridge.21 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1020 } AGK_queue = yes
+        }
+        else = { AGK_answer_1020 = yes }
     }
 }
 
@@ -53,8 +65,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.21.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1021 } AGK_queue = yes
+        }
     }
 }
 
@@ -67,9 +83,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.30.a
-        hidden_effect = { country_event = { id = ag_bridge.31 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1030 } AGK_queue = yes
+        }
+        else = { AGK_answer_1030 = yes }
     }
 }
 
@@ -82,8 +102,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.31.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1031 } AGK_queue = yes
+        }
     }
 }
 
@@ -96,9 +120,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.40.a
-        hidden_effect = { country_event = { id = ag_bridge.41 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1040 } AGK_queue = yes
+        }
+        else = { AGK_answer_1040 = yes }
     }
 }
 
@@ -111,8 +139,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.41.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1041 } AGK_queue = yes
+        }
     }
 }
 
@@ -125,9 +157,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.50.a
-        hidden_effect = { country_event = { id = ag_bridge.51 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1050 } AGK_queue = yes
+        }
+        else = { AGK_answer_1050 = yes }
     }
 }
 
@@ -140,8 +176,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.51.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1051 } AGK_queue = yes
+        }
     }
 }
 
@@ -154,9 +194,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.60.a
-        hidden_effect = { country_event = { id = ag_bridge.61 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1060 } AGK_queue = yes
+        }
+        else = { AGK_answer_1060 = yes }
     }
 }
 
@@ -169,8 +213,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.61.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1061 } AGK_queue = yes
+        }
     }
 }
 
@@ -183,9 +231,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.70.a
-        hidden_effect = { country_event = { id = ag_bridge.71 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1070 } AGK_queue = yes
+        }
+        else = { AGK_answer_1070 = yes }
     }
 }
 
@@ -198,8 +250,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.71.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1071 } AGK_queue = yes
+        }
     }
 }
 
@@ -212,9 +268,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.80.a
-        hidden_effect = { country_event = { id = ag_bridge.81 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1080 } AGK_queue = yes
+        }
+        else = { AGK_answer_1080 = yes }
     }
 }
 
@@ -227,8 +287,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.81.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1081 } AGK_queue = yes
+        }
     }
 }
 
@@ -241,9 +305,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.90.a
-        hidden_effect = { country_event = { id = ag_bridge.91 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1090 } AGK_queue = yes
+        }
+        else = { AGK_answer_1090 = yes }
     }
 }
 
@@ -256,8 +324,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.91.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1091 } AGK_queue = yes
+        }
     }
 }
 
@@ -270,9 +342,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.100.a
-        hidden_effect = { country_event = { id = ag_bridge.101 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1100 } AGK_queue = yes
+        }
+        else = { AGK_answer_1100 = yes }
     }
 }
 
@@ -285,8 +361,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.101.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1101 } AGK_queue = yes
+        }
     }
 }
 
@@ -299,9 +379,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.110.a
-        hidden_effect = { country_event = { id = ag_bridge.111 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1110 } AGK_queue = yes
+        }
+        else = { AGK_answer_1110 = yes }
     }
 }
 
@@ -314,9 +398,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.111.a
-        hidden_effect = { country_event = { id = ag_bridge.112 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1111 } AGK_queue = yes
+        }
+        else = { AGK_answer_1111 = yes }
     }
 }
 
@@ -329,8 +417,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.112.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1112 } AGK_queue = yes
+        }
     }
 }
 
@@ -343,9 +435,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.120.a
-        hidden_effect = { country_event = { id = ag_bridge.121 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1120 } AGK_queue = yes
+        }
+        else = { AGK_answer_1120 = yes }
     }
 }
 
@@ -358,8 +454,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.121.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1121 } AGK_queue = yes
+        }
     }
 }
 
@@ -372,9 +472,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.130.a
-        hidden_effect = { country_event = { id = ag_bridge.131 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1130 } AGK_queue = yes
+        }
+        else = { AGK_answer_1130 = yes }
     }
 }
 
@@ -387,8 +491,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.131.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1131 } AGK_queue = yes
+        }
     }
 }
 
@@ -401,9 +509,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.140.a
-        hidden_effect = { country_event = { id = ag_bridge.141 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1140 } AGK_queue = yes
+        }
+        else = { AGK_answer_1140 = yes }
     }
 }
 
@@ -416,8 +528,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.141.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1141 } AGK_queue = yes
+        }
     }
 }
 
@@ -430,9 +546,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.150.a
-        hidden_effect = { country_event = { id = ag_bridge.151 } }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1150 } AGK_queue = yes
+        }
+        else = { AGK_answer_1150 = yes }
     }
 }
 
@@ -445,7 +565,11 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_bridge.151.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1151 } AGK_queue = yes
+        }
     }
 }

@@ -30,6 +30,7 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = SOV is_ai = no AIO = { has_country_flag = AG_dream_pending } }
+    hidden = yes
     immediate = {
         hidden_effect = {
             add_state_core = 253
@@ -39,16 +40,10 @@ country_event = {
             add_state_core = 1085
             annex_country = { target = AIO transfer_troops = yes }
         }
-    }
-    option = {
-        name = ag_dream.1.a
-        hidden_effect = {
-            set_country_flag = AG_end_ivanovo_complete
-            if = {
-                limit = { is_ai = no }
-                set_country_flag = AG_end_ivanovo_screen
-                play_song = "AG_end_ivanovo_track"
-            }
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 2001 } AGK_queue = yes
         }
+        else = { AGK_answer_2001 = yes }
     }
 }

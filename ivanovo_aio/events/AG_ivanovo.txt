@@ -9,15 +9,16 @@ country_event = {
     fire_only_once = yes
 
     trigger = { tag = AIO }
-
+    hidden = yes
     immediate = {
         hidden_effect = {
             set_country_flag = AG_signal_received
             country_event = { id = aurora_guest.2 days = 7 }
         }
-    }
-    option = {
-        name = aurora_guest.1.a
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 4001 } AGK_queue = yes
+        }
     }
 }
 
@@ -36,21 +37,37 @@ country_event = {
         NOT = { has_country_flag = AG_first_contact }
         NOT = { country_exists = AUR }
     }
-    immediate = { hidden_effect = { AG_land_in_ivanovo = yes } }
+    immediate = {
+        hidden_effect = { AGK_choice_begin = yes }
+        hidden_effect = { AG_land_in_ivanovo = yes } }
 
     option = {
         name = aurora_guest.2.a
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 0 }
         custom_effect_tooltip = AG_choose_aurora_tt
         hidden_effect = {
             set_country_flag = AG_chose_aurora
+            if = {
+                limit = { has_country_flag = AGK_landing_paper }
+                clr_country_flag = AGK_landing_paper
+                AUR = { set_temp_variable = { agk_page = 6001 } AGK_queue = yes }
+            }
             AUR = { change_tag_from = ROOT }
         }
     }
     option = {
         name = aurora_guest.2.b
+        hidden_effect = { AGK_choice_end = yes }
         ai_chance = { factor = 100 }
         custom_effect_tooltip = AG_choose_ivanovo_tt
-        hidden_effect = { set_country_flag = AG_chose_ivanovo }
+        hidden_effect = {
+            set_country_flag = AG_chose_ivanovo
+            if = {
+                limit = { has_country_flag = AGK_landing_paper }
+                clr_country_flag = AGK_landing_paper
+                set_temp_variable = { agk_page = 6201 } AGK_queue = yes
+            }
+        }
     }
 }

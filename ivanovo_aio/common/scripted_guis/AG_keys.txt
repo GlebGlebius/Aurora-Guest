@@ -1,0 +1,51 @@
+scripted_gui = {
+    AGK_report_gui = {
+        context_type = player_context
+        window_name = "AGK_report_window"
+        visible = {
+            has_country_flag = AGK_visible
+            AGK_uncovered = yes
+            NOT = { has_country_flag = AGK_folded }
+            NOT = { has_country_flag = AGK_news }
+        }
+        ai_enabled = { always = no }
+        properties = {
+            AGK_photo = { image = "[GetAGKArt]" }
+        }
+        effects = {
+            AGK_fold_click = { hidden_effect = { set_country_flag = AGK_folded } }
+            AGK_ok_click = { AGK_confirm = yes }
+        }
+    }
+    AGK_news_gui = {
+        context_type = player_context
+        window_name = "AGK_news_window"
+        visible = {
+            has_country_flag = AGK_visible
+            AGK_uncovered = yes
+            NOT = { has_country_flag = AGK_folded }
+            has_country_flag = AGK_news
+        }
+        ai_enabled = { always = no }
+        properties = {
+            AGK_photo = { image = "[GetAGKArt]" }
+        }
+        effects = {
+            AGK_fold_click = { hidden_effect = { set_country_flag = AGK_folded } }
+            AGK_ok_click = { AGK_confirm = yes }
+        }
+    }
+    AGK_restore_gui = {
+        context_type = player_context
+        window_name = "AGK_minimized"
+        visible = {
+            has_country_flag = AGK_visible
+            has_country_flag = AGK_folded
+            AGK_uncovered = yes
+        }
+        ai_enabled = { always = no }
+        effects = {
+            AGK_restore_click = { hidden_effect = { clr_country_flag = AGK_folded } }
+        }
+    }
+}
