@@ -5,20 +5,16 @@ news_event = {
     title = ag_wire.1.t
     desc = ag_wire.1.d
     picture = GFX_AG_wire_1
-    major = yes
     is_triggered_only = yes
-
-    option = {
-        name = ag_wire.1.aur
-        trigger = { tag = AUR }
-    }
-    option = {
-        name = ag_wire.1.sov
-        trigger = { tag = SOV }
-    }
-    option = {
-        name = ag_wire.1.a
-        trigger = { NOT = { tag = AUR } NOT = { tag = SOV } }
+    hidden = yes
+    immediate = {
+        every_country = {
+            limit = { is_ai = no }
+            if = { limit = { tag = AIO has_country_flag = AGK_choosing } set_country_flag = AGK_landing_paper }
+            else_if = { limit = { tag = AUR } set_temp_variable = { agk_page = 6001 } AGK_queue = yes }
+            else_if = { limit = { tag = SOV } set_temp_variable = { agk_page = 6101 } AGK_queue = yes }
+            else_if = { limit = { NOT = { tag = AUR } NOT = { tag = SOV } } set_temp_variable = { agk_page = 6201 } AGK_queue = yes }
+        }
     }
 }
 
@@ -27,19 +23,14 @@ news_event = {
     title = ag_wire.2.t
     desc = ag_wire.2.d
     picture = GFX_AG_wire_2
-    major = yes
     is_triggered_only = yes
-
-    option = {
-        name = ag_wire.2.aur
-        trigger = { tag = AUR }
-    }
-    option = {
-        name = ag_wire.2.sov
-        trigger = { tag = SOV }
-    }
-    option = {
-        name = ag_wire.2.a
-        trigger = { NOT = { tag = AUR } NOT = { tag = SOV } }
+    hidden = yes
+    immediate = {
+        every_country = {
+            limit = { is_ai = no }
+            if = { limit = { tag = AUR } set_temp_variable = { agk_page = 6002 } AGK_queue = yes }
+            else_if = { limit = { tag = SOV } set_temp_variable = { agk_page = 6102 } AGK_queue = yes }
+            else_if = { limit = { NOT = { tag = AUR } NOT = { tag = SOV } } set_temp_variable = { agk_page = 6202 } AGK_queue = yes }
+        }
     }
 }

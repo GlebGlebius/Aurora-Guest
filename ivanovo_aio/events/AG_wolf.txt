@@ -8,8 +8,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_wolf.1.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 7001 } AGK_queue = yes
+        }
     }
 }
 
@@ -21,15 +25,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_wolf.2.a
-        custom_effect_tooltip = AG_wolf_dice_tt
-        hidden_effect = {
-            random_list = {
-                70 = { country_event = { id = ag_wolf.3 } }
-                30 = { country_event = { id = ag_wolf.4 } }
-            }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 7002 } AGK_queue = yes
         }
+        else = { AGK_answer_7002 = yes }
     }
 }
 
@@ -41,9 +43,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_wolf.3.a
-        add_stability = 0.10
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 7003 } AGK_queue = yes
+        }
+        else = { AGK_answer_7003 = yes }
     }
 }
 
@@ -55,10 +61,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_wolf.4.a
-        add_stability = -0.05
-        add_political_power = -50
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 7004 } AGK_queue = yes
+        }
+        else = { AGK_answer_7004 = yes }
     }
 }
 
@@ -70,8 +79,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_wolf.5.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 7005 } AGK_queue = yes
+        }
     }
 }
 
@@ -83,8 +96,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_wolf.6.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 7006 } AGK_queue = yes
+        }
     }
 }
 
@@ -96,8 +113,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_wolf.7.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 7007 } AGK_queue = yes
+        }
     }
 }
 
@@ -109,7 +130,11 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR }
-    option = {
-        name = ag_wolf.8.a
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 7008 } AGK_queue = yes
+        }
     }
 }

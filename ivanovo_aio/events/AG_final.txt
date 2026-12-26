@@ -8,13 +8,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR has_country_flag = AG_seated_bite AG_susi_contact_possible = yes }
-    option = {
-        name = ag_final.1.a
+    hidden = yes
+    immediate = {
         if = {
-            limit = { AG_susi_contact_possible = yes }
-            custom_effect_tooltip = AG_susi_reply_tt
-            hidden_effect = { AG_susi_campaign = yes }
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 3001 } AGK_queue = yes
         }
+        else = { AGK_answer_3001 = yes }
     }
 }
 
@@ -26,11 +26,13 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR has_country_flag = AG_final_discovered }
+    hidden = yes
     immediate = {
         hidden_effect = { country_event = { id = ag_final.3 days = 30 } }
-    }
-    option = {
-        name = ag_final.2.a
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 3002 } AGK_queue = yes
+        }
     }
 }
 
@@ -42,15 +44,12 @@ country_event = {
     is_triggered_only = yes
     fire_only_once = yes
     trigger = { tag = AUR has_country_flag = AG_final_discovered has_country_flag = AG_seated_bite }
-    option = {
-        name = ag_final.3.a
-        hidden_effect = {
-            set_country_flag = AG_final_complete
-            if = {
-                limit = { is_ai = no }
-                set_country_flag = AG_final_screen
-                play_song = "AG_wol4ok_ending"
-            }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 3003 } AGK_queue = yes
         }
+        else = { AGK_answer_3003 = yes }
     }
 }

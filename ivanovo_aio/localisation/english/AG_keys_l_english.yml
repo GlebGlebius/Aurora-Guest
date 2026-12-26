@@ -1,0 +1,7 @@
+﻿l_english:
+ AGK_title: "[GetAGKTitle]"
+ AGK_body: "[GetAGKBody]"
+ AGK_answer: "[GetAGKReply]"
+ AGK_restore_label: "Open event"
+ AGK_enter_tip: "Confirm (Enter)"
+ AGK_blank: ""

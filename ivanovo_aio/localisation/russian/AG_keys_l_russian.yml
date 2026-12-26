@@ -1,0 +1,7 @@
+﻿l_russian:
+ AGK_title: "[GetAGKTitle]"
+ AGK_body: "[GetAGKBody]"
+ AGK_answer: "[GetAGKReply]"
+ AGK_restore_label: "Открыть событие"
+ AGK_enter_tip: "Ответить (Enter)"
+ AGK_blank: ""
