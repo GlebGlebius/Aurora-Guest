@@ -5,7 +5,7 @@ ideas = {
             allowed = { original_tag = SOV }
             removal_cost = -1
             cancel = { NOT = { has_war_with = AUR } }
-            modifier = { surrender_limit = -0.50 }
+            modifier = { surrender_limit = -0.15 }
         }
     }
 }

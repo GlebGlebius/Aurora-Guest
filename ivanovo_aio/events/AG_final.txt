@@ -4,15 +4,16 @@ country_event = {
     id = ag_final.1
     title = ag_final.1.t
     desc = ag_final.1.d
-    picture = GFX_AG_wolf_scene_auction
+    picture = GFX_AG_susi_radio
     is_triggered_only = yes
     fire_only_once = yes
-    trigger = { tag = AUR has_country_flag = AG_seated_bite has_war_with = SOV }
+    trigger = { tag = AUR has_country_flag = AG_seated_bite AG_susi_contact_possible = yes }
     option = {
         name = ag_final.1.a
         if = {
-            limit = { has_war_with = SOV SOV = { has_capitulated = no } }
-            SOV = { add_ideas = AG_final_half_price }
+            limit = { AG_susi_contact_possible = yes }
+            custom_effect_tooltip = AG_susi_reply_tt
+            hidden_effect = { AG_susi_campaign = yes }
         }
     }
 }

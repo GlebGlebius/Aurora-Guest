@@ -1,0 +1,44 @@
+characters = {
+    SUS_pechilin = {
+        name = SUS_pechilin
+        portraits = { civilian = { large = GFX_portrait_SUS_pechilin } }
+        country_leader = {
+            ideology = AG_principate
+            desc = SUS_pechilin_desc
+            expire = "2000.1.1.1"
+            id = -1
+        }
+    }
+    SUS_passres = {
+        name = SUS_passres
+        portraits = {
+            civilian = { small = GFX_idea_SUS_passres }
+            army = { small = GFX_idea_SUS_passres }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = SUS_passres
+            cost = 0
+            can_be_fired = no
+            allowed = { original_tag = SUS }
+            traits = { AG_susi_passres }
+            ai_will_do = { factor = 1 }
+        }
+    }
+    SUS_saphels = {
+        name = SUS_saphels
+        portraits = {
+            civilian = { small = GFX_idea_SUS_saphels }
+            army = { small = GFX_idea_SUS_saphels }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = SUS_saphels
+            cost = 0
+            can_be_fired = no
+            allowed = { original_tag = SUS }
+            traits = { AG_susi_saphels }
+            ai_will_do = { factor = 1 }
+        }
+    }
+}

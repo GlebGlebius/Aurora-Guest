@@ -1,0 +1,18 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_portrait_SUS_pechilin"
+        texturefile = "gfx/leaders/SUS/Portrait_SUS_pechilin.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_SUS_passres"
+        texturefile = "gfx/interface/ideas/idea_SUS_passres.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_SUS_saphels"
+        texturefile = "gfx/interface/ideas/idea_SUS_saphels.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_susi_radio"
+        texturefile = "gfx/event_pictures/AG_susi_radio.dds"
+    }
+}
