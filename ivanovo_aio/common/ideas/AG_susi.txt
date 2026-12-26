@@ -1,0 +1,23 @@
+ideas = {
+    country = {
+        AG_susi_legions = {
+            picture = AG_final_discount
+            allowed = { original_tag = SUS }
+            removal_cost = -1
+            modifier = {
+                army_attack_factor = 0.57
+                breakthrough_factor = 0.62
+                army_defence_factor = 0.40
+                army_speed_factor = 0.30
+                army_morale_factor = 0.20
+                army_org_factor = 0.10
+                land_reinforce_rate = 0.06
+                air_superiority_efficiency = 0.20
+                air_cas_efficiency = 0.20
+                ground_attack_factor = 0.20
+                supply_consumption_factor = -0.50
+                industrial_capacity_factory = 0.20
+            }
+        }
+    }
+}

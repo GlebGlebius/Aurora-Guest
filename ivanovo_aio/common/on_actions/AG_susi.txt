@@ -1,0 +1,17 @@
+on_actions = {
+    on_daily_AUR = {
+        effect = {
+            if = {
+                limit = {
+                    has_country_flag = AG_susi_deployed
+                    NOT = { has_war_with = SOV }
+                }
+                clr_country_flag = AG_susi_deployed
+                if = {
+                    limit = { country_exists = SUS SUS = { is_subject_of = AUR } }
+                    annex_country = { target = SUS transfer_troops = yes }
+                }
+            }
+        }
+    }
+}

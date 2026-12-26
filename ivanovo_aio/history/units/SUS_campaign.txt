@@ -1,0 +1,280 @@
+division_template = {
+    name = "Велиты"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+    }
+    support = { artillery = { x = 0 y = 0 } }
+}
+
+division_template = {
+    name = "Преторианцы"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        infantry = { x = 2 y = 0 }
+        infantry = { x = 2 y = 1 }
+        infantry = { x = 2 y = 2 }
+        artillery_brigade = { x = 3 y = 0 }
+    }
+    support = {
+        artillery = { x = 0 y = 0 }
+        engineer = { x = 0 y = 1 }
+    }
+}
+
+division_template = {
+    name = "Триарии"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        infantry = { x = 2 y = 0 }
+        infantry = { x = 2 y = 1 }
+        infantry = { x = 2 y = 2 }
+        artillery_brigade = { x = 3 y = 0 }
+        artillery_brigade = { x = 3 y = 1 }
+    }
+    support = {
+        artillery = { x = 0 y = 0 }
+        engineer = { x = 0 y = 1 }
+    }
+}
+
+units = {
+    division = {
+        name = "Когорта I «Велиты»"
+        location = 413
+        division_template = "Велиты"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Когорта II «Велиты»"
+        location = 437
+        division_template = "Велиты"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Когорта III «Велиты»"
+        location = 510
+        division_template = "Велиты"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Когорта IV «Велиты»"
+        location = 3469
+        division_template = "Велиты"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Когорта V «Велиты»"
+        location = 3504
+        division_template = "Велиты"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Когорта VI «Велиты»"
+        location = 3527
+        division_template = "Велиты"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Когорта VII «Велиты»"
+        location = 3566
+        division_template = "Велиты"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Когорта VIII «Велиты»"
+        location = 3567
+        division_template = "Велиты"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион I «Преторианцы»"
+        location = 6428
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион II «Преторианцы»"
+        location = 6477
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион III «Преторианцы»"
+        location = 6494
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион IV «Преторианцы»"
+        location = 6553
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион V «Преторианцы»"
+        location = 6587
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион VI «Преторианцы»"
+        location = 6591
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион VII «Преторианцы»"
+        location = 9448
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион VIII «Преторианцы»"
+        location = 9529
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион IX «Преторианцы»"
+        location = 9552
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион X «Преторианцы»"
+        location = 11396
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион XI «Преторианцы»"
+        location = 11412
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Преторианский легион XII «Преторианцы»"
+        location = 11475
+        division_template = "Преторианцы"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион I «Триарии»"
+        location = 11540
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион II «Триарии»"
+        location = 413
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион III «Триарии»"
+        location = 437
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион IV «Триарии»"
+        location = 510
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион V «Триарии»"
+        location = 3469
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион VI «Триарии»"
+        location = 3504
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион VII «Триарии»"
+        location = 3527
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион VIII «Триарии»"
+        location = 3566
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион IX «Триарии»"
+        location = 3567
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион X «Триарии»"
+        location = 6428
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион XI «Триарии»"
+        location = 6477
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+    division = {
+        name = "Походный легион XII «Триарии»"
+        location = 6494
+        division_template = "Триарии"
+        start_experience_factor = 0.55
+        start_equipment_factor = 1.0
+    }
+}

@@ -742,8 +742,10 @@ focus_tree = {
         available = {
             has_country_flag = AG_seated_bite
             has_country_leader = { character = AUR_wol4ok ruling_only = yes }
-            has_war_with = SOV
-            SOV = { has_capitulated = no }
+            custom_trigger_tooltip = {
+                tooltip = AG_susi_contact_tt
+                AG_susi_contact_possible = yes
+            }
         }
         cancel_if_invalid = yes
         ai_will_do = { factor = 20 }
