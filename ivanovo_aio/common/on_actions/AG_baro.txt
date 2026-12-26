@@ -1,0 +1,14 @@
+on_actions = {
+    on_daily_AUR = {
+        effect = {
+            if = {
+                limit = {
+                    has_country_flag = AG_seated_hop
+                    has_completed_focus = AUR_v_lever
+                    has_government = ag_communes
+                }
+                AGB_day = yes
+            }
+        }
+    }
+}

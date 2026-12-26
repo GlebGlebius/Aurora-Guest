@@ -489,3 +489,232 @@ country_event = {
         AGV_track_void_fx = yes
     }
 }
+
+country_event = {
+    id = ag_vlad.45
+    title = ag_vlad.45.t
+    desc = ag_vlad.45.d
+    picture = GFX_baro_event_saline
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.45.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.46
+    title = ag_vlad.46.t
+    desc = ag_vlad.46.d
+    picture = GFX_baro_event_mate
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.46.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.47
+    title = ag_vlad.47.t
+    desc = ag_vlad.47.d
+    picture = GFX_baro_event_paw
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.47.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.48
+    title = ag_vlad.48.t
+    desc = ag_vlad.48.d
+    picture = GFX_baro_event_ring
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.48.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.49
+    title = ag_vlad.49.t
+    desc = ag_vlad.49.d
+    picture = GFX_baro_event_warn
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.49.option_a
+        trigger = { AGB_running = yes }
+        ai_chance = { factor = 100 }
+        custom_effect_tooltip = AGB_stop_tt hidden_effect = { AGB_stop = yes }
+    }
+    option = {
+        name = ag_vlad.49.option_b
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = ag_vlad.50
+    title = ag_vlad.50.t
+    desc = ag_vlad.50.d
+    picture = GFX_baro_event_fault
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.50.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.51
+    title = ag_vlad.51.t
+    desc = ag_vlad.51.d
+    picture = GFX_baro_event_warn
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.51.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.52
+    title = ag_vlad.52.t
+    desc = ag_vlad.52.d
+    picture = GFX_baro_event_warn
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.52.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.53
+    title = ag_vlad.53.t
+    desc = ag_vlad.53.d
+    picture = GFX_baro_event_repair
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.53.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.54
+    title = ag_vlad.54.t
+    desc = ag_vlad.54.d
+    picture = GFX_baro_event_tape
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.54.option_a
+    }
+}
+
+country_event = {
+    id = ag_vlad.55
+    title = ag_vlad.55.t
+    desc = ag_vlad.55.d
+    picture = GFX_baro_event_paw
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.55.option_a
+        ai_chance = { factor = 10 }
+        add_political_power = 15
+    }
+    option = {
+        name = ag_vlad.55.option_b
+        trigger = { AGB_online = yes check_variable = { agb_hp < 100 } }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGB_gift_tt hidden_effect = { add_to_variable = { agb_hp = 15 } clamp_variable = { var = agb_hp min = 0 max = 100 } AGB_gauges = yes }
+    }
+}
+
+country_event = {
+    id = ag_vlad.56
+    title = ag_vlad.56.t
+    desc = ag_vlad.56.d
+    picture = GFX_baro_event_saline
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.56.option_a
+        ai_chance = { factor = 10 }
+        add_stability = 0.01
+    }
+    option = {
+        name = ag_vlad.56.option_b
+        ai_chance = { factor = 10 }
+        army_experience = 10
+    }
+}
+
+country_event = {
+    id = ag_vlad.57
+    title = ag_vlad.57.t
+    desc = ag_vlad.57.d
+    picture = GFX_baro_event_paw
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.57.option_a
+        ai_chance = { factor = 10 }
+        add_political_power = 12
+    }
+    option = {
+        name = ag_vlad.57.option_b
+        trigger = { AGB_online = yes check_variable = { agb_heat > 20 } }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGB_cool_tt hidden_effect = { AGB_cool = yes }
+    }
+}
+
+country_event = {
+    id = ag_vlad.58
+    title = ag_vlad.58.t
+    desc = ag_vlad.58.d
+    picture = GFX_baro_event_warn
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.58.option_a
+        trigger = { AGB_online = yes check_variable = { agb_boost = 0 } }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGB_vlad_tt hidden_effect = { if = { limit = { AGB_online = yes check_variable = { agb_boost = 0 } } set_variable = { agb_watch = 1 } AGB_refresh = yes } }
+    }
+    option = {
+        name = ag_vlad.58.option_b
+        trigger = { AGB_online = yes check_variable = { agb_boost = 0 } has_completed_focus = AUR_b_mate }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGB_kirill_tt hidden_effect = { if = { limit = { AGB_online = yes check_variable = { agb_boost = 0 } } set_variable = { agb_watch = 2 } AGB_refresh = yes } }
+    }
+    option = {
+        name = ag_vlad.58.option_c
+        trigger = { AGB_online = yes check_variable = { agb_boost = 0 } }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGB_fox_tt hidden_effect = { if = { limit = { AGB_online = yes check_variable = { agb_boost = 0 } } set_variable = { agb_watch = 3 } AGB_refresh = yes } }
+    }
+    option = {
+        name = ag_vlad.58.option_d
+        ai_chance = { factor = 10 }
+    }
+}
+
+country_event = {
+    id = ag_vlad.59
+    title = ag_vlad.59.t
+    desc = ag_vlad.59.d
+    picture = GFX_baro_event_repair
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    option = {
+        name = ag_vlad.59.option_a
+    }
+}

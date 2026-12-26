@@ -13,10 +13,12 @@ AGV_squad = {
 }
 
 AGV_grid = {
+    priority = 100
+    scripted_gui = AGB_control_ui
     icon = AGV_c_core
     allowed = { original_tag = AUR }
     visible_when_empty = no
-    visible = { has_country_flag = AG_seated_hop has_government = ag_communes has_completed_focus = AUR_v_lever }
+    visible = { has_country_flag = AG_seated_hop has_government = ag_communes has_completed_focus = AUR_v_lever has_country_flag = AGB_ready }
 }
 
 AGV_course = {

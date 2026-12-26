@@ -46,10 +46,77 @@ AGV_squad = {
 }
 
 AGV_grid = {
+    AGB_d_manual = {
+        icon = AGB_ring
+        allowed = { original_tag = AUR }
+        priority = 120
+        cost = 0
+        complete_effect = { country_event = { id = ag_vlad.59 } }
+        ai_will_do = { factor = 0 }
+    }
+    AGB_d_watch = {
+        icon = AGB_vlad
+        allowed = { original_tag = AUR }
+        priority = 110
+        visible = { AGB_online = yes check_variable = { agb_boost = 0 } }
+        days_re_enable = 7
+        cost = 0
+        complete_effect = { country_event = { id = ag_vlad.58 } }
+        ai_will_do = { factor = 0 }
+    }
+    AGB_d_begin = {
+        icon = AGB_boost
+        allowed = { original_tag = AUR }
+        priority = 105
+        visible = { AGB_online = yes check_variable = { agb_boost = 0 } }
+        available = { custom_trigger_tooltip = { tooltip = AGB_start_ok AGB_can_start = yes } }
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGB_start_tt hidden_effect = { AGB_begin = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGB_d_stop = {
+        icon = AGB_alarm
+        allowed = { original_tag = AUR }
+        priority = 108
+        visible = { AGB_running = yes }
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGB_stop_tt hidden_effect = { AGB_stop = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGB_d_cool = {
+        icon = AGB_cold
+        allowed = { original_tag = AUR }
+        priority = 102
+        visible = { AGB_online = yes }
+        available = { check_variable = { agb_heat > 20 } }
+        days_re_enable = 7
+        cost = 15
+        complete_effect = { custom_effect_tooltip = AGB_cool_tt hidden_effect = { AGB_cool = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGB_d_service = {
+        icon = AGB_wrench
+        allowed = { original_tag = AUR }
+        priority = 90
+        visible = { AGB_online = yes check_variable = { agb_boost = 0 } }
+        available = { OR = { check_variable = { agb_hp < 100 } check_variable = { agb_heat > 20 } } }
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGB_service_tt hidden_effect = { AGB_service = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGB_d_fast = {
+        icon = AGB_mate
+        allowed = { original_tag = AUR }
+        priority = 110
+        visible = { check_variable = { agb_down > 1 } }
+        cost = 30
+        complete_effect = { custom_effect_tooltip = AGB_fast_tt hidden_effect = { set_variable = { agb_down = 1 } } }
+        ai_will_do = { factor = 0 }
+    }
     AGV_d_housing_on = {
         icon = AGV_d_bread
         allowed = { original_tag = AUR }
-        visible = { NOT = { has_idea = AGV_housing } }
+        visible = { AGB_online = yes NOT = { has_idea = AGV_housing } }
         available = { custom_trigger_tooltip = { tooltip = AGV_need_housing check_variable = { agv_mw > 14 } } }
         cost = 0
         complete_effect = { AGV_housing_on_fx = yes }
@@ -58,7 +125,7 @@ AGV_grid = {
     AGV_d_housing_off = {
         icon = AGV_d_bread
         allowed = { original_tag = AUR }
-        visible = { has_idea = AGV_housing }
+        visible = { AGB_online = yes has_idea = AGV_housing }
         cost = 0
         complete_effect = { AGV_housing_off_fx = yes }
         ai_will_do = { factor = 0 }
@@ -66,7 +133,7 @@ AGV_grid = {
     AGV_d_lab_on = {
         icon = AGV_d_bulb
         allowed = { original_tag = AUR }
-        visible = { NOT = { has_idea = AGV_lab } }
+        visible = { AGB_online = yes NOT = { has_idea = AGV_lab } }
         available = { custom_trigger_tooltip = { tooltip = AGV_need_lab check_variable = { agv_mw > 24 } } }
         cost = 0
         complete_effect = { AGV_lab_on_fx = yes }
@@ -75,7 +142,7 @@ AGV_grid = {
     AGV_d_lab_off = {
         icon = AGV_d_bulb
         allowed = { original_tag = AUR }
-        visible = { has_idea = AGV_lab }
+        visible = { AGB_online = yes has_idea = AGV_lab }
         cost = 0
         complete_effect = { AGV_lab_off_fx = yes }
         ai_will_do = { factor = 0 }
@@ -83,7 +150,7 @@ AGV_grid = {
     AGV_d_factory_on = {
         icon = AGV_d_fan
         allowed = { original_tag = AUR }
-        visible = { NOT = { has_idea = AGV_factory } }
+        visible = { AGB_online = yes NOT = { has_idea = AGV_factory } }
         available = { custom_trigger_tooltip = { tooltip = AGV_need_factory check_variable = { agv_mw > 29 } } }
         cost = 0
         complete_effect = { AGV_factory_on_fx = yes }
@@ -92,7 +159,7 @@ AGV_grid = {
     AGV_d_factory_off = {
         icon = AGV_d_fan
         allowed = { original_tag = AUR }
-        visible = { has_idea = AGV_factory }
+        visible = { AGB_online = yes has_idea = AGV_factory }
         cost = 0
         complete_effect = { AGV_factory_off_fx = yes }
         ai_will_do = { factor = 0 }
@@ -100,7 +167,7 @@ AGV_grid = {
     AGV_d_defence_on = {
         icon = AGV_d_shield
         allowed = { original_tag = AUR }
-        visible = { NOT = { has_idea = AGV_defence } }
+        visible = { AGB_online = yes NOT = { has_idea = AGV_defence } }
         available = { custom_trigger_tooltip = { tooltip = AGV_need_defence check_variable = { agv_mw > 24 } } }
         cost = 0
         complete_effect = { AGV_defence_on_fx = yes }
@@ -109,7 +176,7 @@ AGV_grid = {
     AGV_d_defence_off = {
         icon = AGV_d_shield
         allowed = { original_tag = AUR }
-        visible = { has_idea = AGV_defence }
+        visible = { AGB_online = yes has_idea = AGV_defence }
         cost = 0
         complete_effect = { AGV_defence_off_fx = yes }
         ai_will_do = { factor = 0 }
@@ -117,7 +184,7 @@ AGV_grid = {
     AGV_d_fun_on = {
         icon = AGV_d_hedge
         allowed = { original_tag = AUR }
-        visible = { NOT = { has_idea = AGV_fun } }
+        visible = { AGB_online = yes NOT = { has_idea = AGV_fun } }
         available = { custom_trigger_tooltip = { tooltip = AGV_need_fun check_variable = { agv_mw > 19 } } }
         cost = 0
         complete_effect = { AGV_fun_on_fx = yes }
@@ -126,7 +193,7 @@ AGV_grid = {
     AGV_d_fun_off = {
         icon = AGV_d_hedge
         allowed = { original_tag = AUR }
-        visible = { has_idea = AGV_fun }
+        visible = { AGB_online = yes has_idea = AGV_fun }
         cost = 0
         complete_effect = { AGV_fun_off_fx = yes }
         ai_will_do = { factor = 0 }
@@ -134,7 +201,7 @@ AGV_grid = {
     AGV_d_warp_on = {
         icon = AGV_d_void
         allowed = { original_tag = AUR }
-        visible = { NOT = { has_idea = AGV_warp } }
+        visible = { AGB_online = yes NOT = { has_idea = AGV_warp } }
         available = { custom_trigger_tooltip = { tooltip = AGV_need_warp check_variable = { agv_mw > 39 } } }
         cost = 0
         complete_effect = { AGV_warp_on_fx = yes }
@@ -143,7 +210,7 @@ AGV_grid = {
     AGV_d_warp_off = {
         icon = AGV_d_void
         allowed = { original_tag = AUR }
-        visible = { has_idea = AGV_warp }
+        visible = { AGB_online = yes has_idea = AGV_warp }
         cost = 0
         complete_effect = { AGV_warp_off_fx = yes }
         ai_will_do = { factor = 0 }
