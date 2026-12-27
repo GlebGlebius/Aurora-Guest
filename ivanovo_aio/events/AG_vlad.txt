@@ -1703,3 +1703,620 @@ country_event = {
         }
     }
 }
+
+# Fourth wall
+
+country_event = {
+    id = ag_vlad.96
+    title = ag_vlad.96.t
+    desc = ag_vlad.96.d
+    picture = GFX_AGX_scene_odd
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8096 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.97
+    title = ag_vlad.97.t
+    desc = ag_vlad.97.d
+    picture = GFX_AGX_scene_midnight
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8097 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.98
+    title = ag_vlad.98.t
+    desc = ag_vlad.98.d
+    picture = GFX_AGX_scene_week
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8098 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.99
+    title = ag_vlad.99.t
+    desc = ag_vlad.99.d
+    picture = GFX_AGX_scene_people
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8099 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.100
+    title = ag_vlad.100.t
+    desc = ag_vlad.100.d
+    picture = GFX_AGX_scene_eye
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8100 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.101
+    title = ag_vlad.101.t
+    desc = ag_vlad.101.d
+    picture = GFX_AGX_scene_first
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8101 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.102
+    title = ag_vlad.102.t
+    desc = ag_vlad.102.d
+    picture = GFX_AGX_scene_gleb
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8102 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.103
+    title = ag_vlad.103.t
+    desc = ag_vlad.103.d
+    picture = GFX_AGX_scene_mod
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8103 }
+            AGK_queue = yes
+        }
+        else = { country_event = { id = ag_vlad.104 } }
+    }
+}
+
+country_event = {
+    id = ag_vlad.104
+    title = ag_vlad.104.t
+    desc = ag_vlad.104.d
+    picture = GFX_AGX_scene_signal
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8104 }
+            AGK_queue = yes
+        }
+        else = { AGX_knock = yes }
+    }
+}
+
+country_event = {
+    id = ag_vlad.105
+    title = ag_vlad.105.t
+    desc = ag_vlad.105.d
+    picture = GFX_AGX_scene_midnight
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8105 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.106
+    title = ag_vlad.106.t
+    desc = ag_vlad.106.d
+    picture = GFX_AGX_scene_week
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8106 }
+            AGK_queue = yes
+        }
+        else = { AGX_trap = yes }
+    }
+}
+
+country_event = {
+    id = ag_vlad.107
+    title = ag_vlad.107.t
+    desc = ag_vlad.107.d
+    picture = GFX_AGX_scene_first
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8107 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.108
+    title = ag_vlad.108.t
+    desc = ag_vlad.108.d
+    picture = GFX_AGX_scene_life
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8108 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.109
+    title = ag_vlad.109.t
+    desc = ag_vlad.109.d
+    picture = GFX_AGX_scene_signal
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8109 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.110
+    title = ag_vlad.110.t
+    desc = ag_vlad.110.d
+    picture = GFX_AGX_scene_week
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8110 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.111
+    title = ag_vlad.111.t
+    desc = ag_vlad.111.d
+    picture = GFX_AGX_scene_people
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8111 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.112
+    title = ag_vlad.112.t
+    desc = ag_vlad.112.d
+    picture = GFX_AGX_scene_gleb
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8112 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.113
+    title = ag_vlad.113.t
+    desc = ag_vlad.113.d
+    picture = GFX_AGX_scene_energy
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8113 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.114
+    title = ag_vlad.114.t
+    desc = ag_vlad.114.d
+    picture = GFX_AGX_scene_signal
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8114 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.115
+    title = ag_vlad.115.t
+    desc = ag_vlad.115.d
+    picture = GFX_AGX_scene_signal
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8115 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.116
+    title = ag_vlad.116.t
+    desc = ag_vlad.116.d
+    picture = GFX_AGX_scene_source
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8116 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.117
+    title = ag_vlad.117.t
+    desc = ag_vlad.117.d
+    picture = GFX_AGX_scene_bypass
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8117 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.118
+    title = ag_vlad.118.t
+    desc = ag_vlad.118.d
+    picture = GFX_AGX_scene_energy
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8118 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.119
+    title = ag_vlad.119.t
+    desc = ag_vlad.119.d
+    picture = GFX_AGX_scene_coords
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8119 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.120
+    title = ag_vlad.120.t
+    desc = ag_vlad.120.d
+    picture = GFX_AGX_scene_cart
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8120 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.121
+    title = ag_vlad.121.t
+    desc = ag_vlad.121.d
+    picture = GFX_AGX_scene_cart
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8121 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.122
+    title = ag_vlad.122.t
+    desc = ag_vlad.122.d
+    picture = GFX_AGX_scene_cart
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8122 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.123
+    title = ag_vlad.123.t
+    desc = ag_vlad.123.d
+    picture = GFX_AGX_scene_cart
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8123 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.124
+    title = ag_vlad.124.t
+    desc = ag_vlad.124.d
+    picture = GFX_AGX_scene_energy
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8124 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.125
+    title = ag_vlad.125.t
+    desc = ag_vlad.125.d
+    picture = GFX_AGX_scene_energy
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8125 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.126
+    title = ag_vlad.126.t
+    desc = ag_vlad.126.d
+    picture = GFX_AGX_scene_bypass
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8126 }
+            AGK_queue = yes
+        }
+        else = { country_event = { id = ag_vlad.127 } }
+    }
+}
+
+country_event = {
+    id = ag_vlad.127
+    title = ag_vlad.127.t
+    desc = ag_vlad.127.d
+    picture = GFX_AGX_scene_source
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8127 }
+            AGK_queue = yes
+        }
+        else = { country_event = { id = ag_vlad.128 } }
+    }
+}
+
+country_event = {
+    id = ag_vlad.128
+    title = ag_vlad.128.t
+    desc = ag_vlad.128.d
+    picture = GFX_AGX_scene_wall
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8128 }
+            AGK_queue = yes
+        }
+        else = { AGX_end = yes }
+    }
+}
+
+country_event = {
+    id = ag_vlad.131
+    title = ag_vlad.131.t
+    desc = ag_vlad.131.d
+    picture = GFX_AGX_scene_people
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8131 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.132
+    title = ag_vlad.132.t
+    desc = ag_vlad.132.d
+    picture = GFX_AGX_scene_source
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 8132 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.129
+    hidden = yes
+    is_triggered_only = yes
+    immediate = { AGX_return = yes }
+}
+
+country_event = {
+    id = ag_vlad.130
+    hidden = yes
+    is_triggered_only = yes
+    immediate = { AGX_ignore = yes }
+}

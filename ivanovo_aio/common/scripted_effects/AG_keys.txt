@@ -274,6 +274,12 @@ AGK_confirm = {
         else_if = { limit = { check_variable = { agk_id = 5069 } } AGK_answer_5069 = yes }
         else_if = { limit = { check_variable = { agk_id = 5071 } } AGK_answer_5071 = yes }
         else_if = { limit = { check_variable = { agk_id = 5081 } } hidden_effect = { clr_country_flag = AGO_wait } }
+        else_if = { limit = { check_variable = { agk_id = 8103 } } country_event = { id = ag_vlad.104 } }
+        else_if = { limit = { check_variable = { agk_id = 8104 } } AGX_knock = yes }
+        else_if = { limit = { check_variable = { agk_id = 8106 } } AGX_trap = yes }
+        else_if = { limit = { check_variable = { agk_id = 8126 } } country_event = { id = ag_vlad.127 } }
+        else_if = { limit = { check_variable = { agk_id = 8127 } } country_event = { id = ag_vlad.128 } }
+        else_if = { limit = { check_variable = { agk_id = 8128 } } AGX_end = yes }
         else_if = { limit = { check_variable = { agk_id = 7002 } } AGK_answer_7002 = yes }
         else_if = { limit = { check_variable = { agk_id = 7003 } } AGK_answer_7003 = yes }
         else_if = { limit = { check_variable = { agk_id = 7004 } } AGK_answer_7004 = yes }

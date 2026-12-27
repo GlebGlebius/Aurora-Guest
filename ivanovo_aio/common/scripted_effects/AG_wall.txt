@@ -1,0 +1,250 @@
+AGX_learn = {
+    add_to_variable = { agx_score = 20 }
+    clamp_variable = { var = agx_score min = 0 max = 100 }
+    add_to_variable = { agx_frame = 1 }
+    clamp_variable = { var = agx_frame min = 1 max = 6 }
+}
+
+AGX_knock = {
+    if = {
+        limit = { NOT = { has_country_flag = AGX_channel } }
+        set_country_flag = AGX_channel
+        set_country_flag = AGX_call
+        set_variable = { agx_score = 0 }
+        set_variable = { agx_frame = 1 }
+        set_variable = { agx_retry = 0 }
+        set_variable = { agx_silence = 0 }
+        set_variable = { agx_order = 0 }
+        set_variable = { agx_ticks = 0 }
+        country_event = { id = ag_vlad.130 days = 7 }
+    }
+}
+
+AGX_switch = {
+    if = {
+        limit = { AGX_light_ok = yes }
+        clr_country_flag = AGX_call
+        set_country_flag = AGX_blackout
+        1083 = { add_dynamic_modifier = { modifier = AGX_dark } }
+        country_event = { id = ag_vlad.129 hours = 24 }
+    }
+}
+
+AGX_return = {
+    if = {
+        limit = { has_country_flag = AGX_blackout }
+        1083 = { remove_dynamic_modifier = { modifier = AGX_dark } }
+        clr_country_flag = AGX_blackout
+        AGX_hear = yes
+        country_event = { id = ag_vlad.105 }
+    }
+}
+
+AGX_ignore = {
+    if = {
+        limit = { has_country_flag = AGX_call }
+        clr_country_flag = AGX_call
+        set_country_flag = AGX_doubt
+        country_event = { id = ag_vlad.106 }
+    }
+}
+
+AGX_trap = {
+    if = {
+        limit = { has_country_flag = AGX_doubt }
+        clr_country_flag = AGX_doubt
+        set_country_flag = AGX_caught
+        AGX_hear = yes
+        country_event = { id = ag_vlad.107 }
+    }
+}
+
+AGX_hear = {
+    if = {
+        limit = { NOT = { has_country_flag = AGX_heard } }
+        set_country_flag = AGX_heard
+        AGX_learn = yes
+    }
+}
+
+AGX_open = {
+    set_country_flag = AGX_lab
+    if = { limit = { NOT = { divisions_in_state = { state = 1084 size > 0 } } } set_country_flag = AGX_empty }
+}
+
+AGX_check = {
+    if = {
+        limit = { AGX_testing = yes has_country_flag = AGX_timing NOT = { has_country_flag = AGX_week } }
+        if = { limit = { AGX_idle = yes } add_to_variable = { agx_silence = 1 } }
+        else = { set_variable = { agx_silence = 0 } }
+        if = {
+            limit = { check_variable = { agx_silence > 6 } }
+            set_country_flag = AGX_week
+            AGX_learn = yes
+            country_event = { id = ag_vlad.110 }
+        }
+    }
+    if = {
+        limit = { AGX_testing = yes NOT = { has_country_flag = AGX_march } }
+        if = { limit = { NOT = { divisions_in_state = { state = 1084 size > 0 } } } set_country_flag = AGX_empty }
+        else_if = {
+            limit = { has_country_flag = AGX_empty controls_state = 1084 }
+            set_country_flag = AGX_march
+            AGX_learn = yes
+            country_event = { id = ag_vlad.111 }
+        }
+    }
+    if = {
+        limit = { AGX_testing = yes has_country_flag = AGX_wiring check_variable = { agx_order = 1 } NOT = { has_idea = AGV_lab } }
+        set_variable = { agx_order = 0 }
+    }
+}
+
+AGX_sign = {
+    if = {
+        limit = { AGX_testing = yes NOT = { has_country_flag = AGX_witness } has_character = AUR_gleb AUR_gleb = { is_political_advisor = yes } }
+        set_country_flag = AGX_witness
+        AGX_learn = yes
+        country_event = { id = ag_vlad.112 }
+    }
+}
+AGX_wire = {
+    if = {
+        limit = { AGX_testing = yes NOT = { has_country_flag = AGX_wired } NOT = { has_idea = AGV_lab } NOT = { has_idea = AGV_warp } }
+        set_country_flag = AGX_wiring
+        set_variable = { agx_order = 0 }
+    }
+}
+AGX_lab_first = {
+    if = {
+        limit = { AGX_testing = yes has_country_flag = AGX_wiring NOT = { has_idea = AGV_warp } }
+        set_variable = { agx_order = 1 }
+    }
+}
+AGX_warp_second = {
+    if = {
+        limit = { AGX_testing = yes has_country_flag = AGX_wiring }
+        if = {
+            limit = { check_variable = { agx_order = 1 } has_idea = AGV_lab }
+            set_country_flag = AGX_wired
+            clr_country_flag = AGX_wiring
+            AGX_learn = yes
+            country_event = { id = ag_vlad.113 }
+        }
+        else = { clr_country_flag = AGX_wiring set_variable = { agx_order = 0 } }
+    }
+}
+AGX_send = {
+    if = {
+        limit = { has_country_flag = AGX_transmit NOT = { has_country_flag = AGX_answer } }
+        clr_country_flag = AGX_transmit
+        set_country_flag = AGX_answer
+        AGX_learn = yes
+        if = { limit = { has_country_flag = AGX_paws } country_event = { id = ag_vlad.115 } }
+        else = { country_event = { id = ag_vlad.114 } }
+    }
+}
+
+AGX_start = {
+    if = {
+        limit = { AGX_route_ok = yes }
+        set_country_flag = AGX_run
+        clr_country_flag = AGX_ot
+        clr_country_flag = AGX_spent
+        set_variable = { agx_x = 0 }
+        set_variable = { agx_days = 14 }
+        set_variable = { agx_hp = 85 }
+        if = { limit = { check_variable = { agv_grip > 2 } } set_variable = { agx_hp = 100 } }
+        set_variable = { ago_cd = 0 }
+    }
+}
+AGX_fix = {
+    if = {
+        limit = { has_country_flag = AGX_run NOT = { has_country_flag = AGX_spent } check_variable = { agx_days > 1 } check_variable = { agx_hp < 100 } }
+        set_country_flag = AGX_spent
+        add_to_variable = { agx_hp = 35 }
+        clamp_variable = { var = agx_hp min = 0 max = 100 }
+        subtract_from_variable = { agx_days = 1 }
+    }
+}
+
+# Last run from the hangar to the launch cradle. The warehouse run remains untouched.
+AGX_move = {
+    if = {
+        limit = { has_country_flag = AGX_run NOT = { has_country_flag = AGO_wait } }
+        if = {
+            limit = { OR = {
+                AND = { check_variable = { agx_x < 30 } has_idea = AGO_tank }
+                AND = { check_variable = { agx_x > 29 } check_variable = { agx_x < 70 } has_idea = AGO_dps }
+                AND = { check_variable = { agx_x > 69 } has_idea = AGO_med }
+            } }
+            add_to_variable = { agx_x = 10 }
+            if = { limit = { has_idea = AGO_dps } subtract_from_variable = { agx_hp = 5 } }
+            if = { limit = { has_idea = AGO_med } add_to_variable = { agx_hp = 5 } }
+        }
+        else_if = {
+            limit = { has_idea = AGO_swap }
+            add_to_variable = { agx_x = 6 }
+            subtract_from_variable = { agx_hp = 6 }
+        }
+        else = {
+            add_to_variable = { agx_x = 3 }
+            subtract_from_variable = { agx_hp = 10 }
+        }
+        if = { limit = { has_idea = AGO_surge } add_to_variable = { agx_x = 2 } }
+        subtract_from_variable = { agx_days = 1 }
+        clamp_variable = { var = agx_hp min = 0 max = 100 }
+        clamp_variable = { var = agx_x min = 0 max = 100 }
+        if = {
+            limit = { check_variable = { agx_hp > 0 } check_variable = { agx_x > 99 } }
+            set_country_flag = AGX_home
+            clr_country_flag = AGX_run
+            add_political_power = 45
+            country_event = { id = ag_vlad.123 }
+        }
+        else_if = {
+            limit = { check_variable = { agx_days < 1 } check_variable = { agx_x > 69 } check_variable = { agx_hp > 0 } NOT = { has_country_flag = AGX_ot } }
+            set_country_flag = AGX_ot
+            set_variable = { agx_days = 4 }
+            set_variable = { ago_cd = 0 }
+            country_event = { id = ag_vlad.121 }
+        }
+        else_if = {
+            limit = { OR = { check_variable = { agx_hp < 1 } check_variable = { agx_days < 1 } } }
+            clr_country_flag = AGX_run
+            set_variable = { agx_retry = 3 }
+            country_event = { id = ag_vlad.122 }
+        }
+    }
+}
+AGX_pulse = {
+    if = {
+        limit = { has_country_flag = AGX_charge NOT = { has_country_flag = AGX_full } }
+        if = {
+            limit = { AGX_feed = yes }
+            add_to_variable = { agx_ticks = 1 }
+            if = {
+                limit = { check_variable = { agx_ticks > 3 } }
+                set_country_flag = AGX_full
+                clr_country_flag = AGX_charge
+                AGB_stop = yes
+                country_event = { id = ag_vlad.125 }
+            }
+        }
+        else = { set_variable = { agx_ticks = 0 } }
+    }
+}
+AGX_end = {
+    if = {
+        limit = { has_country_flag = AGX_departing NOT = { has_country_flag = AG_end_vlad_complete } }
+        clr_country_flag = AGX_departing
+        hidden_effect = {
+            set_country_flag = AG_end_vlad_complete
+            if = {
+                limit = { is_ai = no }
+                set_country_flag = AG_end_vlad_screen
+                play_song = "AG_end_vlad_track"
+            }
+        }
+    }
+}

@@ -6,6 +6,7 @@ on_actions = {
                 limit = {
                     has_country_flag = AGK_visible
                     OR = { is_ai = yes AGK_uncovered = yes }
+                    OR = { is_ai = yes AGX_hold = no }
                 }
                 add_to_variable = { agk_age = 1 }
                 if = {
