@@ -33,3 +33,88 @@ AG_wolf_air_reserves = {
         add_equipment_to_stockpile = { type = CAS_equipment_1 amount = 200 producer = AUR }
     }
 }
+
+# 3393 is the city (the largest VP in 95). State 95 runs east to the
+# 1936 Soviet border at 9236 / 11216. Its owner may not hold the city.
+AG_grodno_send = {
+    if = {
+        limit = { controls_province = 3393 }
+        set_country_flag = AG_grodno_pending
+        AG_grodno_check_capital = yes
+    }
+    else = {
+        var:global.province_controllers^3393 = { country_event = { id = ag_wolf.9 } }
+    }
+}
+
+# The city can change hands while a human player considers the ultimatum.
+AG_grodno_cede = {
+    AGK_choice_end = yes
+    if = {
+        limit = { country_exists = AUR controls_province = 3393 }
+        AUR = {
+            transfer_state = 95
+            AG_grodno_move = yes
+            country_event = { id = ag_wolf.10 }
+        }
+    }
+    else_if = {
+        limit = { country_exists = AUR }
+        AUR = { AG_grodno_send = yes }
+    }
+}
+
+# Scope is the country that refused. A territorial goal against an
+# occupier who does not own the requested state would be invalid.
+AG_grodno_refuse = {
+    AGK_choice_end = yes
+    if = {
+        limit = { country_exists = AUR controls_province = 3393 }
+        AUR = {
+            if = {
+                limit = { NOT = { has_war_with = PREV } }
+                if = {
+                    limit = { PREV = { owns_state = 95 } }
+                    create_wargoal = { type = take_state_focus target = PREV generator = { 95 } }
+                }
+                else = { create_wargoal = { type = annex_everything target = PREV } }
+            }
+            if = {
+                limit = { NOT = { owns_state = 95 } NOT = { 95 = { is_core_of = AUR } } }
+                add_state_claim = 95
+            }
+            set_country_flag = AG_grodno_pending
+            country_event = { id = ag_wolf.11 }
+        }
+    }
+    else_if = {
+        limit = { country_exists = AUR }
+        AUR = { AG_grodno_send = yes }
+    }
+}
+
+# AUR scope. Never grant the city on refusal. Only incorporate the state
+# after the army actually holds both the regional majority and Grodno.
+AG_grodno_check_capital = {
+    if = {
+        limit = { controls_province = 3393 controls_state = 95 }
+        if = {
+            limit = { NOT = { owns_state = 95 } }
+            set_state_owner = 95
+        }
+        AG_grodno_move = yes
+        country_event = { id = ag_wolf.12 }
+    }
+}
+
+AG_grodno_move = {
+    # Give the capital region the city's name in the diplomacy panel too.
+    95 = { set_state_name = VICTORY_POINTS_3393 }
+    if = {
+        limit = { 95 = { is_claimed_by = AUR } }
+        remove_state_claim = 95
+    }
+    add_state_core = 95
+    set_capital = { state = 95 remember_old_capital = no }
+    clr_country_flag = AG_grodno_pending
+}
