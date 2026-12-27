@@ -1,4 +1,4 @@
-version="0.10.0 (Бета)"
+version="0.10.1 (Бета)"
 tags={
     "Alternative History"
     "Map"
@@ -6,6 +6,7 @@ tags={
     "Events"
 }
 name="Aurora Guest (Гости из Авроры) (Бета)"
+replace_path="gfx/loadingscreens"
 picture="thumbnail.png"
 supported_version="1.20.*"
 path="mod/ivanovo_aio"
