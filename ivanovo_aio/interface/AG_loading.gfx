@@ -1,0 +1,7 @@
+spriteTypes = {
+    # The first nine thumbnail sprites are already registered by the game.
+    spriteType = {
+        name = "GFX_load_10_small"
+        texturefile = "gfx/loadingscreens/load_10_small.dds"
+    }
+}

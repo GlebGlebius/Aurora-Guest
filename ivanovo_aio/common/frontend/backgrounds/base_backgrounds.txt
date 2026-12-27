@@ -1,4 +1,9 @@
 # The last unrestricted background is the default in the main menu.
+load_6 = {}
+load_7 = {}
+load_8 = {}
+load_9 = {}
+load_10 = {}
 load_1 = {}
 load_2 = {}
 load_3 = {}
