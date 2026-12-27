@@ -2,7 +2,7 @@
 
 Сюжетный мод для Hearts of Iron IV. Советский Союз даёт Ивановской области полную автономию. Учёные Ивановского университета ловят сигнал из космоса, а через неделю посреди города садится аварийная межгалактическая станция развлечений «Аврора».
 
-**[Скачать 0.6.0 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.6.0.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
+**[Скачать 0.6.1 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.6.1.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
 
 ## Установка
 
@@ -25,6 +25,7 @@
 
 | Версия | Изменения | Скачать |
 | --- | --- | --- |
+| [v0.6.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.6.1) | «Вскораблиться» на Владовом языке в двух событиях | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.6.1.zip) |
 | [v0.6.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.6.0) | Необязательный фокус Волчка «Потребовать Гродно», ультиматум и перенос столицы | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.6.0.zip) |
 | [v0.5.9](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.5.9) | Пять новых картин для загрузки и меню, крылатый логотип Aurora Guest | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.5.9.zip) |
 | [v0.5.8](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.5.8) | 18 цитат друзей, четыре цветные сцены загрузки и новый фон главного меню с обломками станции в Иванове | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.5.8.zip) |
