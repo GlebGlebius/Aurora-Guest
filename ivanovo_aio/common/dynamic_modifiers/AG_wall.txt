@@ -1,0 +1,4 @@
+AGX_dark = {
+    enable = { always = yes }
+    local_factories = -0.1
+}

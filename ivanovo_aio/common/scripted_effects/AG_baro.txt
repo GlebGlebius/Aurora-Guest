@@ -66,6 +66,7 @@ AGB_refresh = {
     if = { limit = { check_variable = { agv_mw < 0 } has_idea = AGV_housing } remove_ideas = AGV_housing AGB_tally = yes }
     if = { limit = { check_variable = { agv_mw < 0 } has_idea = AGV_lab } remove_ideas = AGV_lab AGB_tally = yes }
     if = { limit = { check_variable = { agv_mw < 0 } has_idea = AGV_warp } remove_ideas = AGV_warp AGB_tally = yes }
+    if = { limit = { has_country_flag = AGX_charge AGX_feed = no } set_variable = { agx_ticks = 0 } }
     AGB_gauges = yes
 }
 
@@ -92,6 +93,7 @@ AGB_begin = {
 }
 
 AGB_stop = {
+    if = { limit = { has_country_flag = AGX_charge } set_variable = { agx_ticks = 0 } }
     set_variable = { agb_boost = 0 }
     if = { limit = { NOT = { has_country_flag = AGB_calibrated } } set_variable = { agb_scan = 0 } }
     AGB_refresh = yes
@@ -246,12 +248,13 @@ AGB_day = {
         if = {
             limit = { AGB_online = yes }
             AGB_calibrate = yes
+            AGX_pulse = yes
             if = {
                 limit = { AGB_running = yes }
                 add_to_variable = { agb_boost = -1 }
                 if = { limit = { check_variable = { agb_boost = 0 } } AGB_stop = yes }
             }
-            AGB_pet = yes
+            if = { limit = { NOT = { has_country_flag = AGX_departing } NOT = { has_country_flag = AG_end_vlad_complete } } AGB_pet = yes }
         }
         AGB_gauges = yes
     }

@@ -1,0 +1,15 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AG_end_vlad_panel"
+        texturefile = "gfx/interface/AG_end_vlad/AG_end_vlad_panel.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_end_vlad_passenger"
+        texturefile = "gfx/interface/AG_end_vlad/AG_end_vlad_passenger.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_end_vlad_depart"
+        texturefile = "gfx/interface/AG_end_vlad/AG_end_vlad_depart.dds"
+        noOfFrames = 3
+    }
+}

@@ -1,0 +1,57 @@
+defined_text = {
+    name = GetAGXLine1
+    text = { trigger = { has_country_flag = AGX_call } localization_key = AGX_Line1_201 }
+    text = { trigger = { has_country_flag = AGX_blackout } localization_key = AGX_Line1_202 }
+    text = { trigger = { has_country_flag = AGX_doubt } localization_key = AGX_Line1_203 }
+    text = { trigger = { has_country_flag = AGX_full } localization_key = AGX_Line1_204 }
+    text = { trigger = { has_country_flag = AGX_charge } localization_key = AGX_Line1_205 }
+    text = { trigger = { has_country_flag = AGX_home } localization_key = AGX_Line1_206 }
+    text = { trigger = { has_country_flag = AGX_run } localization_key = AGX_Line1_207 }
+    text = { trigger = { has_country_flag = AGX_dispatch } localization_key = AGX_Line1_208 }
+    text = { trigger = { has_country_flag = AGX_answer } localization_key = AGX_Line1_209 }
+    text = { trigger = { has_country_flag = AGX_transmit } localization_key = AGX_Line1_210 }
+    text = { trigger = { AGX_gate_proof = yes } localization_key = AGX_Line1_211 }
+    text = { trigger = { has_country_flag = AGX_lab } localization_key = AGX_Line1_212 }
+    text = { localization_key = AGX_Line1_213 }
+}
+
+defined_text = {
+    name = GetAGXLine2
+    text = { trigger = { has_country_flag = AGX_run has_country_flag = AGO_wait } localization_key = AGX_Line2_214 }
+    text = { trigger = { has_country_flag = AGX_run } localization_key = AGX_Line2_215 }
+    text = { trigger = { has_country_flag = AGX_charge } localization_key = AGX_Line2_216 }
+    text = { trigger = { AGX_testing = yes has_country_flag = AGX_march } localization_key = AGX_Line2_217 }
+    text = { trigger = { AGX_testing = yes has_country_flag = AGX_empty } localization_key = AGX_Line2_218 }
+    text = { trigger = { AGX_testing = yes } localization_key = AGX_Line2_219 }
+    text = { trigger = { has_country_flag = AGX_dispatch NOT = { has_country_flag = AGX_home } } localization_key = AGX_Line2_220 }
+    text = { localization_key = AGX_Line2_221 }
+}
+
+defined_text = {
+    name = GetAGXLine3
+    text = { trigger = { has_country_flag = AGX_run check_variable = { agx_x < 30 } } localization_key = AGX_Line3_222 }
+    text = { trigger = { has_country_flag = AGX_run check_variable = { agx_x < 70 } } localization_key = AGX_Line3_223 }
+    text = { trigger = { has_country_flag = AGX_run } localization_key = AGX_Line3_224 }
+    text = { trigger = { has_country_flag = AGX_charge } localization_key = AGX_Line3_225 }
+    text = { trigger = { AGX_testing = yes has_country_flag = AGX_wiring check_variable = { agx_order = 1 } } localization_key = AGX_Line3_226 }
+    text = { trigger = { AGX_testing = yes has_country_flag = AGX_wiring } localization_key = AGX_Line3_227 }
+    text = { trigger = { AGX_testing = yes } localization_key = AGX_Line3_228 }
+    text = { trigger = { AGX_gate_proof = yes NOT = { has_country_flag = AGX_answer } NOT = { has_country_flag = AGX_transmit } } localization_key = AGX_Line3_229 }
+    text = { localization_key = AGX_Line3_230 }
+}
+
+defined_text = {
+    name = GetAGXManual
+    text = { trigger = { has_country_flag = AGX_call } localization_key = AGX_Manual_231 }
+    text = { trigger = { has_country_flag = AGX_blackout } localization_key = AGX_Manual_232 }
+    text = { trigger = { has_country_flag = AGX_doubt } localization_key = AGX_Manual_233 }
+    text = { trigger = { has_country_flag = AGX_full } localization_key = AGX_Manual_234 }
+    text = { trigger = { has_country_flag = AGX_charge } localization_key = AGX_Manual_235 }
+    text = { trigger = { has_country_flag = AGX_home } localization_key = AGX_Manual_236 }
+    text = { trigger = { has_country_flag = AGX_dispatch } localization_key = AGX_Manual_237 }
+    text = { trigger = { has_country_flag = AGX_answer } localization_key = AGX_Manual_238 }
+    text = { trigger = { has_country_flag = AGX_transmit } localization_key = AGX_Manual_239 }
+    text = { trigger = { AGX_gate_proof = yes } localization_key = AGX_Manual_240 }
+    text = { trigger = { has_country_flag = AGX_lab } localization_key = AGX_Manual_241 }
+    text = { localization_key = AGX_Manual_242 }
+}

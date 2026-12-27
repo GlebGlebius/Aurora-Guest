@@ -1,0 +1,90 @@
+# Aurora Guest (Гости из Авроры)
+
+Сюжетный мод для Hearts of Iron IV. Советский Союз даёт Ивановской области полную автономию. Учёные Ивановского университета ловят сигнал из космоса, а через неделю посреди города садится аварийная межгалактическая станция развлечений «Аврора».
+
+**[Скачать 0.9.0 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.0.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
+
+## Установка
+
+1. Скачайте ZIP нужной версии и откройте папку внутри архива.
+2. Скопируйте папку `ivanovo_aio` и лежащий рядом файл `ivanovo_aio.mod` в `Документы\Paradox Interactive\Hearts of Iron IV\mod`. Папка `ivanovo_aio` должна содержать `descriptor.mod` прямо внутри.
+3. В лаунчере Paradox добавьте **Aurora Guest** в игровой набор и включите мод.
+4. Запустите Hearts of Iron IV версии **1.20.x**, выберите 1936 год и Автономную Ивановскую Область.
+
+## С чего начать
+
+Дойдите до фокуса «Сигнал из космоса». Во время высадки можно остаться за Иваново или перейти на сторону «Авроры». На станции после «Долой капитана!» доступны пути Волчка и Влада. У Влада часть задач выполняется через решения, в том числе управление реактором и доставка груза.
+
+Чтобы начать финальную главу Влада, завершите учения Rainbow Six Siege, доставьте кольцо в ангар, откройте овертайм и откалибруйте реактор. Затем выберите «Что-то здесь не так». Продолжение появится в решениях. Ветку OMORI можно оставить на потом. Влад так и сделал.
+
+## Версии
+
+Первая сборка получила номер **0.1.0**. Номера сборок имеют вид `X.Y.Z`. Пока основные пути в разработке, `X` равен нулю. После завершения всех основных путей выйдет **1.0.0**.
+
+- `Y` увеличивается на один с выходом нового пути или совершенно новой игровой механики. При этом `Z` обнуляется.
+- `Z` увеличивается на один при небольших изменениях, включая новые цитаты, иллюстрации и правки фокусов. После девятки идёт десять, без переноса в следующий разряд.
+
+В таблице ниже можно открыть исходники или скачать ZIP каждой сборки. [Сверить старые номера с новыми](#прежние-номера).
+
+| Версия | Изменения | Скачать |
+| --- | --- | --- |
+| [v0.9.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.0) | Финал Влада, 17 фокусов, связь с игроком, последний рейс и супер-ивент Vladvll | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.0.zip) |
+| [v0.8.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.8.0) | OMORI, журнал обещаний, зависимости фокусов и перенос панели непрерывных фокусов | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.8.0.zip) |
+| [v0.7.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.7.0) | Overwatch, смена ролей и сопровождение груза до ангара | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.7.0.zip) |
+| [v0.6.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.6.2) | Ежемесячные выходки Влада и временные национальные духи | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.6.2.zip) |
+| [v0.6.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.6.1) | Закрытие событий с единственным ответом по клавише Enter | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.6.1.zip) |
+| [v0.6.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.6.0) | Управление реактором, вахты, перегрузки и новые реплики Влада | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.6.0.zip) |
+| [v0.5.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.5.0) | Путь Влада, коммуны, Ultimate Chicken Horse, Rainbow Six Siege и начало Barotrauma | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.5.0.zip) |
+| [v0.4.4](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.4.4) | Легионеры СУСИ в Воронеже, связь с императором и исправления локализации | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.4.4.zip) |
+| [v0.4.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.4.3) | Отдельная радиостанция для музыки концовок | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.4.3.zip) |
+| [v0.4.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.4.2) | Секретная концовка Иванова при победе над «Авророй» | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.4.2.zip) |
+| [v0.4.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.4.1) | Прокрутка описаний, перенос военной ветки и удаление отладочных решений | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.4.1.zip) |
+| [v0.4.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.4.0) | Финал войны с СССР, ремонт варп-двигателя и концовка Wol4ok | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.4.0.zip) |
+| [v0.3.5](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.5) | Решения для просмотра текстов событий без игровых эффектов | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.3.5.zip) |
+| [v0.3.4](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.4) | Военные фокусы Волчка и снятие изоляции при войне с СССР | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.3.4.zip) |
+| [v0.3.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.3) | Историческая справка о Носове и автономии Иванова | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.3.3.zip) |
+| [v0.3.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.2) | Старт за Иваново в 1936 году и национальный дух «Окружён СССР» | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.3.2.zip) |
+| [v0.3.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.1) | Центрирование дерева и переименование фокуса «Долой капитана!» | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.3.1.zip) |
+| [v0.3.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.0) | Путь Волчка от «Меметики 2» до войны с СССР | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.3.0.zip) |
+| [v0.2.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.2.3) | Кандидаты в капитаны как советники и правила их отставки | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.2.3.zip) |
+| [v0.2.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.2.2) | Серый Кот Марк в правительстве Влада | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.2.2.zip) |
+| [v0.2.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.2.1) | Идеологии капитанов, скрытие альтернативных путей и первые решения Влада | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.2.1.zip) |
+| [v0.2.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.2.0) | Выборы капитана, дерево фокусов «Авроры» и мировые новости | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.2.0.zip) |
+| [v0.1.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.1.1) | Присоединение Иванова без мирной конференции и правки событий высадки | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.1.1.zip) |
+| [v0.1.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.1.0) | Ивановская автономия, сигнал из космоса и высадка «Авроры» | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.1.0.zip) |
+
+### Прежние номера
+
+У старых архивов один и тот же номер мог обозначать разные сборки. Найдите обновление по описанию и сверьте номер. Первые два столбца ведут к сохранённым снимкам, третий открывает текущий тег этой сборки.
+
+<details>
+<summary>Показать соответствия</summary>
+
+| Исходный номер | После первого пересчёта | Текущий номер | Обновление |
+| --- | --- | --- | --- |
+| [0.2.0](https://github.com/GlebGlebius/Aurora-Guest/tree/044f0ee40df9a0ac397ef52e85ec67e17e761518) | [0.2.0](https://github.com/GlebGlebius/Aurora-Guest/tree/044f0ee40df9a0ac397ef52e85ec67e17e761518) | [v0.1.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.1.0) | Ивановская автономия, сигнал из космоса и высадка «Авроры» |
+| [0.2.1](https://github.com/GlebGlebius/Aurora-Guest/tree/f0f839872b2189aa1438e8769b1168fd6f5d2510) | [0.2.1](https://github.com/GlebGlebius/Aurora-Guest/tree/f0f839872b2189aa1438e8769b1168fd6f5d2510) | [v0.1.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.1.1) | Присоединение Иванова без мирной конференции и правки событий высадки |
+| [0.3.0](https://github.com/GlebGlebius/Aurora-Guest/tree/206c2c4b26cb75a0bc54530d43abd4641e0c4411) | [0.3.0](https://github.com/GlebGlebius/Aurora-Guest/tree/206c2c4b26cb75a0bc54530d43abd4641e0c4411) | [v0.2.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.2.0) | Выборы капитана, дерево фокусов «Авроры» и мировые новости |
+| [0.3.1](https://github.com/GlebGlebius/Aurora-Guest/tree/d86bd3749219e838d3a4508bbab6529c693c0475) | [0.3.1](https://github.com/GlebGlebius/Aurora-Guest/tree/d86bd3749219e838d3a4508bbab6529c693c0475) | [v0.2.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.2.1) | Идеологии капитанов, скрытие альтернативных путей и первые решения Влада |
+| [0.3.2](https://github.com/GlebGlebius/Aurora-Guest/tree/fa0314c95e44dc974014de30e366973fdec42f96) | [0.3.2](https://github.com/GlebGlebius/Aurora-Guest/tree/fa0314c95e44dc974014de30e366973fdec42f96) | [v0.2.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.2.2) | Серый Кот Марк в правительстве Влада |
+| [0.3.3](https://github.com/GlebGlebius/Aurora-Guest/tree/b20982c56fe9ba823284ba09680304780e3dd46b) | [0.3.3](https://github.com/GlebGlebius/Aurora-Guest/tree/b20982c56fe9ba823284ba09680304780e3dd46b) | [v0.2.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.2.3) | Кандидаты в капитаны как советники и правила их отставки |
+| [0.4.0](https://github.com/GlebGlebius/Aurora-Guest/tree/6f743982aa2441c9cc6b1e75470955623bef0867) | [0.4.0](https://github.com/GlebGlebius/Aurora-Guest/tree/6f743982aa2441c9cc6b1e75470955623bef0867) | [v0.3.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.0) | Путь Волчка от «Меметики 2» до войны с СССР |
+| [0.4.1](https://github.com/GlebGlebius/Aurora-Guest/tree/2109be0c4327f2b25c6c420527403a6881a7e18c) | [0.4.1](https://github.com/GlebGlebius/Aurora-Guest/tree/2109be0c4327f2b25c6c420527403a6881a7e18c) | [v0.3.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.1) | Центрирование дерева и переименование фокуса «Долой капитана!» |
+| [0.4.2](https://github.com/GlebGlebius/Aurora-Guest/tree/50d143a2c4fcf8c49260dedb103c74e9022c7082) | [0.4.2](https://github.com/GlebGlebius/Aurora-Guest/tree/50d143a2c4fcf8c49260dedb103c74e9022c7082) | [v0.3.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.2) | Старт за Иваново в 1936 году и национальный дух «Окружён СССР» |
+| [0.4.3](https://github.com/GlebGlebius/Aurora-Guest/tree/736297696345a4f6079abb5eb638ca2e4510a8fa) | [0.4.3](https://github.com/GlebGlebius/Aurora-Guest/tree/736297696345a4f6079abb5eb638ca2e4510a8fa) | [v0.3.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.3) | Историческая справка о Носове и автономии Иванова |
+| [0.4.4](https://github.com/GlebGlebius/Aurora-Guest/tree/2eb6218c00d86f56822aaa22b70445aa47c10ff9) | [0.4.4](https://github.com/GlebGlebius/Aurora-Guest/tree/2eb6218c00d86f56822aaa22b70445aa47c10ff9) | [v0.3.4](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.4) | Военные фокусы Волчка и снятие изоляции при войне с СССР |
+| [0.4.5](https://github.com/GlebGlebius/Aurora-Guest/tree/8c5e9653c8e8fe0f89fc4158c48c62ecd3f35c6e) | [0.4.5](https://github.com/GlebGlebius/Aurora-Guest/tree/8c5e9653c8e8fe0f89fc4158c48c62ecd3f35c6e) | [v0.3.5](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.3.5) | Решения для просмотра текстов событий без игровых эффектов |
+| [0.4.6](https://github.com/GlebGlebius/Aurora-Guest/tree/b9d1cf618a6e1144c1dfcabc65deef991d022d1f) | [0.5.0](https://github.com/GlebGlebius/Aurora-Guest/tree/76c5a51eb90b1dac3328e0a3470c5f39b30f5cdc) | [v0.4.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.4.0) | Финал войны с СССР, ремонт варп-двигателя и концовка Wol4ok |
+| [0.4.7](https://github.com/GlebGlebius/Aurora-Guest/tree/a0ea46b308b002cfab9fd05e5e3ff5f10f0120a2) | [0.5.1](https://github.com/GlebGlebius/Aurora-Guest/tree/808a1225026d7c1c68b16de28b0119d13a5fe5f4) | [v0.4.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.4.1) | Прокрутка описаний, перенос военной ветки и удаление отладочных решений |
+| [0.4.8](https://github.com/GlebGlebius/Aurora-Guest/tree/4315ee7804149b98a11c056f4c14d8c71610333a) | [0.5.2](https://github.com/GlebGlebius/Aurora-Guest/tree/f1f9174208232daf0698aae42edb4fa8e6e82210) | [v0.4.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.4.2) | Секретная концовка Иванова при победе над «Авророй» |
+| [0.4.9](https://github.com/GlebGlebius/Aurora-Guest/tree/d11ee7b118da6107fdb364352b9f5ef3a4256a2d) | [0.5.3](https://github.com/GlebGlebius/Aurora-Guest/tree/57da4b9515af3a59e112c504079de3a0de840758) | [v0.4.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.4.3) | Отдельная радиостанция для музыки концовок |
+| [0.5.0](https://github.com/GlebGlebius/Aurora-Guest/tree/4bf75eee7ecec6171368d19b65641e66d221e493) | [0.5.4](https://github.com/GlebGlebius/Aurora-Guest/tree/0854147b080d53127a9f725a2a14fd807cededde) | [v0.4.4](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.4.4) | Легионеры СУСИ в Воронеже, связь с императором и исправления локализации |
+| [0.5.1](https://github.com/GlebGlebius/Aurora-Guest/tree/63c1db6d4fd6d956b74888f29102a91bc0da8491) | [0.6.0](https://github.com/GlebGlebius/Aurora-Guest/tree/da9866c009ac937c30926a535f988b367ec5d8aa) | [v0.5.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.5.0) | Путь Влада, коммуны, Ultimate Chicken Horse, Rainbow Six Siege и начало Barotrauma |
+| [0.5.2](https://github.com/GlebGlebius/Aurora-Guest/tree/67f39cf2a25b5b5c71b8c132b45e620e0adf5a46) | [0.7.0](https://github.com/GlebGlebius/Aurora-Guest/tree/c169d2a754117996796fdbf571f2496cb64bb69e) | [v0.6.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.6.0) | Управление реактором, вахты, перегрузки и новые реплики Влада |
+| [0.5.3](https://github.com/GlebGlebius/Aurora-Guest/tree/2d58f88c1795a9cbf7a3d85f0df0e792d5d17b39) | [0.7.1](https://github.com/GlebGlebius/Aurora-Guest/tree/d529edb5495c35e676e02d864568ff35cec478e9) | [v0.6.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.6.1) | Закрытие событий с единственным ответом по клавише Enter |
+| [0.5.4](https://github.com/GlebGlebius/Aurora-Guest/tree/a59832165ff486348c42363fe403f6db25e0aa03) | [0.7.2](https://github.com/GlebGlebius/Aurora-Guest/tree/71cb85445506ba471cae38ef132802f76d277bfd) | [v0.6.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.6.2) | Ежемесячные выходки Влада и временные национальные духи |
+| [0.5.5](https://github.com/GlebGlebius/Aurora-Guest/tree/cedf7999f6fdb6a736569b8412e15fd998c1ab3f) | [0.8.0](https://github.com/GlebGlebius/Aurora-Guest/tree/554f1df06f78e308c080db255151378908e12ae0) | [v0.7.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.7.0) | Overwatch, смена ролей и сопровождение груза до ангара |
+| [0.5.6](https://github.com/GlebGlebius/Aurora-Guest/tree/855277af54e0ed75df46e9e367d73c75ef8158da) | [0.9.0](https://github.com/GlebGlebius/Aurora-Guest/tree/25db975f67faef5ec360918d9d2ed4834da67cdf) | [v0.8.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.8.0) | OMORI, журнал обещаний, зависимости фокусов и перенос панели непрерывных фокусов |
+| [0.5.7](https://github.com/GlebGlebius/Aurora-Guest/tree/c1f02bb81807913dbc1fd95dbf350ac5bc56ea9c) | [0.10.0](https://github.com/GlebGlebius/Aurora-Guest/tree/f99dd0a87afb283ef79d83520458ca12413ce5fe) | [v0.9.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.0) | Завершён путь Влада и добавлена концовка Vladvll |
+
+</details>

@@ -1,0 +1,9 @@
+# Preserve engine data byte for byte, including BOM and original line endings.
+* -text
+*.dds binary
+*.tga binary
+*.png binary
+*.jpg binary
+*.ogg binary
+*.wav binary
+*.mp3 binary

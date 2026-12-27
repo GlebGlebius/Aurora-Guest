@@ -1,0 +1,49 @@
+AGX_hold = {
+    OR = {
+        check_variable = { agk_id = 8106 }
+        check_variable = { agk_id = 8104 }
+        AND = { check_variable = { agk_id > 8125 } check_variable = { agk_id < 8129 } }
+    }
+}
+AGX_fragment = { check_variable = { agk_id = 8126 } }
+AGX_gate_ready = { has_country_flag = AGB_calibrated has_country_flag = AGV_delivered has_country_flag = AGO_final_ready }
+AGX_gate_heard = { has_country_flag = AGX_heard }
+AGX_gate_proof = { check_variable = { agx_score > 59 } }
+AGX_gate_answer = { has_country_flag = AGX_answer }
+AGX_gate_team = { has_country_flag = AGO_final_ready }
+AGX_gate_home = { has_country_flag = AGX_home }
+AGX_gate_full = { has_country_flag = AGX_full }
+AGX_live = {
+    AGO_captain = yes
+    has_country_flag = AGX_channel
+    NOT = { has_country_flag = AG_end_vlad_complete }
+}
+AGX_testing = { AGX_live = yes has_country_flag = AGX_lab AGX_gate_proof = no }
+AGX_idle = {
+    NOT = { has_shine_effect_on_focus = AUR_m_box }
+    NOT = { has_shine_effect_on_focus = AUR_m_later }
+    NOT = { has_shine_effect_on_focus = AUR_m_gauge }
+    NOT = { has_shine_effect_on_focus = AUR_m_games }
+    NOT = { has_shine_effect_on_focus = AUR_m_tea }
+}
+AGX_light_ok = {
+    AGX_live = yes
+    has_country_flag = AGX_call
+    controls_state = 1083
+}
+AGX_route_ok = {
+    AGX_live = yes
+    has_country_flag = AGX_dispatch
+    NOT = { has_country_flag = AGX_run }
+    NOT = { has_country_flag = AGX_home }
+    NOT = { has_country_flag = AGO_wait }
+    check_variable = { agx_retry < 1 }
+}
+AGX_feed = {
+    AGB_running = yes
+    has_idea = AGV_warp
+    has_idea = AGV_lab
+    has_idea = AGV_defence
+    has_idea = AGV_housing
+    check_variable = { agb_load = 105 }
+}

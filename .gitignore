@@ -1,0 +1,24 @@
+# Only the portable mod, its launcher and repository documents are distributed.
+/*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/ivanovo_aio.mod
+!/ivanovo_aio/
+
+# Keep local editor state, test output and archives out of the game files.
+**/.vscode/
+**/.idea/
+**/__pycache__/
+**/Thumbs.db
+**/desktop.ini
+**/.DS_Store
+*.bak
+*.tmp
+*.log
+*.zip
+*.rar
+*.7z
+*.pyc
+*.swp
+*~

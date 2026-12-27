@@ -1,5 +1,6 @@
 AGK_uncovered = {
     NOT = { has_country_flag = AGK_choosing }
     NOT = { has_country_flag = AG_final_screen }
+    NOT = { has_country_flag = AG_end_vlad_screen }
     NOT = { has_country_flag = AG_end_ivanovo_screen }
 }

@@ -1,0 +1,11 @@
+scripted_gui = {
+    AG_end_vlad_gui = {
+        context_type = player_context
+        window_name = "AG_end_vlad_window"
+        visible = { tag = AUR has_country_flag = AG_end_vlad_screen }
+        ai_enabled = { always = no }
+        effects = {
+            AG_end_vlad_depart_click = { clr_country_flag = AG_end_vlad_screen }
+        }
+    }
+}

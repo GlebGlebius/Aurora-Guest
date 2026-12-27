@@ -1,0 +1,8 @@
+AGX_receiver = {
+    icon = AGX_c_signal
+    priority = 140
+    scripted_gui = AGX_panel_ui
+    allowed = { original_tag = AUR }
+    visible = { AGX_live = yes }
+    visible_when_empty = yes
+}

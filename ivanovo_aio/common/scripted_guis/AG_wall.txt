@@ -1,0 +1,21 @@
+scripted_gui = {
+    AGX_panel_ui = {
+        context_type = decision_category
+        window_name = "AGX_monitor_window"
+        properties = {
+            AGX_meter = { frame = agx_frame }
+        }
+    }
+    AGX_break_ui = {
+        context_type = player_context
+        window_name = "AGX_break_window"
+        visible = {
+            has_country_flag = AGK_visible
+            AGK_uncovered = yes
+            NOT = { has_country_flag = AGK_folded }
+            AGX_fragment = yes
+        }
+        ai_enabled = { always = no }
+        effects = { AGX_commit_click = { AGK_confirm = yes } }
+    }
+}

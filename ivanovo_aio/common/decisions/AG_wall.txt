@@ -1,0 +1,129 @@
+AGX_receiver = {
+    AGX_d_light = {
+        icon = AGX_switch
+        allowed = { original_tag = AUR }
+        visible = { has_country_flag = AGX_call }
+        available = { controls_state = 1083 }
+        priority = 120
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGX_d_light_desc hidden_effect = { AGX_switch = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_quiet = {
+        icon = AGX_week
+        allowed = { original_tag = AUR }
+        visible = { AGX_testing = yes NOT = { has_country_flag = AGX_timing } }
+        priority = 80
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGX_d_quiet_desc hidden_effect = { set_country_flag = AGX_timing } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_march = {
+        icon = AGX_people
+        allowed = { original_tag = AUR }
+        visible = { AGX_testing = yes NOT = { has_country_flag = AGX_march } }
+        available = { custom_trigger_tooltip = { tooltip = AGX_read NOT = { has_country_flag = AGK_visible } } }
+        priority = 80
+        cost = 0
+        complete_effect = { country_event = { id = ag_vlad.131 } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_sign = {
+        icon = AGX_gleb
+        allowed = { original_tag = AUR }
+        visible = { AGX_testing = yes NOT = { has_country_flag = AGX_witness } }
+        available = { custom_trigger_tooltip = { tooltip = AGX_hire has_character = AUR_gleb AUR_gleb = { is_political_advisor = yes } } }
+        priority = 80
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGX_d_sign_desc hidden_effect = { AGX_sign = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_wire = {
+        icon = AGX_core
+        allowed = { original_tag = AUR }
+        visible = { AGX_testing = yes NOT = { has_country_flag = AGX_wired } NOT = { has_country_flag = AGX_wiring } }
+        available = { custom_trigger_tooltip = { tooltip = AGX_off AGB_online = yes NOT = { has_idea = AGV_lab } NOT = { has_idea = AGV_warp } } }
+        priority = 80
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGX_d_wire_desc hidden_effect = { AGX_wire = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_plain = {
+        icon = AGX_key
+        allowed = { original_tag = AUR }
+        visible = { has_country_flag = AGX_transmit }
+        priority = 80
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGX_d_plain_desc hidden_effect = { AGX_send = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_paws = {
+        icon = AGX_tea
+        allowed = { original_tag = AUR }
+        visible = { has_country_flag = AGX_transmit }
+        priority = 80
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGX_d_paws_desc hidden_effect = { set_country_flag = AGX_paws AGX_send = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_go = {
+        icon = AGX_cart
+        allowed = { original_tag = AUR }
+        visible = { has_country_flag = AGX_dispatch NOT = { has_country_flag = AGX_home } NOT = { has_country_flag = AGX_run } }
+        available = { custom_trigger_tooltip = { tooltip = AGX_retry AGX_route_ok = yes } }
+        priority = 112
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGX_d_go_desc hidden_effect = { AGX_start = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_tank = {
+        icon = AGX_people
+        allowed = { original_tag = AUR }
+        visible = { has_country_flag = AGX_run NOT = { has_idea = AGO_tank } }
+        available = { custom_trigger_tooltip = { tooltip = AGX_swap AGO_switchable = yes } }
+        priority = 100
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGX_d_tank_desc hidden_effect = { AGO_choose_tank = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_dps = {
+        icon = AGX_coords
+        allowed = { original_tag = AUR }
+        visible = { has_country_flag = AGX_run NOT = { has_idea = AGO_dps } }
+        available = { custom_trigger_tooltip = { tooltip = AGX_swap AGO_switchable = yes } }
+        priority = 100
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGX_d_dps_desc hidden_effect = { AGO_choose_dps = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_med = {
+        icon = AGX_tea
+        allowed = { original_tag = AUR }
+        visible = { has_country_flag = AGX_run NOT = { has_idea = AGO_med } }
+        available = { custom_trigger_tooltip = { tooltip = AGX_swap AGO_switchable = yes } }
+        priority = 100
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGX_d_med_desc hidden_effect = { AGO_choose_med = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_fix = {
+        icon = AGX_switch
+        allowed = { original_tag = AUR }
+        visible = { has_country_flag = AGX_run NOT = { has_country_flag = AGX_spent } }
+        available = { custom_trigger_tooltip = { tooltip = AGX_fix check_variable = { agx_days > 1 } check_variable = { agx_hp < 100 } NOT = { has_country_flag = AGO_wait } } }
+        priority = 80
+        cost = 0
+        complete_effect = { custom_effect_tooltip = AGX_d_fix_desc hidden_effect = { AGX_fix = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGX_d_help = {
+        icon = AGX_source
+        allowed = { original_tag = AUR }
+        visible = { NOT = { has_country_flag = AGX_departing } }
+        available = { custom_trigger_tooltip = { tooltip = AGX_read NOT = { has_country_flag = AGK_visible } } }
+        priority = 5
+        cost = 0
+        complete_effect = { country_event = { id = ag_vlad.132 } }
+        ai_will_do = { factor = 0 }
+    }
+}
