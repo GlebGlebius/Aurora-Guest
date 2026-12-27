@@ -1,0 +1,12 @@
+on_actions = {
+    on_daily_AUR = {
+        effect = {
+            if = { limit = { AGO_captain = yes has_completed_focus = AUR_o_swap } AGO_day = yes }
+            else_if = {
+                limit = { has_country_flag = AGO_desk NOT = { has_country_flag = AGO_suspended } }
+                AGO_strip = yes
+                set_country_flag = AGO_suspended
+            }
+        }
+    }
+}

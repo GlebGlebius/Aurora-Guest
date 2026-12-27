@@ -1,0 +1,82 @@
+AGO_team = {
+    AGO_d_guide = {
+        icon = AGO_hedgehog
+        allowed = { original_tag = AUR }
+        cost = 0
+        priority = 100
+        available = { custom_trigger_tooltip = { tooltip = AGO_read_tt NOT = { has_country_flag = AGK_visible } } }
+        complete_effect = { country_event = { id = ag_vlad.84 } }
+        ai_will_do = { factor = 0 }
+    }
+    AGO_d_tank = {
+        icon = AGO_tank
+        allowed = { original_tag = AUR }
+        cost = 0
+        priority = 90
+        visible = { NOT = { has_idea = AGO_tank } }
+        available = { custom_trigger_tooltip = { tooltip = AGO_can_switch_tt AGO_switchable = yes } }
+        complete_effect = { custom_effect_tooltip = AGO_tank_tt hidden_effect = { AGO_choose_tank = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGO_d_dps = {
+        icon = AGO_dps
+        allowed = { original_tag = AUR }
+        cost = 0
+        priority = 89
+        visible = { NOT = { has_idea = AGO_dps } }
+        available = { custom_trigger_tooltip = { tooltip = AGO_can_switch_tt AGO_switchable = yes } }
+        complete_effect = { custom_effect_tooltip = AGO_dps_tt hidden_effect = { AGO_choose_dps = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGO_d_med = {
+        icon = AGO_med
+        allowed = { original_tag = AUR }
+        cost = 0
+        priority = 88
+        visible = { NOT = { has_idea = AGO_med } }
+        available = { custom_trigger_tooltip = { tooltip = AGO_can_switch_tt AGO_switchable = yes } }
+        complete_effect = { custom_effect_tooltip = AGO_med_tt hidden_effect = { AGO_choose_med = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGO_d_swap = {
+        icon = AGO_swap
+        allowed = { original_tag = AUR }
+        cost = 0
+        priority = 87
+        visible = { NOT = { has_idea = AGO_swap } }
+        available = { custom_trigger_tooltip = { tooltip = AGO_can_switch_tt AGO_switchable = yes } }
+        complete_effect = { custom_effect_tooltip = AGO_swap_tt hidden_effect = { AGO_choose_swap = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGO_d_launch = {
+        icon = AGO_cart
+        allowed = { original_tag = AUR }
+        cost = 0
+        priority = 108
+        visible = { has_country_flag = AGO_prepared NOT = { has_country_flag = AGO_run } NOT = { has_country_flag = AGO_escorted } }
+        available = { custom_trigger_tooltip = { tooltip = AGO_can_launch_tt AGO_can_start = yes } }
+        complete_effect = { custom_effect_tooltip = AGO_start_tt hidden_effect = { AGO_start = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGO_d_kit = {
+        icon = AGO_repair
+        allowed = { original_tag = AUR }
+        cost = 0
+        priority = 110
+        visible = { has_country_flag = AGO_run }
+        available = { custom_trigger_tooltip = { tooltip = AGO_can_fix_tt AGO_can_fix = yes } }
+        complete_effect = { custom_effect_tooltip = AGO_repair_tt hidden_effect = { AGO_fix = yes } }
+        ai_will_do = { factor = 0 }
+    }
+    AGO_d_surge = {
+        icon = AGO_clock
+        allowed = { original_tag = AUR }
+        cost = 0
+        priority = 104
+        visible = { has_country_flag = AGO_clock }
+        available = { NOT = { has_country_flag = AGO_wait } }
+        days_re_enable = 60
+        complete_effect = { add_timed_idea = { idea = AGO_surge days = 7 } hidden_effect = { AGO_rate = yes } }
+        ai_will_do = { factor = 0 }
+    }
+}

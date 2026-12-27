@@ -1,0 +1,11 @@
+scripted_gui = {
+    AGO_ui = {
+        context_type = decision_category
+        window_name = "AGO_dashboard"
+        properties = {
+            AGO_role_icon = { image = "[GetAGORoleIcon]" }
+            AGO_route = { frame = ago_dist_frame }
+            AGO_health = { frame = ago_hp_frame }
+        }
+    }
+}

@@ -1,0 +1,46 @@
+ideas = {
+    country = {
+        AGO_pair = {
+            picture = AGO_mate
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_morale_factor = 0.08 }
+        }
+        AGO_tank = {
+            picture = AGO_tank
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_defence_factor = 0.15 army_org_factor = 0.10 army_speed_factor = -0.10 }
+        }
+        AGO_dps = {
+            picture = AGO_dps
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_attack_factor = 0.12 breakthrough_factor = 0.15 attrition = 0.10 }
+        }
+        AGO_med = {
+            picture = AGO_med
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { supply_consumption_factor = -0.15 army_morale_factor = 0.18 }
+        }
+        AGO_swap = {
+            picture = AGO_swap
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_attack_factor = 0.05 army_defence_factor = 0.05 army_org_factor = 0.04 supply_consumption_factor = -0.05 army_morale_factor = 0.05 }
+        }
+        AGO_stack = {
+            picture = AGO_hedgehog
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_attack_factor = 0.08 army_org_factor = -0.05 }
+        }
+        AGO_surge = {
+            picture = AGO_clock
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_speed_factor = 0.15 breakthrough_factor = 0.15 army_defence_factor = 0.15 }
+        }
+    }
+}

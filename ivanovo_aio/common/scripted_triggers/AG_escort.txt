@@ -1,0 +1,37 @@
+AGO_captain = {
+    tag = AUR
+    has_country_flag = AG_seated_hop
+    has_government = ag_communes
+    has_country_leader = { character = AUR_vladvll ruling_only = yes }
+}
+
+AGO_usable = {
+    AGO_captain = yes
+    has_completed_focus = AUR_o_swap
+    has_country_flag = AGO_desk
+}
+
+AGO_switchable = {
+    AGO_usable = yes
+    NOT = { has_country_flag = AGO_wait }
+    check_variable = { ago_cd < 1 }
+}
+
+AGO_can_start = {
+    AGO_usable = yes
+    has_country_flag = AGV_delivered
+    has_completed_focus = AUR_o_cart
+    has_country_flag = AGO_prepared
+    NOT = { has_country_flag = AGO_run }
+    NOT = { has_country_flag = AGO_wait }
+    NOT = { has_country_flag = AGO_escorted }
+    check_variable = { ago_retry < 1 }
+}
+
+AGO_can_fix = {
+    has_country_flag = AGO_run
+    NOT = { has_country_flag = AGO_wait }
+    check_variable = { ago_hp < 100 }
+    check_variable = { ago_kit > 0 }
+    check_variable = { ago_days > 1 }
+}
