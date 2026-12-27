@@ -7,7 +7,7 @@ focus_tree = {
     default = no
     reset_on_civilwar = no
     initial_show_position = { focus = AUR_government }
-    continuous_focus_position = { x = 70 y = 2040 }
+    continuous_focus_position = { x = 70 y = 130 }
 
     focus = {
         id = AUR_government
@@ -872,7 +872,7 @@ focus_tree = {
     focus = {
         id = AUR_v_sub
         icon = GFX_AGV_sub
-        x = 16
+        x = 26
         y = 13
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -888,7 +888,7 @@ focus_tree = {
     focus = {
         id = AUR_v_core
         icon = GFX_AGV_core
-        x = 16
+        x = 26
         y = 14
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -904,7 +904,7 @@ focus_tree = {
     focus = {
         id = AUR_v_lever
         icon = GFX_AGV_lever
-        x = 16
+        x = 26
         y = 15
         cost = 1
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -920,7 +920,7 @@ focus_tree = {
     focus = {
         id = AUR_v_five
         icon = GFX_AGV_five
-        x = 22
+        x = 10
         y = 13
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -936,7 +936,7 @@ focus_tree = {
     focus = {
         id = AUR_v_wood
         icon = GFX_AGV_wood
-        x = 20
+        x = 8
         y = 14
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -956,7 +956,7 @@ focus_tree = {
     focus = {
         id = AUR_v_phones
         icon = GFX_AGV_phones
-        x = 24
+        x = 12
         y = 14
         cost = 1
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -972,11 +972,12 @@ focus_tree = {
     focus = {
         id = AUR_v_shield
         icon = GFX_AGV_shield
-        x = 24
+        x = 12
         y = 15
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
         prerequisite = { focus = AUR_v_phones }
+        available = { custom_trigger_tooltip = { tooltip = AGP_team_tt has_country_flag = AGV_team_ready } }
         search_filters = { FOCUS_FILTER_ARMY_XP }
         ai_will_do = { factor = 10 }
         completion_reward = {
@@ -988,7 +989,7 @@ focus_tree = {
     focus = {
         id = AUR_v_wall
         icon = GFX_AGV_wall
-        x = 20
+        x = 8
         y = 15
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1004,7 +1005,7 @@ focus_tree = {
     focus = {
         id = AUR_v_sight
         icon = GFX_AGV_sight
-        x = 22
+        x = 10
         y = 16
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1021,7 +1022,7 @@ focus_tree = {
     focus = {
         id = AUR_v_horse
         icon = GFX_AGV_horse
-        x = 10
+        x = 16
         y = 13
         cost = 1
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1037,7 +1038,7 @@ focus_tree = {
     focus = {
         id = AUR_v_spring
         icon = GFX_AGV_spring
-        x = 10
+        x = 16
         y = 14
         cost = 1
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1053,7 +1054,7 @@ focus_tree = {
     focus = {
         id = AUR_v_saw
         icon = GFX_AGV_saw
-        x = 8
+        x = 14
         y = 15
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1069,7 +1070,7 @@ focus_tree = {
     focus = {
         id = AUR_v_coin
         icon = GFX_AGV_coin
-        x = 12
+        x = 18
         y = 15
         cost = 1
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1085,15 +1086,17 @@ focus_tree = {
     focus = {
         id = AUR_v_trap
         icon = GFX_AGV_trap
-        x = 8
+        x = 16
         y = 16
         cost = 1
         allow_branch = { has_country_flag = AG_seated_hop }
         prerequisite = { focus = AUR_v_saw }
+        prerequisite = { focus = AUR_v_coin }
         search_filters = { FOCUS_FILTER_ARMY_XP }
         ai_will_do = { factor = 10 }
         completion_reward = {
             add_ideas = AGV_traps
+            custom_effect_tooltip = AGP_track_tt
             country_event = { id = ag_vlad.21 }
         }
     }
@@ -1101,11 +1104,10 @@ focus_tree = {
     focus = {
         id = AUR_v_cart
         icon = GFX_AGV_cart
-        x = 10
+        x = 16
         y = 17
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
-        prerequisite = { focus = AUR_v_coin }
         prerequisite = { focus = AUR_v_trap }
         available = { custom_trigger_tooltip = { tooltip = AGV_need_test has_country_flag = AGV_test_done } }
         search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1119,7 +1121,7 @@ focus_tree = {
     focus = {
         id = AUR_b_saline
         icon = GFX_AGB_saline
-        x = 16
+        x = 26
         y = 16
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1135,7 +1137,7 @@ focus_tree = {
     focus = {
         id = AUR_b_mate
         icon = GFX_AGB_mate
-        x = 16
+        x = 26
         y = 17
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1151,7 +1153,7 @@ focus_tree = {
     focus = {
         id = AUR_b_paw
         icon = GFX_AGB_paw
-        x = 16
+        x = 26
         y = 18
         cost = 1
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1167,7 +1169,7 @@ focus_tree = {
     focus = {
         id = AUR_b_ring
         icon = GFX_AGB_ring
-        x = 16
+        x = 26
         y = 19
         cost = 3
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1183,7 +1185,7 @@ focus_tree = {
     focus = {
         id = AUR_o_med
         icon = GFX_AGO_med
-        x = 28
+        x = 22
         y = 13
         cost = 1
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1202,7 +1204,7 @@ focus_tree = {
     focus = {
         id = AUR_o_tank
         icon = GFX_AGO_tank
-        x = 26
+        x = 20
         y = 14
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1219,7 +1221,7 @@ focus_tree = {
     focus = {
         id = AUR_o_mate
         icon = GFX_AGO_mate
-        x = 30
+        x = 24
         y = 14
         cost = 1
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1235,7 +1237,7 @@ focus_tree = {
     focus = {
         id = AUR_o_swap
         icon = GFX_AGO_swap
-        x = 28
+        x = 22
         y = 15
         cost = 1
         allow_branch = { has_country_flag = AG_seated_hop }
@@ -1253,11 +1255,12 @@ focus_tree = {
     focus = {
         id = AUR_o_cart
         icon = GFX_AGO_cart
-        x = 28
-        y = 16
+        x = 19
+        y = 18
         cost = 2
         allow_branch = { has_country_flag = AG_seated_hop }
         prerequisite = { focus = AUR_o_swap }
+        prerequisite = { focus = AUR_v_cart }
         available = { custom_trigger_tooltip = { tooltip = AGO_need_delivery has_country_flag = AGV_delivered } }
         search_filters = { FOCUS_FILTER_INDUSTRY }
         ai_will_do = { factor = 12 }
@@ -1271,17 +1274,105 @@ focus_tree = {
     focus = {
         id = AUR_o_clock
         icon = GFX_AGO_clock
-        x = 28
-        y = 17
+        x = 19
+        y = 19
         cost = 1
         allow_branch = { has_country_flag = AG_seated_hop }
         prerequisite = { focus = AUR_o_cart }
+        available = { custom_trigger_tooltip = { tooltip = AGP_permit_tt has_country_flag = AGO_prepared } }
         search_filters = { FOCUS_FILTER_ARMY_XP }
         ai_will_do = { factor = 12 }
         completion_reward = {
             custom_effect_tooltip = AGO_ot_tt
             hidden_effect = { set_country_flag = AGO_clock AGO_link = yes }
             country_event = { id = ag_vlad.78 }
+        }
+    }
+
+    focus = {
+        id = AUR_m_box
+        icon = GFX_AGP_box
+        x = 6
+        y = 13
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_hedge }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 11 }
+        completion_reward = {
+            add_political_power = 25
+            hidden_effect = { AGP_open = yes }
+            custom_effect_tooltip = AGP_box_tt
+            country_event = { id = ag_vlad.85 }
+        }
+    }
+
+    focus = {
+        id = AUR_m_later
+        icon = GFX_AGP_later
+        x = 6
+        y = 14
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_m_box }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 8 }
+        completion_reward = {
+            add_political_power = 20
+            hidden_effect = { add_to_variable = { agp_promises = 1 } }
+            custom_effect_tooltip = AGP_later_tt
+            country_event = { id = ag_vlad.86 }
+        }
+    }
+
+    focus = {
+        id = AUR_m_gauge
+        icon = GFX_AGP_gauge
+        x = 6
+        y = 15
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_m_later }
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        ai_will_do = { factor = 8 }
+        completion_reward = {
+            add_tech_bonus = { name = AGP_meter bonus = 0.5 uses = 1 category = electronics }
+            custom_effect_tooltip = AGP_gauge_tt
+            country_event = { id = ag_vlad.87 }
+        }
+    }
+
+    focus = {
+        id = AUR_m_games
+        icon = GFX_AGP_games
+        x = 6
+        y = 16
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_m_gauge }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 8 }
+        completion_reward = {
+            add_timed_idea = { idea = AGP_arcade days = 70 }
+            custom_effect_tooltip = AGP_games_tt
+            country_event = { id = ag_vlad.88 }
+        }
+    }
+
+    focus = {
+        id = AUR_m_tea
+        icon = GFX_AGP_tea
+        x = 6
+        y = 17
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_m_games }
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 8 }
+        completion_reward = {
+            add_ideas = AGP_kettle
+            custom_effect_tooltip = AGP_tea_tt
+            country_event = { id = ag_vlad.89 }
         }
     }
 }
