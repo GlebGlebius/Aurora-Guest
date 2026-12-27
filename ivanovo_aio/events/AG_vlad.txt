@@ -1275,3 +1275,233 @@ country_event = {
         else = { AGK_answer_5071 = yes }
     }
 }
+
+# Escort crew and changeable roles
+
+country_event = {
+    id = ag_vlad.73
+    title = ag_vlad.73.t
+    desc = ag_vlad.73.d
+    picture = GFX_AGO_scene_med
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5073 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.74
+    title = ag_vlad.74.t
+    desc = ag_vlad.74.d
+    picture = GFX_AGO_scene_tank
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5074 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.75
+    title = ag_vlad.75.t
+    desc = ag_vlad.75.d
+    picture = GFX_AGO_scene_mate
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5075 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.76
+    title = ag_vlad.76.t
+    desc = ag_vlad.76.d
+    picture = GFX_AGO_scene_swap
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5076 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.77
+    title = ag_vlad.77.t
+    desc = ag_vlad.77.d
+    picture = GFX_AGO_scene_cart
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
+    option = {
+        name = ag_vlad.77.option_a
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGO_permit_tt hidden_effect = { clr_country_flag = AGO_spares set_country_flag = AGO_prepared AGO_preview = yes }
+    }
+    option = {
+        name = ag_vlad.77.option_b
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGO_spares_tt hidden_effect = { set_country_flag = AGO_spares set_country_flag = AGO_prepared AGO_preview = yes }
+    }
+}
+
+country_event = {
+    id = ag_vlad.78
+    title = ag_vlad.78.t
+    desc = ag_vlad.78.d
+    picture = GFX_AGO_scene_clock
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5078 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.79
+    title = ag_vlad.79.t
+    desc = ag_vlad.79.d
+    picture = GFX_AGO_scene_five
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
+    option = {
+        name = ag_vlad.79.option_a
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGO_calm_tt
+        hidden_effect = {
+            AGO_choose_med = yes
+            if = { limit = { has_country_flag = AGO_run } add_to_variable = { ago_hp = 20 } AGO_refresh = yes }
+            clr_country_flag = AGO_wait
+        }
+    }
+    option = {
+        name = ag_vlad.79.option_b
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGO_chaos_tt
+        add_timed_idea = { idea = AGO_stack days = 7 }
+        hidden_effect = { clr_country_flag = AGO_wait }
+    }
+}
+
+country_event = {
+    id = ag_vlad.80
+    title = ag_vlad.80.t
+    desc = ag_vlad.80.d
+    picture = GFX_AGO_scene_crossing
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
+    option = {
+        name = ag_vlad.80.option_a
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGO_shortcut_tt hidden_effect = { add_to_variable = { ago_dist = 8 } AGO_refresh = yes clr_country_flag = AGO_wait }
+    }
+    option = {
+        name = ag_vlad.80.option_b
+        hidden_effect = { AGK_choice_end = yes }
+        ai_chance = { factor = 10 }
+        custom_effect_tooltip = AGO_service_tt hidden_effect = { add_to_variable = { ago_hp = 25 } AGO_refresh = yes clr_country_flag = AGO_wait }
+    }
+}
+
+country_event = {
+    id = ag_vlad.81
+    title = ag_vlad.81.t
+    desc = ag_vlad.81.d
+    picture = GFX_AGO_scene_overtime
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5081 }
+            AGK_queue = yes
+        }
+        else = { hidden_effect = { clr_country_flag = AGO_wait } }
+    }
+}
+
+country_event = {
+    id = ag_vlad.82
+    title = ag_vlad.82.t
+    desc = ag_vlad.82.d
+    picture = GFX_AGO_scene_crash
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            if = { limit = { has_country_flag = AGO_axle_failed } set_temp_variable = { agk_page = 5182 } }
+            else = { set_temp_variable = { agk_page = 5082 } }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.83
+    title = ag_vlad.83.t
+    desc = ag_vlad.83.d
+    picture = GFX_AGO_scene_win
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5083 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_vlad.84
+    title = ag_vlad.84.t
+    desc = ag_vlad.84.d
+    picture = GFX_AGO_scene_map
+    is_triggered_only = yes
+    trigger = { tag = AUR has_country_flag = AG_seated_hop }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 5084 }
+            AGK_queue = yes
+        }
+    }
+}

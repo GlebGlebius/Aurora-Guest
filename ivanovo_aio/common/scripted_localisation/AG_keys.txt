@@ -85,6 +85,16 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 5067 } } localization_key = "ag_vlad.67.t" }
     text = { trigger = { check_variable = { agk_id = 5069 } } localization_key = "ag_vlad.69.t" }
     text = { trigger = { check_variable = { agk_id = 5071 } } localization_key = "ag_vlad.71.t" }
+    text = { trigger = { check_variable = { agk_id = 5073 } } localization_key = "ag_vlad.73.t" }
+    text = { trigger = { check_variable = { agk_id = 5074 } } localization_key = "ag_vlad.74.t" }
+    text = { trigger = { check_variable = { agk_id = 5075 } } localization_key = "ag_vlad.75.t" }
+    text = { trigger = { check_variable = { agk_id = 5076 } } localization_key = "ag_vlad.76.t" }
+    text = { trigger = { check_variable = { agk_id = 5078 } } localization_key = "ag_vlad.78.t" }
+    text = { trigger = { check_variable = { agk_id = 5081 } } localization_key = "ag_vlad.81.t" }
+    text = { trigger = { check_variable = { agk_id = 5082 } } localization_key = "ag_vlad.82.t" }
+    text = { trigger = { check_variable = { agk_id = 5182 } } localization_key = "ag_vlad.82.t" }
+    text = { trigger = { check_variable = { agk_id = 5083 } } localization_key = "ag_vlad.83.t" }
+    text = { trigger = { check_variable = { agk_id = 5084 } } localization_key = "ag_vlad.84.t" }
     text = { trigger = { check_variable = { agk_id = 6001 } } localization_key = "ag_wire.1.t" }
     text = { trigger = { check_variable = { agk_id = 6101 } } localization_key = "ag_wire.1.t" }
     text = { trigger = { check_variable = { agk_id = 6201 } } localization_key = "ag_wire.1.t" }
@@ -189,6 +199,16 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 5067 } } localization_key = "ag_vlad.67.d" }
     text = { trigger = { check_variable = { agk_id = 5069 } } localization_key = "ag_vlad.69.d" }
     text = { trigger = { check_variable = { agk_id = 5071 } } localization_key = "ag_vlad.71.d" }
+    text = { trigger = { check_variable = { agk_id = 5073 } } localization_key = "ag_vlad.73.d" }
+    text = { trigger = { check_variable = { agk_id = 5074 } } localization_key = "ag_vlad.74.d" }
+    text = { trigger = { check_variable = { agk_id = 5075 } } localization_key = "ag_vlad.75.d" }
+    text = { trigger = { check_variable = { agk_id = 5076 } } localization_key = "ag_vlad.76.d" }
+    text = { trigger = { check_variable = { agk_id = 5078 } } localization_key = "ag_vlad.78.d" }
+    text = { trigger = { check_variable = { agk_id = 5081 } } localization_key = "ag_vlad.81.d" }
+    text = { trigger = { check_variable = { agk_id = 5082 } } localization_key = "ag_vlad.82.d" }
+    text = { trigger = { check_variable = { agk_id = 5182 } } localization_key = "ag_vlad.82.d" }
+    text = { trigger = { check_variable = { agk_id = 5083 } } localization_key = "ag_vlad.83.d" }
+    text = { trigger = { check_variable = { agk_id = 5084 } } localization_key = "ag_vlad.84.d" }
     text = { trigger = { check_variable = { agk_id = 6001 } } localization_key = "ag_wire.1.d" }
     text = { trigger = { check_variable = { agk_id = 6101 } } localization_key = "ag_wire.1.d" }
     text = { trigger = { check_variable = { agk_id = 6201 } } localization_key = "ag_wire.1.d" }
@@ -293,6 +313,16 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 5067 } } localization_key = "GFX_AGV_scene_handles" }
     text = { trigger = { check_variable = { agk_id = 5069 } } localization_key = "GFX_AGV_scene_tape" }
     text = { trigger = { check_variable = { agk_id = 5071 } } localization_key = "GFX_AGV_scene_prize" }
+    text = { trigger = { check_variable = { agk_id = 5073 } } localization_key = "GFX_AGO_scene_med" }
+    text = { trigger = { check_variable = { agk_id = 5074 } } localization_key = "GFX_AGO_scene_tank" }
+    text = { trigger = { check_variable = { agk_id = 5075 } } localization_key = "GFX_AGO_scene_mate" }
+    text = { trigger = { check_variable = { agk_id = 5076 } } localization_key = "GFX_AGO_scene_swap" }
+    text = { trigger = { check_variable = { agk_id = 5078 } } localization_key = "GFX_AGO_scene_clock" }
+    text = { trigger = { check_variable = { agk_id = 5081 } } localization_key = "GFX_AGO_scene_overtime" }
+    text = { trigger = { check_variable = { agk_id = 5082 } } localization_key = "GFX_AGO_scene_crash" }
+    text = { trigger = { check_variable = { agk_id = 5182 } } localization_key = "GFX_AGO_scene_crash" }
+    text = { trigger = { check_variable = { agk_id = 5083 } } localization_key = "GFX_AGO_scene_win" }
+    text = { trigger = { check_variable = { agk_id = 5084 } } localization_key = "GFX_AGO_scene_map" }
     text = { trigger = { check_variable = { agk_id = 6001 } } localization_key = "GFX_AG_wire_1" }
     text = { trigger = { check_variable = { agk_id = 6101 } } localization_key = "GFX_AG_wire_1" }
     text = { trigger = { check_variable = { agk_id = 6201 } } localization_key = "GFX_AG_wire_1" }
@@ -397,6 +427,16 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 5067 } } localization_key = "ag_vlad.67.option_a" }
     text = { trigger = { check_variable = { agk_id = 5069 } } localization_key = "ag_vlad.69.option_a" }
     text = { trigger = { check_variable = { agk_id = 5071 } } localization_key = "ag_vlad.71.option_a" }
+    text = { trigger = { check_variable = { agk_id = 5073 } } localization_key = "ag_vlad.73.option_a" }
+    text = { trigger = { check_variable = { agk_id = 5074 } } localization_key = "ag_vlad.74.option_a" }
+    text = { trigger = { check_variable = { agk_id = 5075 } } localization_key = "ag_vlad.75.option_a" }
+    text = { trigger = { check_variable = { agk_id = 5076 } } localization_key = "ag_vlad.76.option_a" }
+    text = { trigger = { check_variable = { agk_id = 5078 } } localization_key = "ag_vlad.78.option_a" }
+    text = { trigger = { check_variable = { agk_id = 5081 } } localization_key = "ag_vlad.81.option_a" }
+    text = { trigger = { check_variable = { agk_id = 5082 } } localization_key = "ag_vlad.82.option_a" }
+    text = { trigger = { check_variable = { agk_id = 5182 } } localization_key = "ag_vlad.82.option_a" }
+    text = { trigger = { check_variable = { agk_id = 5083 } } localization_key = "ag_vlad.83.option_a" }
+    text = { trigger = { check_variable = { agk_id = 5084 } } localization_key = "ag_vlad.84.option_a" }
     text = { trigger = { check_variable = { agk_id = 6001 } } localization_key = "ag_wire.1.aur" }
     text = { trigger = { check_variable = { agk_id = 6101 } } localization_key = "ag_wire.1.sov" }
     text = { trigger = { check_variable = { agk_id = 6201 } } localization_key = "ag_wire.1.a" }
@@ -413,4 +453,3 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 7008 } } localization_key = "ag_wolf.8.a" }
     text = { localization_key = "AGK_blank" }
 }
-

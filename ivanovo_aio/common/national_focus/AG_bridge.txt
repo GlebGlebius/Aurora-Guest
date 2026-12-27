@@ -1179,4 +1179,109 @@ focus_tree = {
             country_event = { id = ag_vlad.48 }
         }
     }
+
+    focus = {
+        id = AUR_o_med
+        icon = GFX_AGO_med
+        x = 28
+        y = 13
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_v_hedge }
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            if = { limit = { NOT = { has_tech = motorised_infantry } } set_technology = { motorised_infantry = 1 } }
+            if = { limit = { NOT = { has_tech = tech_field_hospital } } set_technology = { tech_field_hospital = 1 } }
+            else = { army_experience = 10 }
+            add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 producer = AUR }
+            country_event = { id = ag_vlad.73 }
+        }
+    }
+
+    focus = {
+        id = AUR_o_tank
+        icon = GFX_AGO_tank
+        x = 26
+        y = 14
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_o_med }
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_tech_bonus = { name = AGO_armour bonus = 0.75 uses = 1 category = armor }
+            army_experience = 15
+            country_event = { id = ag_vlad.74 }
+        }
+    }
+
+    focus = {
+        id = AUR_o_mate
+        icon = GFX_AGO_mate
+        x = 30
+        y = 14
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_o_med }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_ideas = AGO_pair
+            country_event = { id = ag_vlad.75 }
+        }
+    }
+
+    focus = {
+        id = AUR_o_swap
+        icon = GFX_AGO_swap
+        x = 28
+        y = 15
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_o_tank }
+        prerequisite = { focus = AUR_o_mate }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            custom_effect_tooltip = AGO_open_tt
+            hidden_effect = { AGO_init = yes }
+            country_event = { id = ag_vlad.76 }
+        }
+    }
+
+    focus = {
+        id = AUR_o_cart
+        icon = GFX_AGO_cart
+        x = 28
+        y = 16
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_o_swap }
+        available = { custom_trigger_tooltip = { tooltip = AGO_need_delivery has_country_flag = AGV_delivered } }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 120 producer = AUR }
+            custom_effect_tooltip = AGO_payload_tt
+            country_event = { id = ag_vlad.77 }
+        }
+    }
+
+    focus = {
+        id = AUR_o_clock
+        icon = GFX_AGO_clock
+        x = 28
+        y = 17
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_hop }
+        prerequisite = { focus = AUR_o_cart }
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            custom_effect_tooltip = AGO_ot_tt
+            hidden_effect = { set_country_flag = AGO_clock AGO_link = yes }
+            country_event = { id = ag_vlad.78 }
+        }
+    }
 }
