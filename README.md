@@ -2,7 +2,7 @@
 
 Сюжетный мод для Hearts of Iron IV. Советский Союз даёт Ивановской области полную автономию. Учёные Ивановского университета ловят сигнал из космоса, а через неделю посреди города садится аварийная межгалактическая станция развлечений «Аврора».
 
-**[Скачать 0.10.3 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.3.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
+**[Скачать 0.10.4 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.4.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
 
 ## Установка
 
@@ -30,6 +30,7 @@
 
 | Версия | Изменения | Скачать |
 | --- | --- | --- |
+| [v0.10.4](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.4) | «Вскораблиться» на Владовом языке в двух событиях | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.4.zip) |
 | [v0.10.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.3) | Необязательный фокус Волчка «Потребовать Гродно», ультиматум и перенос столицы | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.3.zip) |
 | [v0.10.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.2) | Пять новых картин для загрузки и меню, крылатый логотип Aurora Guest | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.2.zip) |
 | [v0.10.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.1) | 18 цитат друзей, четыре цветные сцены загрузки и новый фон главного меню с обломками станции в Иванове | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.1.zip) |
@@ -82,5 +83,6 @@
 | [0.5.8](https://github.com/GlebGlebius/Aurora-Guest/tree/d2c628368ff92cd64c2c8374f9c20d54f0ce84fc) | [v0.10.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.1) | Добавлены цитаты друзей и цветные заставки «Авроры» |
 | [0.5.9](https://github.com/GlebGlebius/Aurora-Guest/tree/41bfa5e90730662c29f1cd9ae6ecdf1c57dce274) | [v0.10.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.2) | Добавлены пять новых фонов и крылатый логотип Aurora Guest |
 | [0.6.0](https://github.com/GlebGlebius/Aurora-Guest/tree/d2df2c06e5422042c67947f21f669409e25bfab0) | [v0.10.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.3) | Добавлен необязательный фокус Волчка «Потребовать Гродно» |
+| [0.6.1](https://github.com/GlebGlebius/Aurora-Guest/tree/2b1ef33f0f0bf1e6cf91d9c402c214eee9281e9c) | [v0.10.4](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.4) | Добавлено слово «вскораблиться» в две сцены пути Влада |
 
 </details>
