@@ -514,6 +514,31 @@ focus_tree = {
     }
 
     focus = {
+        id = AUR_wolf_grodno
+        icon = GFX_AG_wolf_grodno
+        x = 21
+        y = 12
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_bite NOT = { has_country_flag = AG_wol4ok_barred } }
+        prerequisite = { focus = AUR_wolf_convoy }
+        available = {
+            has_country_flag = AG_seated_bite
+            has_country_leader_ideology = AG_anarcho_capitalism
+            has_country_leader = { character = AUR_wol4ok ruling_only = yes }
+        }
+        search_filters = { FOCUS_FILTER_ANNEXATION }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            if = {
+                limit = { controls_province = 3393 }
+                custom_effect_tooltip = AG_grodno_home_tt
+            }
+            else = { custom_effect_tooltip = AG_grodno_demand_tt }
+            hidden_effect = { AG_grodno_send = yes }
+        }
+    }
+
+    focus = {
         id = AUR_wolf_policy
         icon = GFX_AG_wolf_policy
         x = 16

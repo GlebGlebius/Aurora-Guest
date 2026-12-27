@@ -138,3 +138,68 @@ country_event = {
         }
     }
 }
+
+# Delivered to the controller of the city, even under military occupation.
+country_event = {
+    id = ag_wolf.9
+    title = ag_wolf.9.t
+    desc = ag_wolf.9.d
+    picture = GFX_AG_wolf_scene_grodno
+    is_triggered_only = yes
+    immediate = { hidden_effect = { AGK_choice_begin = yes } }
+
+    option = {
+        name = ag_wolf.9.a
+        ai_chance = { factor = 50 }
+        custom_effect_tooltip = AG_grodno_cede_tt
+        hidden_effect = { AG_grodno_cede = yes }
+    }
+    option = {
+        name = ag_wolf.9.b
+        ai_chance = { factor = 50 }
+        custom_effect_tooltip = AG_grodno_refuse_tt
+        hidden_effect = { AG_grodno_refuse = yes }
+    }
+}
+
+country_event = {
+    id = ag_wolf.10
+    title = ag_wolf.10.t
+    desc = ag_wolf.10.d
+    picture = GFX_AG_wolf_scene_grodno
+    is_triggered_only = yes
+    hidden = yes
+    trigger = { tag = AUR is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 7010 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_wolf.11
+    title = ag_wolf.11.t
+    desc = ag_wolf.11.d
+    picture = GFX_AG_wolf_scene_grodno
+    is_triggered_only = yes
+    hidden = yes
+    trigger = { tag = AUR is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 7011 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_wolf.12
+    title = ag_wolf.12.t
+    desc = ag_wolf.12.d
+    picture = GFX_AG_wolf_scene_grodno
+    is_triggered_only = yes
+    hidden = yes
+    trigger = { tag = AUR is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 7012 }
+        AGK_queue = yes
+    }
+}
