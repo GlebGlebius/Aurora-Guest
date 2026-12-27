@@ -7,6 +7,7 @@ scripted_gui = {
             AGK_uncovered = yes
             NOT = { has_country_flag = AGK_folded }
             NOT = { has_country_flag = AGK_news }
+            AGX_fragment = no
         }
         ai_enabled = { always = no }
         properties = {

@@ -2,7 +2,7 @@
 
 Сюжетный мод для Hearts of Iron IV. Советский Союз даёт Ивановской области полную автономию. Учёные Ивановского университета ловят сигнал из космоса, а через неделю посреди города садится аварийная межгалактическая станция развлечений «Аврора».
 
-**[Скачать 0.5.6 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.5.6.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
+**[Скачать 0.5.7 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.5.7.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
 
 ## Установка
 
@@ -15,12 +15,15 @@
 
 Дойдите до фокуса «Сигнал из космоса». Во время высадки можно остаться за Иваново или перейти на сторону «Авроры». На станции после «Долой капитана!» доступны пути Волчка и Влада. У Влада часть задач выполняется через решения, в том числе управление реактором и доставка груза.
 
+Чтобы начать финальную главу Влада, завершите учения Rainbow Six Siege, доставьте кольцо в ангар, откройте овертайм и откалибруйте реактор. Затем выберите «Что-то здесь не так». Продолжение появится в решениях. Ветку OMORI можно оставить на потом. Влад так и сделал.
+
 ## Версии
 
 В каждой строке можно скачать сборку или открыть её исходники. Даты восстановленных версий взяты из локальных архивов.
 
 | Версия | Изменения | Скачать |
 | --- | --- | --- |
+| [v0.5.7](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.5.7) | Финал Влада, 17 фокусов, связь с игроком, последний рейс и супер-ивент Vladvll | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.5.7.zip) |
 | [v0.5.6](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.5.6) | OMORI, журнал обещаний, зависимости фокусов и перенос панели непрерывных фокусов | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.5.6.zip) |
 | [v0.5.5](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.5.5) | Overwatch, смена ролей и сопровождение груза до ангара | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.5.5.zip) |
 | [v0.5.4](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.5.4) | Ежемесячные выходки Влада и временные национальные духи | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.5.4.zip) |

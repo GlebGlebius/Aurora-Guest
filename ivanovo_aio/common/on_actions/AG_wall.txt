@@ -1,0 +1,11 @@
+on_actions = {
+    on_daily_AUR = {
+        effect = {
+            if = {
+                limit = { AGX_live = yes }
+                if = { limit = { AGX_testing = yes } AGX_check = yes }
+                if = { limit = { check_variable = { agx_retry > 0 } } subtract_from_variable = { agx_retry = 1 } }
+            }
+        }
+    }
+}

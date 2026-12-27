@@ -40,7 +40,7 @@ AGV_lab_on_fx = {
     if = {
         limit = { AGB_online = yes NOT = { has_idea = AGV_lab } check_variable = { agv_mw > 24 } }
         add_ideas = AGV_lab
-        hidden_effect = { AGB_refresh = yes }
+        hidden_effect = { AGB_refresh = yes AGX_lab_first = yes }
     }
 }
 
@@ -104,7 +104,7 @@ AGV_warp_on_fx = {
     if = {
         limit = { AGB_online = yes NOT = { has_idea = AGV_warp } check_variable = { agv_mw > 39 } }
         add_ideas = AGV_warp
-        hidden_effect = { AGB_refresh = yes }
+        hidden_effect = { AGB_refresh = yes AGX_warp_second = yes }
     }
 }
 

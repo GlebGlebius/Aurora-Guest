@@ -261,6 +261,7 @@ AGO_day = {
             }
         }
         if = { limit = { has_country_flag = AGO_run NOT = { has_country_flag = AGO_wait } } AGO_advance = yes }
+        if = { limit = { has_country_flag = AGX_run AGX_live = yes } AGX_move = yes }
     }
     AGO_rate = yes
 }

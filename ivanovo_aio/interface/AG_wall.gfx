@@ -1,0 +1,525 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AGX_odd"
+        texturefile = "gfx/interface/goals/AGX_odd.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_odd_shine"
+        texturefile = "gfx/interface/goals/AGX_odd.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_odd.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_midnight"
+        texturefile = "gfx/interface/goals/AGX_midnight.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_midnight_shine"
+        texturefile = "gfx/interface/goals/AGX_midnight.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_midnight.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_week"
+        texturefile = "gfx/interface/goals/AGX_week.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_week_shine"
+        texturefile = "gfx/interface/goals/AGX_week.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_week.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_people"
+        texturefile = "gfx/interface/goals/AGX_people.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_people_shine"
+        texturefile = "gfx/interface/goals/AGX_people.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_people.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_eye"
+        texturefile = "gfx/interface/goals/AGX_eye.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_eye_shine"
+        texturefile = "gfx/interface/goals/AGX_eye.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_eye.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_first"
+        texturefile = "gfx/interface/goals/AGX_first.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_first_shine"
+        texturefile = "gfx/interface/goals/AGX_first.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_first.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_gleb"
+        texturefile = "gfx/interface/goals/AGX_gleb.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_gleb_shine"
+        texturefile = "gfx/interface/goals/AGX_gleb.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_gleb.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_mod"
+        texturefile = "gfx/interface/goals/AGX_mod.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_mod_shine"
+        texturefile = "gfx/interface/goals/AGX_mod.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_mod.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_life"
+        texturefile = "gfx/interface/goals/AGX_life.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_life_shine"
+        texturefile = "gfx/interface/goals/AGX_life.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_life.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_signal"
+        texturefile = "gfx/interface/goals/AGX_signal.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_signal_shine"
+        texturefile = "gfx/interface/goals/AGX_signal.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_signal.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_source"
+        texturefile = "gfx/interface/goals/AGX_source.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_source_shine"
+        texturefile = "gfx/interface/goals/AGX_source.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_source.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_bypass"
+        texturefile = "gfx/interface/goals/AGX_bypass.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_bypass_shine"
+        texturefile = "gfx/interface/goals/AGX_bypass.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_bypass.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_energy"
+        texturefile = "gfx/interface/goals/AGX_energy.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_energy_shine"
+        texturefile = "gfx/interface/goals/AGX_energy.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_energy.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_coords"
+        texturefile = "gfx/interface/goals/AGX_coords.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_coords_shine"
+        texturefile = "gfx/interface/goals/AGX_coords.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_coords.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_cart"
+        texturefile = "gfx/interface/goals/AGX_cart.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_cart_shine"
+        texturefile = "gfx/interface/goals/AGX_cart.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_cart.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_core"
+        texturefile = "gfx/interface/goals/AGX_core.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_core_shine"
+        texturefile = "gfx/interface/goals/AGX_core.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_core.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGX_wall"
+        texturefile = "gfx/interface/goals/AGX_wall.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_wall_shine"
+        texturefile = "gfx/interface/goals/AGX_wall.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGX_wall.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_people"
+        texturefile = "gfx/interface/decisions/AGX_people.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_eye"
+        texturefile = "gfx/interface/decisions/AGX_eye.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_week"
+        texturefile = "gfx/interface/decisions/AGX_week.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_gleb"
+        texturefile = "gfx/interface/decisions/AGX_gleb.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_life"
+        texturefile = "gfx/interface/decisions/AGX_life.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_signal"
+        texturefile = "gfx/interface/decisions/AGX_signal.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_source"
+        texturefile = "gfx/interface/decisions/AGX_source.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_coords"
+        texturefile = "gfx/interface/decisions/AGX_coords.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_cart"
+        texturefile = "gfx/interface/decisions/AGX_cart.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_core"
+        texturefile = "gfx/interface/decisions/AGX_core.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_switch"
+        texturefile = "gfx/interface/decisions/AGX_switch.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_key"
+        texturefile = "gfx/interface/decisions/AGX_key.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGX_tea"
+        texturefile = "gfx/interface/decisions/AGX_tea.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_category_AGX_c_signal"
+        texturefile = "gfx/interface/decisions/AGX_signal.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGX_eye"
+        texturefile = "gfx/interface/ideas/AGX_eye.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGX_coords"
+        texturefile = "gfx/interface/ideas/AGX_coords.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGX_energy"
+        texturefile = "gfx/interface/ideas/AGX_energy.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGX_wall"
+        texturefile = "gfx/interface/ideas/AGX_wall.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_odd"
+        texturefile = "gfx/event_pictures/AGX_odd.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_midnight"
+        texturefile = "gfx/event_pictures/AGX_midnight.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_week"
+        texturefile = "gfx/event_pictures/AGX_week.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_people"
+        texturefile = "gfx/event_pictures/AGX_people.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_eye"
+        texturefile = "gfx/event_pictures/AGX_eye.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_first"
+        texturefile = "gfx/event_pictures/AGX_first.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_gleb"
+        texturefile = "gfx/event_pictures/AGX_gleb.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_mod"
+        texturefile = "gfx/event_pictures/AGX_mod.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_life"
+        texturefile = "gfx/event_pictures/AGX_life.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_signal"
+        texturefile = "gfx/event_pictures/AGX_signal.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_source"
+        texturefile = "gfx/event_pictures/AGX_source.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_bypass"
+        texturefile = "gfx/event_pictures/AGX_bypass.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_energy"
+        texturefile = "gfx/event_pictures/AGX_energy.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_coords"
+        texturefile = "gfx/event_pictures/AGX_coords.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_cart"
+        texturefile = "gfx/event_pictures/AGX_cart.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scene_wall"
+        texturefile = "gfx/event_pictures/AGX_wall.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_monitor"
+        texturefile = "gfx/interface/AG_wall/AGX_monitor.dds"
+    }
+    spriteType = {
+        name = "GFX_AGX_scale"
+        texturefile = "gfx/interface/AG_wall/AGX_scale.dds"
+        noOfFrames = 6
+    }
+    spriteType = {
+        name = "GFX_AGX_break"
+        texturefile = "gfx/interface/AG_wall/AGX_break.dds"
+    }
+}

@@ -1,0 +1,48 @@
+guiTypes = {
+    containerWindowType = {
+        name = "AG_end_vlad_window"
+        orientation = CENTER
+        position = { x = -450 y = -264 }
+        size = { width = 900 height = 528 }
+        moveable = yes
+        background = {
+            name = "Background"
+            spriteType = "GFX_AG_end_vlad_panel"
+        }
+        iconType = {
+            name = "AG_end_vlad_passenger"
+            spriteType = "GFX_AG_end_vlad_passenger"
+            position = { x = 30 y = 36 }
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "AG_end_vlad_caption"
+            text = "AG_end_vlad_caption"
+            position = { x = 484 y = 366 }
+            font = "hoi_18mbs"
+            maxWidth = 392
+            maxHeight = 32
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "AGX_postscript"
+            text = "AGX_postscript"
+            position = { x = 484 y = 385 }
+            font = "hoi_16mbs"
+            maxWidth = 392
+            maxHeight = 19
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "AG_end_vlad_depart"
+            position = { x = 555 y = 405 }
+            quadTextureSprite = "GFX_AG_end_vlad_depart"
+            buttonText = "AG_end_vlad_depart_label"
+            buttonFont = "hoi_18mbs"
+            shortcut = "RETURN"
+            clicksound = click_ok
+        }
+    }
+}
