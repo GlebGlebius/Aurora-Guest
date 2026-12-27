@@ -1,0 +1,67 @@
+defined_text = {
+    name = GetAGORole
+    text = { trigger = { check_variable = { ago_role = 1 } } localization_key = AGO_label_tank }
+    text = { trigger = { check_variable = { ago_role = 2 } } localization_key = AGO_label_dps }
+    text = { trigger = { check_variable = { ago_role = 3 } } localization_key = AGO_label_med }
+    text = { localization_key = AGO_label_swap }
+}
+
+defined_text = {
+    name = GetAGORoleIcon
+    text = { trigger = { check_variable = { ago_role = 1 } } localization_key = "GFX_decision_AGO_tank" }
+    text = { trigger = { check_variable = { ago_role = 2 } } localization_key = "GFX_decision_AGO_dps" }
+    text = { trigger = { check_variable = { ago_role = 3 } } localization_key = "GFX_decision_AGO_med" }
+    text = { localization_key = "GFX_decision_AGO_swap" }
+}
+
+defined_text = {
+    name = GetAGOSwitch
+    text = { trigger = { has_country_flag = AGO_wait } localization_key = AGO_reply }
+    text = { trigger = { check_variable = { ago_cd > 0 } } localization_key = AGO_delay }
+    text = { trigger = { check_variable = { ago_role = 4 } } localization_key = AGO_risk }
+    text = { localization_key = AGO_available }
+}
+
+defined_text = {
+    name = GetAGOState
+    text = { trigger = { has_country_flag = AGO_wait } localization_key = AGO_paused }
+    text = { trigger = { has_country_flag = AGO_final_ready } localization_key = AGO_done }
+    text = { trigger = { has_country_flag = AGO_escorted } localization_key = AGO_almost }
+    text = { trigger = { has_country_flag = AGO_extra } localization_key = AGO_red }
+    text = { trigger = { has_country_flag = AGO_run check_variable = { ago_dist > 69 } } localization_key = AGO_ramp }
+    text = { trigger = { has_country_flag = AGO_run check_variable = { ago_dist > 29 } } localization_key = AGO_rail }
+    text = { trigger = { has_country_flag = AGO_run } localization_key = AGO_yard }
+    text = { trigger = { check_variable = { ago_retry > 0 } } localization_key = AGO_retry }
+    text = { trigger = { has_country_flag = AGO_prepared } localization_key = AGO_green }
+    text = { trigger = { has_completed_focus = AUR_o_cart } localization_key = AGO_choose }
+    text = { trigger = { has_country_flag = AGV_delivered } localization_key = AGO_focus }
+    text = { localization_key = AGO_uch }
+}
+
+defined_text = {
+    name = GetAGORate
+    text = { trigger = { has_country_flag = AGO_escorted } localization_key = AGO_result }
+    text = { trigger = { has_country_flag = AGO_wait } localization_key = AGO_pause_line }
+    text = { trigger = { has_country_flag = AGO_run check_variable = { ago_delta < 0 } } localization_key = AGO_minus }
+    text = { trigger = { has_country_flag = AGO_run } localization_key = AGO_plus }
+    text = { trigger = { has_country_flag = AGO_prepared } localization_key = AGO_readyline }
+    text = { trigger = { check_variable = { ago_role = 1 } } localization_key = AGO_short_tank }
+    text = { trigger = { check_variable = { ago_role = 2 } } localization_key = AGO_short_dps }
+    text = { trigger = { check_variable = { ago_role = 3 } } localization_key = AGO_short_med }
+    text = { localization_key = AGO_short_swap }
+}
+
+defined_text = {
+    name = GetAGOClock
+    text = { trigger = { has_country_flag = AGO_extra } localization_key = AGO_urgent }
+    text = { trigger = { has_country_flag = AGO_escorted } localization_key = AGO_left }
+    text = { localization_key = AGO_normal }
+}
+
+defined_text = {
+    name = GetAGOFault
+    text = { trigger = { check_variable = { agk_id = 5182 } } localization_key = AGO_axle }
+    text = { trigger = { check_variable = { agk_id = 5082 } } localization_key = AGO_closed }
+    text = { trigger = { has_country_flag = AGO_axle_failed } localization_key = AGO_axle }
+    text = { localization_key = AGO_closed }
+}

@@ -1,0 +1,260 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AGO_med"
+        texturefile = "gfx/interface/goals/AGO_med.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_med_shine"
+        texturefile = "gfx/interface/goals/AGO_med.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGO_med.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGO_tank"
+        texturefile = "gfx/interface/goals/AGO_tank.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_tank_shine"
+        texturefile = "gfx/interface/goals/AGO_tank.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGO_tank.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGO_mate"
+        texturefile = "gfx/interface/goals/AGO_mate.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_mate_shine"
+        texturefile = "gfx/interface/goals/AGO_mate.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGO_mate.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGO_swap"
+        texturefile = "gfx/interface/goals/AGO_swap.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_swap_shine"
+        texturefile = "gfx/interface/goals/AGO_swap.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGO_swap.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGO_cart"
+        texturefile = "gfx/interface/goals/AGO_cart.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_cart_shine"
+        texturefile = "gfx/interface/goals/AGO_cart.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGO_cart.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGO_clock"
+        texturefile = "gfx/interface/goals/AGO_clock.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_clock_shine"
+        texturefile = "gfx/interface/goals/AGO_clock.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGO_clock.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_idea_AGO_clock"
+        texturefile = "gfx/interface/ideas/AGO_clock.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGO_dps"
+        texturefile = "gfx/interface/ideas/AGO_dps.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGO_hedgehog"
+        texturefile = "gfx/interface/ideas/AGO_hedgehog.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGO_mate"
+        texturefile = "gfx/interface/ideas/AGO_mate.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGO_med"
+        texturefile = "gfx/interface/ideas/AGO_med.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGO_swap"
+        texturefile = "gfx/interface/ideas/AGO_swap.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGO_tank"
+        texturefile = "gfx/interface/ideas/AGO_tank.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGO_cart"
+        texturefile = "gfx/interface/decisions/AGO_cart.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGO_clock"
+        texturefile = "gfx/interface/decisions/AGO_clock.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGO_dps"
+        texturefile = "gfx/interface/decisions/AGO_dps.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGO_hedgehog"
+        texturefile = "gfx/interface/decisions/AGO_hedgehog.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGO_med"
+        texturefile = "gfx/interface/decisions/AGO_med.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGO_repair"
+        texturefile = "gfx/interface/decisions/AGO_repair.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGO_swap"
+        texturefile = "gfx/interface/decisions/AGO_swap.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGO_tank"
+        texturefile = "gfx/interface/decisions/AGO_tank.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_category_AGO_c_hedgehog"
+        texturefile = "gfx/interface/decisions/AGO_hedgehog.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_med"
+        texturefile = "gfx/event_pictures/AGO_med.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_tank"
+        texturefile = "gfx/event_pictures/AGO_tank.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_mate"
+        texturefile = "gfx/event_pictures/AGO_mate.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_swap"
+        texturefile = "gfx/event_pictures/AGO_swap.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_cart"
+        texturefile = "gfx/event_pictures/AGO_cart.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_clock"
+        texturefile = "gfx/event_pictures/AGO_clock.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_five"
+        texturefile = "gfx/event_pictures/AGO_five.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_crossing"
+        texturefile = "gfx/event_pictures/AGO_crossing.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_overtime"
+        texturefile = "gfx/event_pictures/AGO_overtime.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_crash"
+        texturefile = "gfx/event_pictures/AGO_crash.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_win"
+        texturefile = "gfx/event_pictures/AGO_win.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_scene_map"
+        texturefile = "gfx/event_pictures/AGO_map.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_gui_panel"
+        texturefile = "gfx/interface/AG_escort/AGO_panel.dds"
+    }
+    spriteType = {
+        name = "GFX_AGO_gui_health"
+        texturefile = "gfx/interface/AG_escort/AGO_health.dds"
+        noOfFrames = 21
+    }
+    spriteType = {
+        name = "GFX_AGO_gui_route"
+        texturefile = "gfx/interface/AG_escort/AGO_route.dds"
+        noOfFrames = 21
+    }
+}

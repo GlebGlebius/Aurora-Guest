@@ -1,0 +1,266 @@
+AGO_link = {
+    if = {
+        limit = { has_country_flag = AGO_clock has_country_flag = AGO_escorted }
+        set_country_flag = AGO_final_ready
+    }
+}
+
+AGO_bars = {
+    if = { limit = { check_variable = { ago_dist < 1 } } set_variable = { ago_dist_frame = 1 } }
+    else_if = { limit = { check_variable = { ago_dist < 6 } } set_variable = { ago_dist_frame = 2 } }
+    else_if = { limit = { check_variable = { ago_dist < 11 } } set_variable = { ago_dist_frame = 3 } }
+    else_if = { limit = { check_variable = { ago_dist < 16 } } set_variable = { ago_dist_frame = 4 } }
+    else_if = { limit = { check_variable = { ago_dist < 21 } } set_variable = { ago_dist_frame = 5 } }
+    else_if = { limit = { check_variable = { ago_dist < 26 } } set_variable = { ago_dist_frame = 6 } }
+    else_if = { limit = { check_variable = { ago_dist < 31 } } set_variable = { ago_dist_frame = 7 } }
+    else_if = { limit = { check_variable = { ago_dist < 36 } } set_variable = { ago_dist_frame = 8 } }
+    else_if = { limit = { check_variable = { ago_dist < 41 } } set_variable = { ago_dist_frame = 9 } }
+    else_if = { limit = { check_variable = { ago_dist < 46 } } set_variable = { ago_dist_frame = 10 } }
+    else_if = { limit = { check_variable = { ago_dist < 51 } } set_variable = { ago_dist_frame = 11 } }
+    else_if = { limit = { check_variable = { ago_dist < 56 } } set_variable = { ago_dist_frame = 12 } }
+    else_if = { limit = { check_variable = { ago_dist < 61 } } set_variable = { ago_dist_frame = 13 } }
+    else_if = { limit = { check_variable = { ago_dist < 66 } } set_variable = { ago_dist_frame = 14 } }
+    else_if = { limit = { check_variable = { ago_dist < 71 } } set_variable = { ago_dist_frame = 15 } }
+    else_if = { limit = { check_variable = { ago_dist < 76 } } set_variable = { ago_dist_frame = 16 } }
+    else_if = { limit = { check_variable = { ago_dist < 81 } } set_variable = { ago_dist_frame = 17 } }
+    else_if = { limit = { check_variable = { ago_dist < 86 } } set_variable = { ago_dist_frame = 18 } }
+    else_if = { limit = { check_variable = { ago_dist < 91 } } set_variable = { ago_dist_frame = 19 } }
+    else_if = { limit = { check_variable = { ago_dist < 96 } } set_variable = { ago_dist_frame = 20 } }
+    else = { set_variable = { ago_dist_frame = 21 } }
+    if = { limit = { check_variable = { ago_hp < 1 } } set_variable = { ago_hp_frame = 1 } }
+    else_if = { limit = { check_variable = { ago_hp < 6 } } set_variable = { ago_hp_frame = 2 } }
+    else_if = { limit = { check_variable = { ago_hp < 11 } } set_variable = { ago_hp_frame = 3 } }
+    else_if = { limit = { check_variable = { ago_hp < 16 } } set_variable = { ago_hp_frame = 4 } }
+    else_if = { limit = { check_variable = { ago_hp < 21 } } set_variable = { ago_hp_frame = 5 } }
+    else_if = { limit = { check_variable = { ago_hp < 26 } } set_variable = { ago_hp_frame = 6 } }
+    else_if = { limit = { check_variable = { ago_hp < 31 } } set_variable = { ago_hp_frame = 7 } }
+    else_if = { limit = { check_variable = { ago_hp < 36 } } set_variable = { ago_hp_frame = 8 } }
+    else_if = { limit = { check_variable = { ago_hp < 41 } } set_variable = { ago_hp_frame = 9 } }
+    else_if = { limit = { check_variable = { ago_hp < 46 } } set_variable = { ago_hp_frame = 10 } }
+    else_if = { limit = { check_variable = { ago_hp < 51 } } set_variable = { ago_hp_frame = 11 } }
+    else_if = { limit = { check_variable = { ago_hp < 56 } } set_variable = { ago_hp_frame = 12 } }
+    else_if = { limit = { check_variable = { ago_hp < 61 } } set_variable = { ago_hp_frame = 13 } }
+    else_if = { limit = { check_variable = { ago_hp < 66 } } set_variable = { ago_hp_frame = 14 } }
+    else_if = { limit = { check_variable = { ago_hp < 71 } } set_variable = { ago_hp_frame = 15 } }
+    else_if = { limit = { check_variable = { ago_hp < 76 } } set_variable = { ago_hp_frame = 16 } }
+    else_if = { limit = { check_variable = { ago_hp < 81 } } set_variable = { ago_hp_frame = 17 } }
+    else_if = { limit = { check_variable = { ago_hp < 86 } } set_variable = { ago_hp_frame = 18 } }
+    else_if = { limit = { check_variable = { ago_hp < 91 } } set_variable = { ago_hp_frame = 19 } }
+    else_if = { limit = { check_variable = { ago_hp < 96 } } set_variable = { ago_hp_frame = 20 } }
+    else = { set_variable = { ago_hp_frame = 21 } }
+}
+
+AGO_rate = {
+    if = { limit = { check_variable = { ago_role = 1 } } if = { limit = { check_variable = { ago_dist < 30 } } set_variable = { ago_speed = 7 } set_variable = { ago_delta = 0 } } else = { set_variable = { ago_speed = 3 } set_variable = { ago_delta = -1 } } }
+    else_if = { limit = { check_variable = { ago_role = 2 } } if = { limit = { check_variable = { ago_dist > 69 } } set_variable = { ago_speed = 6 } set_variable = { ago_delta = -9 } } else = { if = { limit = { check_variable = { ago_dist < 30 } } set_variable = { ago_speed = 6 } set_variable = { ago_delta = -9 } } else = { set_variable = { ago_speed = 9 } set_variable = { ago_delta = -5 } } } }
+    else_if = { limit = { check_variable = { ago_role = 3 } } if = { limit = { check_variable = { ago_dist > 69 } } set_variable = { ago_speed = 6 } set_variable = { ago_delta = 6 } } else = { set_variable = { ago_speed = 2 } set_variable = { ago_delta = 6 } } }
+    else_if = { limit = { check_variable = { ago_role = 4 } } set_variable = { ago_speed = 5 } set_variable = { ago_delta = -4 } }
+    if = { limit = { has_idea = AGO_surge } add_to_variable = { ago_speed = 2 } }
+}
+
+AGO_refresh = {
+    clamp_variable = { var = ago_hp min = 0 max = 100 }
+    clamp_variable = { var = ago_dist min = 0 max = 100 }
+    AGO_bars = yes
+    AGO_rate = yes
+}
+
+AGO_strip = {
+    if = { limit = { has_idea = AGO_tank } remove_ideas = AGO_tank }
+    if = { limit = { has_idea = AGO_dps } remove_ideas = AGO_dps }
+    if = { limit = { has_idea = AGO_med } remove_ideas = AGO_med }
+    if = { limit = { has_idea = AGO_swap } remove_ideas = AGO_swap }
+}
+
+AGO_choose_tank = {
+    AGO_strip = yes
+    set_variable = { ago_role = 1 }
+    add_ideas = AGO_tank
+    set_variable = { ago_cd = 3 }
+    AGO_rate = yes
+}
+
+AGO_choose_dps = {
+    AGO_strip = yes
+    set_variable = { ago_role = 2 }
+    add_ideas = AGO_dps
+    set_variable = { ago_cd = 3 }
+    AGO_rate = yes
+}
+
+AGO_choose_med = {
+    AGO_strip = yes
+    set_variable = { ago_role = 3 }
+    add_ideas = AGO_med
+    set_variable = { ago_cd = 3 }
+    AGO_rate = yes
+}
+
+AGO_choose_swap = {
+    AGO_strip = yes
+    set_variable = { ago_role = 4 }
+    add_ideas = AGO_swap
+    set_variable = { ago_cd = 3 }
+    AGO_rate = yes
+}
+
+AGO_init = {
+    if = {
+        limit = { NOT = { has_country_flag = AGO_desk } }
+        set_country_flag = AGO_desk
+        set_variable = { ago_mix = 5 }
+        set_variable = { ago_retry = 0 }
+        set_variable = { ago_days = 0 }
+        set_variable = { ago_kit = 0 }
+        set_variable = { ago_dist = 0 }
+        set_variable = { ago_hp = 0 }
+        AGO_choose_med = yes
+        set_variable = { ago_cd = 0 }
+        AGO_refresh = yes
+    }
+}
+
+AGO_preview = {
+    set_variable = { ago_days = 18 }
+    set_variable = { ago_kit = 1 }
+    if = { limit = { has_country_flag = AGO_spares } set_variable = { ago_kit = 2 } }
+    else = { set_variable = { ago_days = 20 } }
+    set_variable = { ago_hp = 85 }
+    if = { limit = { check_variable = { agv_grip > 2 } } set_variable = { ago_hp = 100 } }
+    set_variable = { ago_dist = 0 }
+    AGO_refresh = yes
+}
+
+AGO_start = {
+    if = {
+        limit = { AGO_can_start = yes }
+        set_country_flag = AGO_run
+        clr_country_flag = AGO_crossed
+        clr_country_flag = AGO_extra
+        clr_country_flag = AGO_failed
+        AGO_preview = yes
+    }
+}
+
+AGO_fix = {
+    if = {
+        limit = { AGO_can_fix = yes }
+        subtract_from_variable = { ago_kit = 1 }
+        subtract_from_variable = { ago_days = 1 }
+        add_to_variable = { ago_hp = 30 }
+        AGO_refresh = yes
+    }
+}
+
+AGO_lose = {
+    if = { limit = { check_variable = { ago_hp < 1 } } set_country_flag = AGO_axle_failed }
+    else = { clr_country_flag = AGO_axle_failed }
+    clr_country_flag = AGO_run
+    clr_country_flag = AGO_extra
+    set_country_flag = AGO_failed
+    set_variable = { ago_retry = 3 }
+    country_event = { id = ag_vlad.82 }
+}
+
+AGO_win = {
+    if = {
+        limit = { NOT = { has_country_flag = AGO_escorted } }
+        clr_country_flag = AGO_run
+        clr_country_flag = AGO_extra
+        set_country_flag = AGO_escorted
+        set_variable = { ago_dist = 100 }
+        add_political_power = 30
+        army_experience = 10
+        AGO_link = yes
+        country_event = { id = ag_vlad.83 }
+    }
+}
+
+AGO_evaluate = {
+    if = { limit = { check_variable = { ago_hp < 1 } } AGO_lose = yes }
+    else_if = { limit = { check_variable = { ago_dist > 99 } } AGO_win = yes }
+    else_if = {
+        limit = { check_variable = { ago_days < 1 } }
+        if = {
+            limit = {
+                has_country_flag = AGO_clock
+                NOT = { has_country_flag = AGO_extra }
+                check_variable = { ago_dist > 69 }
+            }
+            set_country_flag = AGO_extra
+            set_country_flag = AGO_wait
+            set_variable = { ago_days = 4 }
+            set_variable = { ago_cd = 0 }
+            country_event = { id = ag_vlad.81 }
+        }
+        else = { AGO_lose = yes }
+    }
+    else_if = {
+        limit = { check_variable = { ago_dist > 29 } NOT = { has_country_flag = AGO_crossed } }
+        set_country_flag = AGO_crossed
+        set_country_flag = AGO_wait
+        country_event = { id = ag_vlad.80 }
+    }
+}
+
+AGO_advance = {
+    AGO_rate = yes
+    add_to_variable = { ago_dist = ago_speed }
+    add_to_variable = { ago_hp = ago_delta }
+    subtract_from_variable = { ago_days = 1 }
+    AGO_refresh = yes
+    AGO_evaluate = yes
+}
+
+AGO_auto = {
+    if = {
+        limit = { AGO_can_start = yes }
+        AGO_start = yes
+    }
+    if = {
+        limit = { has_country_flag = AGO_run AGO_switchable = yes }
+        if = {
+            limit = { check_variable = { ago_dist < 30 } }
+            if = { limit = { NOT = { has_idea = AGO_tank } } AGO_choose_tank = yes }
+        }
+        else_if = {
+            limit = { check_variable = { ago_dist < 70 } }
+            if = { limit = { NOT = { has_idea = AGO_dps } } AGO_choose_dps = yes }
+        }
+        else = { if = { limit = { NOT = { has_idea = AGO_med } } AGO_choose_med = yes } }
+    }
+}
+
+AGO_day = {
+    if = { limit = { NOT = { has_country_flag = AGO_desk } } AGO_init = yes }
+    if = {
+        limit = { has_country_flag = AGO_suspended }
+        clr_country_flag = AGO_suspended
+        if = { limit = { check_variable = { ago_role = 1 } } add_ideas = AGO_tank }
+        else_if = { limit = { check_variable = { ago_role = 2 } } add_ideas = AGO_dps }
+        else_if = { limit = { check_variable = { ago_role = 3 } } add_ideas = AGO_med }
+        else = { add_ideas = AGO_swap }
+    }
+    if = { limit = { check_variable = { ago_cd > 0 } } subtract_from_variable = { ago_cd = 1 } }
+    if = {
+        limit = { check_variable = { ago_retry > 0 } }
+        subtract_from_variable = { ago_retry = 1 }
+        if = { limit = { check_variable = { ago_retry = 0 } } AGO_preview = yes }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = AGO_wait } }
+        if = { limit = { is_ai = yes } AGO_auto = yes }
+        if = {
+            limit = { has_idea = AGO_swap }
+            subtract_from_variable = { ago_mix = 1 }
+            if = {
+                limit = { check_variable = { ago_mix < 1 } }
+                set_variable = { ago_mix = 28 }
+                set_country_flag = AGO_wait
+                country_event = { id = ag_vlad.79 }
+            }
+        }
+        if = { limit = { has_country_flag = AGO_run NOT = { has_country_flag = AGO_wait } } AGO_advance = yes }
+    }
+    AGO_rate = yes
+}

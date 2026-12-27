@@ -1,0 +1,8 @@
+AGO_team = {
+    icon = AGO_c_hedgehog
+    priority = 105
+    scripted_gui = AGO_ui
+    allowed = { original_tag = AUR }
+    visible = { AGO_usable = yes }
+    visible_when_empty = no
+}
