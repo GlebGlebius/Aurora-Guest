@@ -1,0 +1,12 @@
+on_actions = {
+    # A province can fall before or after its state flips. Check both
+    # once a day until the first move, then respect later capital changes.
+    on_daily_AUR = {
+        effect = {
+            if = {
+                limit = { has_country_flag = AG_grodno_pending }
+                AG_grodno_check_capital = yes
+            }
+        }
+    }
+}

@@ -2,7 +2,7 @@
 
 Сюжетный мод для Hearts of Iron IV. Советский Союз даёт Ивановской области полную автономию. Учёные Ивановского университета ловят сигнал из космоса, а через неделю посреди города садится аварийная межгалактическая станция развлечений «Аврора».
 
-**[Скачать 0.9.2 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.2.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
+**[Скачать 0.9.3 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.3.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
 
 ## Установка
 
@@ -14,6 +14,8 @@
 ## С чего начать
 
 Дойдите до фокуса «Сигнал из космоса». Во время высадки можно остаться за Иваново или перейти на сторону «Авроры». На станции после «Долой капитана!» доступны пути Волчка и Влада. У Влада часть задач выполняется через решения, в том числе управление реактором и доставка груза.
+
+У Волчка после «Доставки до двери» можно за семь дней «Потребовать Гродно». При согласии город и дорога до советской границы сразу переходят Авроре. При отказе Аврора получает цель войны, а столица переезжает после взятия города и региона. Этот фокус можно пропустить.
 
 Чтобы начать финальную главу Влада, завершите учения Rainbow Six Siege, доставьте кольцо в ангар, откройте овертайм и откалибруйте реактор. Затем выберите «Что-то здесь не так». Продолжение появится в решениях. Ветку OMORI можно оставить на потом. Влад так и сделал.
 
@@ -28,6 +30,7 @@
 
 | Версия | Изменения | Скачать |
 | --- | --- | --- |
+| [v0.9.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.3) | Необязательный фокус Волчка «Потребовать Гродно», ультиматум и перенос столицы | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.3.zip) |
 | [v0.9.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.2) | Пять новых картин для загрузки и меню, крылатый логотип Aurora Guest | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.2.zip) |
 | [v0.9.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.1) | 18 цитат друзей, четыре цветные сцены загрузки и новый фон главного меню с обломками станции в Иванове | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.1.zip) |
 | [v0.9.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.0) | Финал Влада, 17 фокусов, связь с игроком, последний рейс и супер-ивент Vladvll | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.0.zip) |
@@ -90,5 +93,6 @@
 | [0.5.7](https://github.com/GlebGlebius/Aurora-Guest/tree/c1f02bb81807913dbc1fd95dbf350ac5bc56ea9c) | [0.10.0](https://github.com/GlebGlebius/Aurora-Guest/tree/f99dd0a87afb283ef79d83520458ca12413ce5fe) | [v0.9.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.0) | Завершён путь Влада и добавлена концовка Vladvll |
 | [0.5.8](https://github.com/GlebGlebius/Aurora-Guest/tree/d2c628368ff92cd64c2c8374f9c20d54f0ce84fc) | [0.10.1](https://github.com/GlebGlebius/Aurora-Guest/tree/4c5b9160168a7211a368f409a4e2374a961cd839) | [v0.9.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.1) | Добавлены цитаты друзей и цветные заставки «Авроры» |
 | [0.5.9](https://github.com/GlebGlebius/Aurora-Guest/tree/41bfa5e90730662c29f1cd9ae6ecdf1c57dce274) | [0.10.2](https://github.com/GlebGlebius/Aurora-Guest/tree/939c555ee9c43eaf186d48ca7693a5e68d581b2f) | [v0.9.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.2) | Добавлены пять новых фонов и крылатый логотип Aurora Guest |
+| [0.6.0](https://github.com/GlebGlebius/Aurora-Guest/tree/d2df2c06e5422042c67947f21f669409e25bfab0) | [0.10.3](https://github.com/GlebGlebius/Aurora-Guest/tree/d74d0b4bb428e007712bf2320068a26c76707d78) | [v0.9.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.3) | Добавлен необязательный фокус Волчка «Потребовать Гродно» |
 
 </details>

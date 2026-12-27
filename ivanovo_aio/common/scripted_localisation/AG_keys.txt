@@ -154,6 +154,9 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 7006 } } localization_key = "ag_wolf.6.t" }
     text = { trigger = { check_variable = { agk_id = 7007 } } localization_key = "ag_wolf.7.t" }
     text = { trigger = { check_variable = { agk_id = 7008 } } localization_key = "ag_wolf.8.t" }
+    text = { trigger = { check_variable = { agk_id = 7010 } } localization_key = "ag_wolf.10.t" }
+    text = { trigger = { check_variable = { agk_id = 7011 } } localization_key = "ag_wolf.11.t" }
+    text = { trigger = { check_variable = { agk_id = 7012 } } localization_key = "ag_wolf.12.t" }
     text = { localization_key = "AGK_blank" }
 }
 
@@ -313,6 +316,9 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 7006 } } localization_key = "ag_wolf.6.d" }
     text = { trigger = { check_variable = { agk_id = 7007 } } localization_key = "ag_wolf.7.d" }
     text = { trigger = { check_variable = { agk_id = 7008 } } localization_key = "ag_wolf.8.d" }
+    text = { trigger = { check_variable = { agk_id = 7010 } } localization_key = "ag_wolf.10.d" }
+    text = { trigger = { check_variable = { agk_id = 7011 } } localization_key = "ag_wolf.11.d" }
+    text = { trigger = { check_variable = { agk_id = 7012 } } localization_key = "ag_wolf.12.d" }
     text = { localization_key = "AGK_blank" }
 }
 
@@ -472,6 +478,9 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 7006 } } localization_key = "GFX_AG_wolf_scene_air" }
     text = { trigger = { check_variable = { agk_id = 7007 } } localization_key = "GFX_AG_page_contact" }
     text = { trigger = { check_variable = { agk_id = 7008 } } localization_key = "GFX_AG_wolf_scene_war" }
+    text = { trigger = { check_variable = { agk_id = 7010 } } localization_key = "GFX_AG_wolf_scene_grodno" }
+    text = { trigger = { check_variable = { agk_id = 7011 } } localization_key = "GFX_AG_wolf_scene_grodno" }
+    text = { trigger = { check_variable = { agk_id = 7012 } } localization_key = "GFX_AG_wolf_scene_grodno" }
     text = { localization_key = "GFX_AG_event_signal" }
 }
 
@@ -631,5 +640,8 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 7006 } } localization_key = "ag_wolf.6.a" }
     text = { trigger = { check_variable = { agk_id = 7007 } } localization_key = "ag_wolf.7.a" }
     text = { trigger = { check_variable = { agk_id = 7008 } } localization_key = "ag_wolf.8.a" }
+    text = { trigger = { check_variable = { agk_id = 7010 } } localization_key = "ag_wolf.10.a" }
+    text = { trigger = { check_variable = { agk_id = 7011 } } localization_key = "ag_wolf.11.a" }
+    text = { trigger = { check_variable = { agk_id = 7012 } } localization_key = "ag_wolf.12.a" }
     text = { localization_key = "AGK_blank" }
 }
