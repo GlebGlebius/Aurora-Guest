@@ -1,0 +1,7 @@
+AGP_club = {
+    icon = AGP_c_box
+    priority = 75
+    allowed = { original_tag = AUR }
+    visible = { AGP_active = yes }
+    visible_when_empty = yes
+}

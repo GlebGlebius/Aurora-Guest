@@ -2,7 +2,7 @@ AGV_council = {
     icon = AGV_c_cat
     allowed = { original_tag = AUR }
     visible_when_empty = no
-    visible = { has_country_flag = AG_seated_hop has_government = ag_communes has_completed_focus = AUR_v_vote }
+    visible = { has_country_flag = AG_seated_hop has_government = ag_communes OR = { has_completed_focus = AUR_v_vote has_completed_focus = AUR_v_sheet } }
 }
 
 AGV_squad = {

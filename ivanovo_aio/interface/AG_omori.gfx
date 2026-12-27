@@ -1,0 +1,184 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AGP_box"
+        texturefile = "gfx/interface/goals/AGP_box.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_box_shine"
+        texturefile = "gfx/interface/goals/AGP_box.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGP_box.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGP_later"
+        texturefile = "gfx/interface/goals/AGP_later.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_later_shine"
+        texturefile = "gfx/interface/goals/AGP_later.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGP_later.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGP_gauge"
+        texturefile = "gfx/interface/goals/AGP_gauge.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_gauge_shine"
+        texturefile = "gfx/interface/goals/AGP_gauge.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGP_gauge.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGP_games"
+        texturefile = "gfx/interface/goals/AGP_games.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_games_shine"
+        texturefile = "gfx/interface/goals/AGP_games.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGP_games.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGP_tea"
+        texturefile = "gfx/interface/goals/AGP_tea.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_tea_shine"
+        texturefile = "gfx/interface/goals/AGP_tea.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGP_tea.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_decision_AGP_box"
+        texturefile = "gfx/interface/decisions/AGP_box.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGP_later"
+        texturefile = "gfx/interface/decisions/AGP_later.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGP_gauge"
+        texturefile = "gfx/interface/decisions/AGP_gauge.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGP_games"
+        texturefile = "gfx/interface/decisions/AGP_games.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGP_tea"
+        texturefile = "gfx/interface/decisions/AGP_tea.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGP_alarm"
+        texturefile = "gfx/interface/decisions/AGP_alarm.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGP_tea"
+        texturefile = "gfx/interface/ideas/AGP_tea.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGP_games"
+        texturefile = "gfx/interface/ideas/AGP_games.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGP_alarm"
+        texturefile = "gfx/interface/ideas/AGP_alarm.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_category_AGP_c_box"
+        texturefile = "gfx/interface/decisions/AGP_box.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_scene_alarm"
+        texturefile = "gfx/event_pictures/AGP_alarm.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_scene_box"
+        texturefile = "gfx/event_pictures/AGP_box.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_scene_games"
+        texturefile = "gfx/event_pictures/AGP_games.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_scene_gauge"
+        texturefile = "gfx/event_pictures/AGP_gauge.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_scene_later"
+        texturefile = "gfx/event_pictures/AGP_later.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_scene_paw"
+        texturefile = "gfx/event_pictures/AGP_paw.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_scene_phone"
+        texturefile = "gfx/event_pictures/AGP_phone.dds"
+    }
+    spriteType = {
+        name = "GFX_AGP_scene_tea"
+        texturefile = "gfx/event_pictures/AGP_tea.dds"
+    }
+}

@@ -1,0 +1,15 @@
+AGP_active = {
+    AGM_vlad_in_charge = yes
+    has_completed_focus = AUR_m_box
+    has_country_flag = AGP_opened
+}
+
+AGP_free = {
+    AGP_active = yes
+    has_active_mission = AGP_deadline
+    NOT = { has_country_flag = AGP_later }
+    NOT = { has_country_flag = AGP_games }
+    NOT = { has_country_flag = AGP_tea }
+    NOT = { has_country_flag = AGP_regular }
+    NOT = { has_country_flag = AGP_answer }
+}
