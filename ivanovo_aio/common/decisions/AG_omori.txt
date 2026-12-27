@@ -1,0 +1,97 @@
+AGP_club = {
+    AGP_deadline = {
+        icon = AGP_alarm
+        priority = 110
+        allowed = { original_tag = AUR }
+        activation = { AGP_active = yes }
+        visible = { AGP_active = yes }
+        available = { hidden_trigger = { always = no } }
+        cancel_trigger = { AGP_active = no }
+        fire_only_once = no
+        selectable_mission = no
+        # HOI4 1.20 counts day zero as well. 69 + the expiry tick = 70 calendar days.
+        days_mission_timeout = 69
+        timeout_effect = {
+            custom_effect_tooltip = AGP_timeout_tt
+            hidden_effect = {
+                AGP_timeout = yes
+                if = { limit = { AGP_active = yes } activate_mission = AGP_deadline }
+            }
+        }
+    }
+    AGP_d_later = {
+        icon = AGP_later
+        priority = 100
+        allowed = { original_tag = AUR }
+        cost = 0
+        visible = { AGP_free = yes has_completed_focus = AUR_m_later }
+        available = { AGP_free = yes has_completed_focus = AUR_m_later }
+        complete_effect = {
+            custom_effect_tooltip = AGP_plan_later
+            hidden_effect = { AGP_book_later = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    AGP_d_games = {
+        icon = AGP_games
+        priority = 99
+        allowed = { original_tag = AUR }
+        cost = 0
+        visible = { AGP_free = yes has_completed_focus = AUR_m_games }
+        available = { AGP_free = yes has_completed_focus = AUR_m_games }
+        complete_effect = {
+            custom_effect_tooltip = AGP_plan_games
+            hidden_effect = { AGP_book_games = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    AGP_d_tea = {
+        icon = AGP_tea
+        priority = 98
+        allowed = { original_tag = AUR }
+        cost = 0
+        visible = { AGP_free = yes has_completed_focus = AUR_m_tea }
+        available = { AGP_free = yes has_completed_focus = AUR_m_tea }
+        complete_effect = {
+            custom_effect_tooltip = AGP_plan_tea
+            hidden_effect = { AGP_book_tea = yes }
+        }
+        ai_will_do = { factor = 3 }
+    }
+    AGP_d_regular = {
+        icon = AGP_alarm
+        priority = 97
+        allowed = { original_tag = AUR }
+        cost = 0
+        visible = { AGP_free = yes has_completed_focus = AUR_m_tea has_country_flag = AGP_tea_seen }
+        available = { AGP_free = yes has_completed_focus = AUR_m_tea has_country_flag = AGP_tea_seen }
+        complete_effect = {
+            custom_effect_tooltip = AGP_plan_regular
+            hidden_effect = { AGP_schedule = yes }
+        }
+        ai_will_do = { factor = 8 }
+    }
+    AGP_d_unplug = {
+        icon = AGP_alarm
+        priority = 96
+        allowed = { original_tag = AUR }
+        cost = 0
+        visible = { has_country_flag = AGP_regular }
+        available = { has_country_flag = AGP_regular }
+        complete_effect = {
+            custom_effect_tooltip = AGP_plan_unplug
+            hidden_effect = { clr_country_flag = AGP_regular }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    AGP_d_ledger = {
+        icon = AGP_gauge
+        priority = 25
+        allowed = { original_tag = AUR }
+        visible = { has_completed_focus = AUR_m_gauge }
+        cost = 0
+        available = { custom_trigger_tooltip = { tooltip = AGP_read_tt NOT = { has_country_flag = AGK_visible } } }
+        complete_effect = { country_event = { id = ag_vlad.95 } }
+        ai_will_do = { factor = 0 }
+    }
+}

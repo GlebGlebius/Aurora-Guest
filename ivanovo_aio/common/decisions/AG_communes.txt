@@ -10,7 +10,7 @@ AG_vlad_desk = {
         ai_will_do = { factor = 1 }
     }
     AG_vlad_omori = {
-        icon = generic_political_discourse
+        icon = AGP_box
         allowed = { original_tag = AUR }
         visible = { has_country_flag = AG_seated_hop has_government = ag_communes }
         cost = 15

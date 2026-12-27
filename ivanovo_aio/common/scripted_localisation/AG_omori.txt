@@ -1,0 +1,16 @@
+defined_text = {
+    name = GetAGPPlan
+    text = { trigger = { has_country_flag = AGP_answer } localization_key = AGP_pending }
+    text = { trigger = { has_country_flag = AGP_regular } localization_key = AGP_schedule_label }
+    text = { trigger = { has_country_flag = AGP_tea } localization_key = AGP_tea_label }
+    text = { trigger = { has_country_flag = AGP_later } localization_key = AGP_later_label }
+    text = { trigger = { has_country_flag = AGP_games } localization_key = AGP_games_label }
+    text = { localization_key = AGP_idle_label }
+}
+defined_text = {
+    name = GetAGPOutcome
+    text = { trigger = { has_country_flag = AGP_answer } localization_key = AGP_wait }
+    text = { trigger = { OR = { has_country_flag = AGP_tea has_country_flag = AGP_regular } } localization_key = AGP_recover }
+    text = { trigger = { OR = { check_variable = { agp_patience < 2 } AND = { check_variable = { agp_patience < 3 } OR = { has_country_flag = AGP_later has_country_flag = AGP_games } } } } localization_key = AGP_risk }
+    text = { localization_key = AGP_safe }
+}

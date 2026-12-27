@@ -1,0 +1,87 @@
+AGP_open = {
+    if = {
+        limit = { NOT = { has_country_flag = AGP_opened } }
+        set_country_flag = AGP_opened
+        set_variable = { agp_promises = 1 }
+        set_variable = { agp_patience = 3 }
+        set_variable = { agp_round = 0 }
+        set_variable = { agp_story = 0 }
+        activate_mission = AGP_deadline
+    }
+}
+
+# Each interval has one plan. A standing tea date can be cancelled until the deadline.
+AGP_book_later = {
+    if = {
+        limit = { AGP_free = yes has_completed_focus = AUR_m_later }
+        set_country_flag = AGP_later
+        add_political_power = 15
+    }
+}
+AGP_book_games = {
+    if = {
+        limit = { AGP_free = yes has_completed_focus = AUR_m_games }
+        set_country_flag = AGP_games
+        army_experience = 8
+    }
+}
+AGP_book_tea = {
+    if = {
+        limit = { AGP_free = yes has_completed_focus = AUR_m_tea }
+        set_country_flag = AGP_tea
+    }
+}
+AGP_schedule = {
+    if = {
+        limit = { AGP_free = yes has_completed_focus = AUR_m_tea has_country_flag = AGP_tea_seen }
+        set_country_flag = AGP_regular
+    }
+}
+
+# The alarm always expires. No script ever marks the game complete.
+AGP_timeout = {
+    if = {
+        limit = { AGP_active = yes }
+        add_to_variable = { agp_promises = 1 }
+        add_to_variable = { agp_round = 1 }
+        if = {
+            limit = { OR = { has_country_flag = AGP_tea has_country_flag = AGP_regular } }
+            if = { limit = { check_variable = { agp_patience < 3 } } add_to_variable = { agp_patience = 1 } }
+            if = {
+                limit = { NOT = { has_country_flag = AGP_regular } }
+                set_country_flag = AGP_tea_seen
+                country_event = { id = ag_vlad.92 }
+            }
+        }
+        else = {
+            subtract_from_variable = { agp_patience = 1 }
+            if = {
+                limit = { OR = { has_country_flag = AGP_later has_country_flag = AGP_games } }
+                subtract_from_variable = { agp_patience = 1 }
+            }
+            if = {
+                limit = { check_variable = { agp_patience < 1 } }
+                set_variable = { agp_patience = 0 }
+                set_country_flag = AGP_answer
+                country_event = { id = ag_vlad.91 }
+            }
+            else_if = {
+                limit = { check_variable = { agp_story = 0 } }
+                set_variable = { agp_story = 1 }
+                country_event = { id = ag_vlad.90 }
+            }
+            else_if = {
+                limit = { check_variable = { agp_story = 1 } }
+                set_variable = { agp_story = 2 }
+                country_event = { id = ag_vlad.93 }
+            }
+            else = {
+                set_variable = { agp_story = 0 }
+                country_event = { id = ag_vlad.94 }
+            }
+        }
+        clr_country_flag = AGP_later
+        clr_country_flag = AGP_games
+        clr_country_flag = AGP_tea
+    }
+}

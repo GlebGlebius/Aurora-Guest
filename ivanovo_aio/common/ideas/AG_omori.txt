@@ -1,0 +1,22 @@
+ideas = {
+    country = {
+        AGP_arcade = {
+            picture = AGP_games
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { army_morale_factor = 0.06 }
+        }
+        AGP_kettle = {
+            picture = AGP_tea
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = 0.03 }
+        }
+        AGP_ringing = {
+            picture = AGP_alarm
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = -0.03 }
+        }
+    }
+}
