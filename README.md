@@ -2,7 +2,7 @@
 
 Сюжетный мод для Hearts of Iron IV. Советский Союз даёт Ивановской области полную автономию. Учёные Ивановского университета ловят сигнал из космоса, а через неделю посреди города садится аварийная межгалактическая станция развлечений «Аврора».
 
-**[Скачать 0.9.4 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.4.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
+**[Скачать 0.9.5 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.5.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
 
 ## Установка
 
@@ -30,6 +30,7 @@
 
 | Версия | Изменения | Скачать |
 | --- | --- | --- |
+| [v0.9.5](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.5) | На экранах загрузки появилось ещё 13 цитат друзей. Теперь их 31 | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.5.zip) |
 | [v0.9.4](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.4) | «Вскораблиться» на Владовом языке в двух событиях | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.4.zip) |
 | [v0.9.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.3) | Необязательный фокус Волчка «Потребовать Гродно», ультиматум и перенос столицы | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.3.zip) |
 | [v0.9.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.2) | Пять новых картин для загрузки и меню, крылатый логотип Aurora Guest | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.2.zip) |
@@ -96,5 +97,6 @@
 | [0.5.9](https://github.com/GlebGlebius/Aurora-Guest/tree/41bfa5e90730662c29f1cd9ae6ecdf1c57dce274) | [0.10.2](https://github.com/GlebGlebius/Aurora-Guest/tree/939c555ee9c43eaf186d48ca7693a5e68d581b2f) | [v0.9.2](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.2) | Добавлены пять новых фонов и крылатый логотип Aurora Guest |
 | [0.6.0](https://github.com/GlebGlebius/Aurora-Guest/tree/d2df2c06e5422042c67947f21f669409e25bfab0) | [0.10.3](https://github.com/GlebGlebius/Aurora-Guest/tree/d74d0b4bb428e007712bf2320068a26c76707d78) | [v0.9.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.3) | Добавлен необязательный фокус Волчка «Потребовать Гродно» |
 | [0.6.1](https://github.com/GlebGlebius/Aurora-Guest/tree/2b1ef33f0f0bf1e6cf91d9c402c214eee9281e9c) | [0.10.4](https://github.com/GlebGlebius/Aurora-Guest/tree/366dc4b4dbd810dab1d38ac6a467cb4e1a76e92e) | [v0.9.4](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.4) | Добавлено слово «вскораблиться» в две сцены пути Влада |
+| [0.6.2](https://github.com/GlebGlebius/Aurora-Guest/tree/f192057b6fe195b02c35a319984186a07179d9f7) | [0.10.5](https://github.com/GlebGlebius/Aurora-Guest/tree/c14a3daccaa7b98b5850c67fb5b40f1df90e738c) | [v0.9.5](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.5) | На экраны загрузки добавлены 13 новых цитат друзей |
 
 </details>
