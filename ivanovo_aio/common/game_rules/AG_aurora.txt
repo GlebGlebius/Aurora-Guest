@@ -1,0 +1,24 @@
+AUR_ai_behavior = {
+    name = "AUR_AI_BEHAVIOR"
+    group = "RULE_GROUP_AI_BEHAVIOR"
+    default = {
+        name = DEFAULT
+        text = "RULE_OPTION_DEFAULT"
+        desc = "AG_RULE_CAPTAIN_DEFAULT_DESC"
+    }
+    option = {
+        name = AUR_VLAD
+        text = "AG_RULE_CAPTAIN_VLAD"
+        desc = "AG_RULE_CAPTAIN_VLAD_DESC"
+    }
+    option = {
+        name = AUR_WOL4OK
+        text = "AG_RULE_CAPTAIN_WOL4OK"
+        desc = "AG_RULE_CAPTAIN_WOL4OK_DESC"
+    }
+    option = {
+        name = RANDOM
+        text = "RULE_OPTION_RANDOM"
+        desc = "AG_RULE_CAPTAIN_RANDOM_DESC"
+    }
+}
