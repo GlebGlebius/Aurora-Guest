@@ -2,7 +2,7 @@
 
 Сюжетный мод для Hearts of Iron IV. Советский Союз даёт Ивановской области полную автономию. Учёные Ивановского университета ловят сигнал из космоса, а через неделю посреди города садится аварийная межгалактическая станция развлечений «Аврора».
 
-**[Скачать 0.10.5 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.5.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
+**[Скачать 0.10.6 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.6.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
 
 ## Установка
 
@@ -12,6 +12,8 @@
 4. Запустите Hearts of Iron IV версии **1.20.x**, выберите 1936 год и Автономную Ивановскую Область.
 
 ## С чего начать
+
+Перед стартом откройте «Пользовательские правила». В разделе «Поведение ИИ» найдите «Аврору» и выберите Влада, Волчка или жеребьёвку с равными шансами. По умолчанию ИИ решает сам. Если вы играете за Аврору, выбор капитана остаётся за вами. Ползунок «Усилить Аврору» находится в разделе «Усиления великих наций» под Китаем.
 
 Дойдите до фокуса «Сигнал из космоса». Во время высадки можно остаться за Иваново или перейти на сторону «Авроры». На станции после «Долой капитана!» доступны пути Волчка и Влада. У Влада часть задач выполняется через решения, в том числе управление реактором и доставка груза.
 
@@ -30,6 +32,7 @@
 
 | Версия | Изменения | Скачать |
 | --- | --- | --- |
+| [v0.10.6](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.6) | Выбор пути Авроры для ИИ и ползунок усиления в правилах партии | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.6.zip) |
 | [v0.10.5](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.5) | На экранах загрузки появилось ещё 13 цитат друзей. Теперь их 31 | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.5.zip) |
 | [v0.10.4](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.4) | «Вскораблиться» на Владовом языке в двух событиях | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.4.zip) |
 | [v0.10.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.3) | Необязательный фокус Волчка «Потребовать Гродно», ультиматум и перенос столицы | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.3.zip) |
@@ -86,5 +89,6 @@
 | [0.6.0](https://github.com/GlebGlebius/Aurora-Guest/tree/d2df2c06e5422042c67947f21f669409e25bfab0) | [v0.10.3](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.3) | Добавлен необязательный фокус Волчка «Потребовать Гродно» |
 | [0.6.1](https://github.com/GlebGlebius/Aurora-Guest/tree/2b1ef33f0f0bf1e6cf91d9c402c214eee9281e9c) | [v0.10.4](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.4) | Добавлено слово «вскораблиться» в две сцены пути Влада |
 | [0.6.2](https://github.com/GlebGlebius/Aurora-Guest/tree/f192057b6fe195b02c35a319984186a07179d9f7) | [v0.10.5](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.5) | На экраны загрузки добавлены 13 новых цитат друзей |
+| [0.6.3](https://github.com/GlebGlebius/Aurora-Guest/tree/1d36924e9cee31460c30ccb0aeed18282993a5f7) | [v0.10.6](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.6) | В правила партии добавлены выбор пути Авроры для ИИ и ползунок усиления |
 
 </details>

@@ -126,7 +126,17 @@ focus_tree = {
         ai_will_do = { factor = 10 }
         completion_reward = {
             custom_effect_tooltip = AG_election_tt
-            hidden_effect = { AG_seat_election = yes }
+            hidden_effect = {
+                AG_seat_election = yes
+                # Roll once at the election, never on a focus weight refresh.
+                if = {
+                    limit = { is_ai = yes has_game_rule = { rule = AUR_ai_behavior option = RANDOM } }
+                    random_list = {
+                        50 = { set_country_flag = AG_ai_elect_vlad }
+                        50 = { set_country_flag = AG_ai_elect_wol4ok }
+                    }
+                }
+            }
             add_political_power = 80
             hidden_effect = { set_country_flag = AG_coup_result mark_focus_tree_layout_dirty = yes }
             country_event = { id = ag_bridge.70 }
@@ -217,7 +227,16 @@ focus_tree = {
         mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_freedom focus = AUR_bite }
         search_filters = { FOCUS_FILTER_INDUSTRY }
         available = { has_country_flag = AG_seated_election }
-        ai_will_do = { factor = 10 }
+        ai_will_do = {
+            factor = 10
+            modifier = {
+                factor = 0
+                OR = {
+                    has_game_rule = { rule = AUR_ai_behavior option = AUR_WOL4OK }
+                    has_country_flag = AG_ai_elect_wol4ok
+                }
+            }
+        }
         completion_reward = {
             custom_effect_tooltip = AG_hop_tt
             custom_effect_tooltip = AG_captain_cabinet_tt
@@ -268,7 +287,16 @@ focus_tree = {
         mutually_exclusive = { focus = AUR_pilot focus = AUR_peace focus = AUR_hop focus = AUR_freedom }
         available = { has_country_flag = AG_seated_election NOT = { has_country_flag = AG_wol4ok_barred } }
         search_filters = { FOCUS_FILTER_INDUSTRY }
-        ai_will_do = { factor = 10 }
+        ai_will_do = {
+            factor = 10
+            modifier = {
+                factor = 0
+                OR = {
+                    has_game_rule = { rule = AUR_ai_behavior option = AUR_VLAD }
+                    has_country_flag = AG_ai_elect_vlad
+                }
+            }
+        }
         completion_reward = {
             custom_effect_tooltip = AG_bite_tt
             custom_effect_tooltip = AG_wolf_branch_tt
