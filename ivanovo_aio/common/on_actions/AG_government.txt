@@ -1,0 +1,20 @@
+on_actions = {
+    on_ruling_party_change = {
+        effect = {
+            if = {
+                limit = {
+                    OR = { tag = AUR tag = AIO tag = SUS }
+                    NOT = { has_country_flag = AG_restoring_party }
+                }
+                set_country_flag = AG_restoring_party
+                AG_protect_story_government = yes
+                clr_country_flag = AG_restoring_party
+            }
+        }
+    }
+
+    # Also repair saves and changes that bypass the ruling-party callback.
+    on_daily_AUR = { effect = { AG_protect_bridge = yes } }
+    on_daily_AIO = { effect = { AG_protect_story_government = yes } }
+    on_daily_SUS = { effect = { AG_protect_story_government = yes } }
+}

@@ -1,0 +1,13 @@
+scripted_gui = {
+    AG_grodno_ultimatum = {
+        context_type = player_context
+        window_name = "AG_grodno_window"
+        visible = { AG_grodno_can_reply = yes NOT = { has_country_flag = AG_grodno_folded } }
+        ai_enabled = { always = no }
+        effects = {
+            AGG_fold_click = { hidden_effect = { set_country_flag = AG_grodno_folded } }
+            AGG_yes_click = { hidden_effect = { AG_grodno_accept_reply = yes } }
+            AGG_no_click = { hidden_effect = { AG_grodno_decline_reply = yes } }
+        }
+    }
+}

@@ -146,20 +146,8 @@ country_event = {
     desc = ag_wolf.9.d
     picture = GFX_AG_wolf_scene_grodno
     is_triggered_only = yes
-    immediate = { hidden_effect = { AGK_choice_begin = yes } }
-
-    option = {
-        name = ag_wolf.9.a
-        ai_chance = { factor = 50 }
-        custom_effect_tooltip = AG_grodno_cede_tt
-        hidden_effect = { AG_grodno_cede = yes }
-    }
-    option = {
-        name = ag_wolf.9.b
-        ai_chance = { factor = 50 }
-        custom_effect_tooltip = AG_grodno_refuse_tt
-        hidden_effect = { AG_grodno_refuse = yes }
-    }
+    hidden = yes
+    immediate = { AG_grodno_receive = yes }
 }
 
 country_event = {

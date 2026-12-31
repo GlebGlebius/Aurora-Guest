@@ -1,0 +1,29 @@
+AG_grodno_dispatch = {
+    AG_grodno_read = {
+        icon = generic_political_discourse
+        visible = { AG_grodno_can_reply = yes has_country_flag = AG_grodno_folded }
+        cost = 0
+        complete_effect = { hidden_effect = { clr_country_flag = AG_grodno_folded } }
+        ai_will_do = { factor = 0 }
+    }
+    AG_grodno_accept = {
+        icon = generic_political_discourse
+        visible = { AG_grodno_can_reply = yes }
+        cost = 0
+        complete_effect = {
+            custom_effect_tooltip = AG_grodno_cede_tt
+            hidden_effect = { AG_grodno_accept_reply = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    AG_grodno_decline = {
+        icon = generic_political_discourse
+        visible = { AG_grodno_can_reply = yes }
+        cost = 0
+        complete_effect = {
+            custom_effect_tooltip = AG_grodno_refuse_tt
+            hidden_effect = { AG_grodno_decline_reply = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

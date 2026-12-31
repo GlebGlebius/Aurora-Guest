@@ -50,6 +50,16 @@ AG_wolf_inventory = {
 # 3393 is the city (the largest VP in 95). State 95 runs east to the
 # 1936 Soviet border at 9236 / 11216. Its owner may not hold the city.
 AG_grodno_send = {
+    set_country_flag = AG_grodno_delivered
+    if = {
+        limit = { has_country_flag = AG_grodno_waiting }
+        clr_country_flag = AG_grodno_waiting
+        every_country = {
+            limit = { has_country_flag = AG_grodno_offer }
+            clr_country_flag = AG_grodno_offer
+            clr_country_flag = AG_grodno_folded
+        }
+    }
     if = {
         limit = { controls_province = 3393 }
         set_country_flag = AG_grodno_pending
@@ -60,9 +70,40 @@ AG_grodno_send = {
     }
 }
 
+# The player sees a dedicated two-option window even with event popups off.
+# Keep the AI roll in a single place, including a mid-game controller change.
+AG_grodno_receive = {
+    if = {
+        limit = { is_ai = yes }
+        random_list = {
+            50 = { AG_grodno_cede = yes }
+            50 = { AG_grodno_refuse = yes }
+        }
+    }
+    else = {
+        AUR = { set_country_flag = AG_grodno_waiting }
+        set_country_flag = AG_grodno_offer
+        clr_country_flag = AG_grodno_folded
+    }
+}
+
+AG_grodno_close = {
+    clr_country_flag = AG_grodno_offer
+    clr_country_flag = AG_grodno_folded
+    AUR = { clr_country_flag = AG_grodno_waiting }
+}
+
+# Both the report and the decisions use these guards against a second click.
+AG_grodno_accept_reply = {
+    if = { limit = { AG_grodno_can_reply = yes } AG_grodno_cede = yes }
+}
+AG_grodno_decline_reply = {
+    if = { limit = { AG_grodno_can_reply = yes } AG_grodno_refuse = yes }
+}
+
 # The city can change hands while a human player considers the ultimatum.
 AG_grodno_cede = {
-    AGK_choice_end = yes
+    AG_grodno_close = yes
     if = {
         limit = { country_exists = AUR controls_province = 3393 }
         AUR = {
@@ -80,7 +121,7 @@ AG_grodno_cede = {
 # Scope is the country that refused. A territorial goal against an
 # occupier who does not own the requested state would be invalid.
 AG_grodno_refuse = {
-    AGK_choice_end = yes
+    AG_grodno_close = yes
     if = {
         limit = { country_exists = AUR controls_province = 3393 }
         AUR = {

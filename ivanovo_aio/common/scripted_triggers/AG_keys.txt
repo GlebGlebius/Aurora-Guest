@@ -1,4 +1,5 @@
 AGK_uncovered = {
+    OR = { NOT = { has_country_flag = AG_grodno_offer } has_country_flag = AG_grodno_folded NOT = { country_exists = AUR } }
     NOT = { has_country_flag = AGK_choosing }
     NOT = { has_country_flag = AG_final_screen }
     NOT = { has_country_flag = AG_end_vlad_screen }

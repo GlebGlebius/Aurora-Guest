@@ -1,6 +1,30 @@
 on_actions = {
     on_daily_AUR = {
         effect = {
+            # Migrate existing expeditions without pulling them out of the war.
+            if = {
+                limit = {
+                    has_country_flag = AG_seated_bite
+                    has_country_flag = AG_susi_deployed
+                    has_war_with = SOV
+                    country_exists = SUS
+                    SUS = { is_subject_of = AUR }
+                }
+                if = {
+                    limit = {
+                        SUS = {
+                            NOT = { has_autonomy_state = autonomy_ag_susi }
+                            NOT = { has_autonomy_state = autonomy_integrated_puppet }
+                        }
+                    }
+                    AG_susi_status = yes
+                }
+                # Direct autonomy rewards can bypass the passive gain modifier.
+                if = {
+                    limit = { SUS = { compare_autonomy_progress_ratio > 0.90 } }
+                    SUS = { add_autonomy_ratio = { value = -0.50 localization = autonomy_ag_susi } }
+                }
+            }
             if = {
                 limit = {
                     has_country_flag = AG_susi_deployed

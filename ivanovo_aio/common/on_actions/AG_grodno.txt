@@ -13,6 +13,40 @@ on_actions = {
                 if = { limit = { 95 = { is_claimed_by = AUR } } remove_state_claim = 95 }
                 add_state_core = 95
             }
+            # Recover a pending native choice from 0.9.7 once. A settled
+            # demand must never be resent after a later change of control.
+            if = {
+                limit = {
+                    has_completed_focus = AUR_wolf_grodno
+                    NOT = { has_country_flag = AG_grodno_delivered }
+                }
+                set_country_flag = AG_grodno_delivered
+                if = {
+                    limit = {
+                        NOT = { has_country_flag = AG_grodno_pending }
+                        NOT = { owns_state = 95 }
+                        NOT = { controls_province = 3393 }
+                    }
+                    var:global.province_controllers^3393 = {
+                        if = {
+                            limit = { is_ai = no has_country_flag = AGK_choosing }
+                            AGK_choice_end = yes
+                            AG_grodno_receive = yes
+                        }
+                    }
+                }
+            }
+            if = {
+                limit = { has_country_flag = AG_grodno_waiting }
+                if = {
+                    limit = {
+                        var:global.province_controllers^3393 = {
+                            OR = { is_ai = yes NOT = { has_country_flag = AG_grodno_offer } }
+                        }
+                    }
+                    AG_grodno_send = yes
+                }
+            }
             if = {
                 limit = { has_country_flag = AG_grodno_pending }
                 AG_grodno_check_capital = yes

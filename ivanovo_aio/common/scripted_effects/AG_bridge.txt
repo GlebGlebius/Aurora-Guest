@@ -46,8 +46,8 @@ AG_seat_pilot = {
         retire_character = AUR_ballot
     }
     AG_end_advisory_cyberfox = yes
-    AG_government_pilot = yes
     set_country_flag = AG_seated_pilot
+    AG_government_pilot = yes
     set_country_flag = AG_choice_final
 }
 AG_seat_peace = {
@@ -74,8 +74,8 @@ AG_seat_peace = {
         retire_character = AUR_ballot
     }
     AG_end_advisory_kreinch = yes
-    AG_government_peace = yes
     set_country_flag = AG_seated_peace
+    AG_government_peace = yes
     set_country_flag = AG_choice_final
 }
 AG_seat_hop = {
@@ -102,8 +102,8 @@ AG_seat_hop = {
         retire_character = AUR_ballot
     }
     AG_end_advisory_vladvll = yes
-    AG_government_hop = yes
     set_country_flag = AG_seated_hop
+    AG_government_hop = yes
     AG_seat_mark = yes
     set_country_flag = AG_choice_final
 }
@@ -131,8 +131,8 @@ AG_seat_freedom = {
         retire_character = AUR_ballot
     }
     AG_end_advisory_gleb = yes
-    AG_government_freedom = yes
     set_country_flag = AG_seated_freedom
+    AG_government_freedom = yes
     set_country_flag = AG_choice_final
 }
 AG_seat_bite = {
@@ -161,8 +161,8 @@ AG_seat_bite = {
             retire_character = AUR_ballot
         }
         AG_end_advisory_wol4ok = yes
-        AG_government_bite = yes
         set_country_flag = AG_seated_bite
+        AG_government_bite = yes
         set_country_flag = AG_choice_final
     }
 }
@@ -205,5 +205,53 @@ AG_seat_mark = {
             NOT = { has_idea = AUR_mark }
         }
         activate_advisor = AUR_mark
+    }
+}
+
+# Seat flags are set before set_politics. A legitimate election therefore
+# already matches the new government when on_ruling_party_change fires.
+AG_protect_bridge = {
+    if = {
+        limit = { has_country_flag = AG_seated_pilot }
+        if = { limit = { NOT = { has_government = ag_technocratic } } AG_government_pilot = yes }
+    }
+    else_if = {
+        limit = { has_country_flag = AG_seated_peace }
+        if = { limit = { NOT = { has_government = ag_nonaligned } } AG_government_peace = yes }
+    }
+    else_if = {
+        limit = { has_country_flag = AG_seated_hop }
+        if = { limit = { NOT = { has_government = ag_communes } } AG_government_hop = yes }
+    }
+    else_if = {
+        limit = { has_country_flag = AG_seated_freedom }
+        if = { limit = { NOT = { has_government = ag_peace_democracy } } AG_government_freedom = yes }
+    }
+    else_if = {
+        limit = { has_country_flag = AG_seated_bite }
+        if = { limit = { NOT = { has_government = ag_free_market } } AG_government_bite = yes }
+    }
+    # Kirill, the interim election and the dialogue branch.
+    else_if = {
+        limit = { NOT = { has_government = neutrality } }
+        set_popularities = { neutrality = 100 }
+        set_politics = { ruling_party = neutrality elections_allowed = no }
+    }
+}
+
+AG_protect_story_government = {
+    if = {
+        limit = { tag = AUR }
+        AG_protect_bridge = yes
+    }
+    else_if = {
+        limit = { tag = AIO has_idea = AG_experiment NOT = { has_government = communism } }
+        set_popularities = { communism = 100 }
+        set_politics = { ruling_party = communism elections_allowed = no }
+    }
+    else_if = {
+        limit = { tag = SUS is_subject_of = AUR AUR = { has_country_flag = AG_susi_deployed } NOT = { has_government = neutrality } }
+        set_popularities = { neutrality = 100 }
+        set_politics = { ruling_party = neutrality elections_allowed = no }
     }
 }

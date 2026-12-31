@@ -1,0 +1,7 @@
+AG_grodno_can_reply = {
+    has_country_flag = AG_grodno_offer
+    is_ai = no
+    controls_province = 3393
+    country_exists = AUR
+    AUR = { has_country_flag = AG_grodno_waiting }
+}

@@ -1,0 +1,6 @@
+AG_grodno_dispatch = {
+    icon = generic_political_actions
+    priority = 1000
+    visible_when_empty = no
+    visible = { AG_grodno_can_reply = yes }
+}

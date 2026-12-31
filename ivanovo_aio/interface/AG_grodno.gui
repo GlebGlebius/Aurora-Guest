@@ -1,0 +1,113 @@
+guiTypes = {
+    containerWindowType = {
+        name = "AG_grodno_window"
+        orientation = CENTER
+        position = { x = -290 y = -282 }
+        size = { width = 581 height = 565 }
+        moveable = yes
+        show_sound = event_popup
+        hide_sound = menu_close_window
+        background = {
+            name = "Background"
+            spriteType = "GFX_tiled_window_transparent"
+        }
+        iconType = {
+            name = "AGG_top"
+            spriteType = "GFX_event_report_top_win"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        containerWindowType = {
+            name = "AGG_paper"
+            position = { x = 0 y = 121 }
+            size = { width = 580 height = 238 }
+            background = {
+                name = "Background"
+                quadTextureSprite = "GFX_event_report_tileable_midsection"
+            }
+        }
+        iconType = {
+            name = "AGG_bottom"
+            spriteType = "GFX_event_report_bottom_win"
+            position = { x = 0 y = 359 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "AGG_photo"
+            spriteType = "GFX_AG_wolf_scene_grodno"
+            position = { x = 5 y = 364 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "AGG_clip"
+            spriteType = "GFX_event_pic_clip"
+            position = { x = -3 y = 394 }
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "AGG_heading"
+            text = "ag_wolf.9.t"
+            position = { x = 14 y = 70 }
+            maxWidth = 551
+            maxHeight = 36
+            font = "hoi4_typewriter22"
+            format = center
+            vertical_alignment = top
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "AGG_story"
+            text = "ag_wolf.9.d"
+            position = { x = 31 y = 121 }
+            maxWidth = 512
+            maxHeight = 234
+            font = "hoi4_typewriter16"
+            format = left
+            vertical_alignment = top
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "AGG_fold"
+            position = { x = 10 y = 45 }
+            spriteType = "GFX_event_button_minimize"
+            clicksound = click_default
+            pdx_tooltip = "AG_grodno_fold_tt"
+        }
+        buttonType = {
+            name = "AGG_yes"
+            position = { x = 215 y = 358 }
+            quadTextureSprite = "GFX_event_option_entry"
+            pdx_tooltip = "AG_grodno_cede_tt"
+            clicksound = click_ok
+        }
+        instantTextBoxType = {
+            name = "AGG_caption_yes"
+            text = "ag_wolf.9.a"
+            position = { x = 220 y = 358 }
+            maxWidth = 340
+            maxHeight = 40
+            font = "hoi_20bs"
+            format = center
+            vertical_alignment = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "AGG_no"
+            position = { x = 215 y = 406 }
+            quadTextureSprite = "GFX_event_option_entry"
+            pdx_tooltip = "AG_grodno_refuse_tt"
+            clicksound = click_ok
+        }
+        instantTextBoxType = {
+            name = "AGG_caption_no"
+            text = "ag_wolf.9.b"
+            position = { x = 220 y = 406 }
+            maxWidth = 340
+            maxHeight = 40
+            font = "hoi_20bs"
+            format = center
+            vertical_alignment = center
+            alwaystransparent = yes
+        }
+    }
+}

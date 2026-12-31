@@ -40,7 +40,7 @@ AG_susi_campaign = {
         transfer_state = 260
         set_capital = { state = 260 remember_old_capital = no }
     }
-    set_autonomy = { target = SUS autonomy_state = autonomy_puppet freedom_level = 0.50 }
+    AG_susi_status = yes
     SUS = {
         set_politics = { ruling_party = neutrality elections_allowed = no }
         set_popularities = { neutrality = 100 }
@@ -71,4 +71,13 @@ AG_susi_campaign = {
     }
     SOV = { add_ideas = AG_final_half_price }
     set_country_flag = AG_susi_deployed
+}
+
+AG_susi_status = {
+    set_autonomy = {
+        target = SUS
+        autonomy_state = autonomy_ag_susi
+        freedom_level = 0.50
+        end_wars = no
+    }
 }
