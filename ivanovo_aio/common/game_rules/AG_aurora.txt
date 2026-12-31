@@ -17,6 +17,11 @@ AUR_ai_behavior = {
         desc = "AG_RULE_CAPTAIN_WOL4OK_DESC"
     }
     option = {
+        name = AUR_KREINCH
+        text = "AG_RULE_CAPTAIN_KREINCH"
+        desc = "AG_RULE_CAPTAIN_KREINCH_DESC"
+    }
+    option = {
         name = RANDOM
         text = "RULE_OPTION_RANDOM"
         desc = "AG_RULE_CAPTAIN_RANDOM_DESC"

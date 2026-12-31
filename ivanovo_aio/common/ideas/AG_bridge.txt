@@ -18,6 +18,12 @@ ideas = {
             removal_cost = -1
             modifier = { stability_factor = 0.08 political_power_gain = 0.15 }
         }
+        AGKre_minute = {
+            picture = AGKre_minute
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = 0.03 political_power_gain = 0.10 }
+        }
         AG_course_hop = {
             picture = AG_bridge_hop
             allowed = { original_tag = AUR }

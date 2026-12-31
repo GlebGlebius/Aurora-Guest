@@ -1,0 +1,162 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AGKre_apron"
+        texturefile = "gfx/interface/goals/AGKre_apron.dds"
+    }
+    spriteType = {
+        name = "GFX_AGKre_apron_shine"
+        texturefile = "gfx/interface/goals/AGKre_apron.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGKre_apron.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGKre_page_apron"
+        texturefile = "gfx/event_pictures/AGKre_page_apron.dds"
+    }
+    spriteType = {
+        name = "GFX_AGKre_keys"
+        texturefile = "gfx/interface/goals/AGKre_keys.dds"
+    }
+    spriteType = {
+        name = "GFX_AGKre_keys_shine"
+        texturefile = "gfx/interface/goals/AGKre_keys.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGKre_keys.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGKre_page_keys"
+        texturefile = "gfx/event_pictures/AGKre_page_keys.dds"
+    }
+    spriteType = {
+        name = "GFX_AGKre_shift"
+        texturefile = "gfx/interface/goals/AGKre_shift.dds"
+    }
+    spriteType = {
+        name = "GFX_AGKre_shift_shine"
+        texturefile = "gfx/interface/goals/AGKre_shift.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGKre_shift.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGKre_page_shift"
+        texturefile = "gfx/event_pictures/AGKre_page_shift.dds"
+    }
+    spriteType = {
+        name = "GFX_AGKre_dissent"
+        texturefile = "gfx/interface/goals/AGKre_dissent.dds"
+    }
+    spriteType = {
+        name = "GFX_AGKre_dissent_shine"
+        texturefile = "gfx/interface/goals/AGKre_dissent.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGKre_dissent.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGKre_page_dissent"
+        texturefile = "gfx/event_pictures/AGKre_page_dissent.dds"
+    }
+    spriteType = {
+        name = "GFX_AGKre_stream"
+        texturefile = "gfx/interface/goals/AGKre_stream.dds"
+    }
+    spriteType = {
+        name = "GFX_AGKre_stream_shine"
+        texturefile = "gfx/interface/goals/AGKre_stream.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGKre_stream.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGKre_page_stream"
+        texturefile = "gfx/event_pictures/AGKre_page_stream.dds"
+    }
+    spriteType = {
+        name = "GFX_AGKre_whistle"
+        texturefile = "gfx/interface/goals/AGKre_whistle.dds"
+    }
+    spriteType = {
+        name = "GFX_AGKre_whistle_shine"
+        texturefile = "gfx/interface/goals/AGKre_whistle.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/AGKre_whistle.dds"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0
+            animationlooping = no
+            animationtime = 0.75
+            animationdelay = 0
+            animationblendmode = "add"
+            animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_AGKre_page_whistle"
+        texturefile = "gfx/event_pictures/AGKre_page_whistle.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGKre_minute"
+        texturefile = "gfx/interface/ideas/AGKre_minute.dds"
+    }
+}

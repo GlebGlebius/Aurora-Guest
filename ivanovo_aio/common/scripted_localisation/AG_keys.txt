@@ -21,6 +21,14 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 1091 } } localization_key = "ag_bridge.91.t" }
     text = { trigger = { check_variable = { agk_id = 1100 } } localization_key = "ag_bridge.100.t" }
     text = { trigger = { check_variable = { agk_id = 1101 } } localization_key = "ag_bridge.101.t" }
+    text = { trigger = { check_variable = { agk_id = 1102 } } localization_key = "ag_bridge.102.t" }
+    text = { trigger = { check_variable = { agk_id = 1103 } } localization_key = "ag_bridge.103.t" }
+    text = { trigger = { check_variable = { agk_id = 1104 } } localization_key = "ag_bridge.104.t" }
+    text = { trigger = { check_variable = { agk_id = 1105 } } localization_key = "ag_bridge.105.t" }
+    text = { trigger = { check_variable = { agk_id = 1106 } } localization_key = "ag_bridge.106.t" }
+    text = { trigger = { check_variable = { agk_id = 1107 } } localization_key = "ag_bridge.107.t" }
+    text = { trigger = { check_variable = { agk_id = 1108 } } localization_key = "ag_bridge.108.t" }
+    text = { trigger = { check_variable = { agk_id = 1109 } } localization_key = "ag_bridge.109.t" }
     text = { trigger = { check_variable = { agk_id = 1110 } } localization_key = "ag_bridge.110.t" }
     text = { trigger = { check_variable = { agk_id = 1111 } } localization_key = "ag_bridge.111.t" }
     text = { trigger = { check_variable = { agk_id = 1112 } } localization_key = "ag_bridge.112.t" }
@@ -184,6 +192,14 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 1091 } } localization_key = "ag_bridge.91.d" }
     text = { trigger = { check_variable = { agk_id = 1100 } } localization_key = "ag_bridge.100.d" }
     text = { trigger = { check_variable = { agk_id = 1101 } } localization_key = "ag_bridge.101.d" }
+    text = { trigger = { check_variable = { agk_id = 1102 } } localization_key = "ag_bridge.102.d" }
+    text = { trigger = { check_variable = { agk_id = 1103 } } localization_key = "ag_bridge.103.d" }
+    text = { trigger = { check_variable = { agk_id = 1104 } } localization_key = "ag_bridge.104.d" }
+    text = { trigger = { check_variable = { agk_id = 1105 } } localization_key = "ag_bridge.105.d" }
+    text = { trigger = { check_variable = { agk_id = 1106 } } localization_key = "ag_bridge.106.d" }
+    text = { trigger = { check_variable = { agk_id = 1107 } } localization_key = "ag_bridge.107.d" }
+    text = { trigger = { check_variable = { agk_id = 1108 } } localization_key = "ag_bridge.108.d" }
+    text = { trigger = { check_variable = { agk_id = 1109 } } localization_key = "ag_bridge.109.d" }
     text = { trigger = { check_variable = { agk_id = 1110 } } localization_key = "ag_bridge.110.d" }
     text = { trigger = { check_variable = { agk_id = 1111 } } localization_key = "ag_bridge.111.d" }
     text = { trigger = { check_variable = { agk_id = 1112 } } localization_key = "ag_bridge.112.d" }
@@ -347,6 +363,14 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 1091 } } localization_key = "GFX_AG_page_repair" }
     text = { trigger = { check_variable = { agk_id = 1100 } } localization_key = "GFX_AG_page_ballot" }
     text = { trigger = { check_variable = { agk_id = 1101 } } localization_key = "GFX_AG_page_contact" }
+    text = { trigger = { check_variable = { agk_id = 1102 } } localization_key = "GFX_AGKre_page_apron" }
+    text = { trigger = { check_variable = { agk_id = 1103 } } localization_key = "GFX_AGKre_page_keys" }
+    text = { trigger = { check_variable = { agk_id = 1104 } } localization_key = "GFX_AGKre_page_shift" }
+    text = { trigger = { check_variable = { agk_id = 1105 } } localization_key = "GFX_AGKre_page_dissent" }
+    text = { trigger = { check_variable = { agk_id = 1106 } } localization_key = "GFX_AGKre_page_stream" }
+    text = { trigger = { check_variable = { agk_id = 1107 } } localization_key = "GFX_AGKre_page_stream" }
+    text = { trigger = { check_variable = { agk_id = 1108 } } localization_key = "GFX_AGKre_page_whistle" }
+    text = { trigger = { check_variable = { agk_id = 1109 } } localization_key = "GFX_AG_page_contact" }
     text = { trigger = { check_variable = { agk_id = 1110 } } localization_key = "GFX_AG_page_ballot" }
     text = { trigger = { check_variable = { agk_id = 1111 } } localization_key = "GFX_AG_page_government" }
     text = { trigger = { check_variable = { agk_id = 1112 } } localization_key = "GFX_AG_page_debate" }
@@ -510,6 +534,14 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 1091 } } localization_key = "ag_bridge.91.a" }
     text = { trigger = { check_variable = { agk_id = 1100 } } localization_key = "ag_bridge.100.a" }
     text = { trigger = { check_variable = { agk_id = 1101 } } localization_key = "ag_bridge.101.a" }
+    text = { trigger = { check_variable = { agk_id = 1102 } } localization_key = "ag_bridge.102.a" }
+    text = { trigger = { check_variable = { agk_id = 1103 } } localization_key = "ag_bridge.103.a" }
+    text = { trigger = { check_variable = { agk_id = 1104 } } localization_key = "ag_bridge.104.a" }
+    text = { trigger = { check_variable = { agk_id = 1105 } } localization_key = "ag_bridge.105.a" }
+    text = { trigger = { check_variable = { agk_id = 1106 } } localization_key = "ag_bridge.106.a" }
+    text = { trigger = { check_variable = { agk_id = 1107 } } localization_key = "ag_bridge.107.a" }
+    text = { trigger = { check_variable = { agk_id = 1108 } } localization_key = "ag_bridge.108.a" }
+    text = { trigger = { check_variable = { agk_id = 1109 } } localization_key = "ag_bridge.109.a" }
     text = { trigger = { check_variable = { agk_id = 1110 } } localization_key = "ag_bridge.110.a" }
     text = { trigger = { check_variable = { agk_id = 1111 } } localization_key = "ag_bridge.111.a" }
     text = { trigger = { check_variable = { agk_id = 1112 } } localization_key = "ag_bridge.112.a" }

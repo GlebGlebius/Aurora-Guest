@@ -6,4 +6,6 @@
  AG_RULE_CAPTAIN_VLAD_DESC: "After ousting Kirill, the AI will elect Vlad. He will lead the communes and try to get the station back into space without having to fight the USSR."
  AG_RULE_CAPTAIN_WOL4OK: "Wol4ok"
  AG_RULE_CAPTAIN_WOL4OK_DESC: "After ousting Kirill, the AI will elect Wol4ok. He will hold an auction, raise a private army and prepare for war with the USSR."
- AG_RULE_CAPTAIN_RANDOM_DESC: "The AI will flip a coin at the election. Heads for Vlad, tails for Wol4ok. Each captain has a 50% chance."
+ AG_RULE_CAPTAIN_KREINCH: "Yarik (Kreinch)"
+ AG_RULE_CAPTAIN_KREINCH_DESC: "After ousting Kirill the AI will choose Settle It “Peacefully”. Yarik will hold office hours in the canteen and run his first sound check. Only the opening chapter is available so far."
+ AG_RULE_CAPTAIN_RANDOM_DESC: "At the election the AI draws lots. Yarik, Vlad and Wol4ok each have an equal chance."
