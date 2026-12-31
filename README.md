@@ -2,7 +2,7 @@
 
 Сюжетный мод для Hearts of Iron IV. Советский Союз даёт Ивановской области полную автономию. Учёные Ивановского университета ловят сигнал из космоса, а через неделю посреди города садится аварийная межгалактическая станция развлечений «Аврора».
 
-**[Скачать 0.10.0 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.0.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
+**[Скачать 0.10.1 (Бета)](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.1.zip)** · [Все версии](#версии) · [История изменений](https://github.com/GlebGlebius/Aurora-Guest/commits/main/)
 
 ## Установка
 
@@ -42,6 +42,7 @@
 
 | Версия | Изменения | Скачать |
 | --- | --- | --- |
+| [v0.10.1](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.1) | 28 новых сообщений при загрузке игры и сохранений. Собираем пати в Discord, переводим Владов Язык и греем чайник. | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.1.zip) |
 | [v0.10.0](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.10.0) | Открыт путь Ярика. Шесть фокусов после выборов, восемь новых сцен, национальный дух «Особое мнение» и выбор Ярика в настройках ИИ. | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.10.0.zip) |
 | [v0.9.8](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.8) | Защита сюжетных идеологий, ограничение автономии СУСИ у Волчка и отдельное окно с ответами на ультиматум по Гродно. | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.8.zip) |
 | [v0.9.7](https://github.com/GlebGlebius/Aurora-Guest/tree/v0.9.7) | На вахте Влада доступны 80 МВт, в «Кому ключи?» лучше видно имя. Гродно стал национальным регионом Волчка. Добавлены инвентаризация гипердвигателей и звонок Марка в СССР. | [ZIP](https://github.com/GlebGlebius/Aurora-Guest/archive/refs/tags/v0.9.7.zip) |
