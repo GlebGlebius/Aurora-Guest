@@ -557,6 +557,7 @@ focus_tree = {
         search_filters = { FOCUS_FILTER_ANNEXATION }
         ai_will_do = { factor = 5 }
         completion_reward = {
+            add_state_core = 95
             if = {
                 limit = { controls_province = 3393 }
                 custom_effect_tooltip = AG_grodno_home_tt
@@ -589,6 +590,35 @@ focus_tree = {
             add_stability = 0.15
             army_experience = 75
             country_event = { id = ag_wolf.7 }
+        }
+    }
+
+    focus = {
+        id = AUR_wolf_inventory
+        icon = GFX_AG_wolf_inventory
+        x = 13
+        y = 13
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_bite NOT = { has_country_flag = AG_wol4ok_barred } }
+        prerequisite = { focus = AUR_wolf_policy }
+        available = {
+            has_country_flag = AG_seated_bite
+            has_country_leader_ideology = AG_anarcho_capitalism
+        }
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        ai_will_do = { factor = 20 }
+        completion_reward = {
+            custom_effect_tooltip = AG_wolf_inventory_tt
+            hidden_effect = { AG_wolf_inventory = yes }
+            add_fuel = 80000
+            if = {
+                limit = { owns_state = 1082 controls_state = 1082 }
+                1082 = { add_building_construction = { type = air_base level = 6 instant_build = yes } }
+            }
+            if = {
+                limit = { owns_state = 1083 controls_state = 1083 }
+                1083 = { add_building_construction = { type = air_base level = 6 instant_build = yes } }
+            }
         }
     }
 

@@ -111,6 +111,24 @@ country_event = {
     }
 }
 
+# Mark calls the commissariat back after Kirill hangs up.
+country_event = {
+    id = ag_bridge.32
+    title = ag_bridge.32.t
+    desc = ag_bridge.32.d
+    picture = GFX_AG_page_mark
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = AUR }
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 1032 } AGK_queue = yes
+        }
+    }
+}
+
 # AUR_show
 country_event = {
     id = ag_bridge.40

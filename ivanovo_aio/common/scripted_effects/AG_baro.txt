@@ -1,7 +1,12 @@
 AGB_capacity = {
-    set_variable = { agb_cap = 70 }
-    if = { limit = { check_variable = { agb_watch = 1 } } set_variable = { agb_peak = 110 } }
-    else = { set_variable = { agb_peak = 100 } }
+    set_variable = { agb_base = 70 }
+    set_variable = { agb_peak = 100 }
+    if = {
+        limit = { check_variable = { agb_watch = 1 } }
+        add_to_variable = { agb_base = 10 }
+        add_to_variable = { agb_peak = 10 }
+    }
+    set_variable = { agb_cap = agb_base }
     if = { limit = { has_completed_focus = AUR_b_ring } add_to_variable = { agb_peak = 20 } }
     if = { limit = { check_variable = { agb_down > 0 } } set_variable = { agb_cap = 0 } }
     else_if = { limit = { check_variable = { agb_boost > 0 } } set_variable = { agb_cap = agb_peak } }

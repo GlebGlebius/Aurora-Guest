@@ -3,6 +3,16 @@ on_actions = {
     # once a day until the first move, then respect later capital changes.
     on_daily_AUR = {
         effect = {
+            # Include older saves and Grodno acquired without the ultimatum.
+            if = {
+                limit = {
+                    has_country_flag = AG_seated_bite
+                    NOT = { 95 = { is_core_of = AUR } }
+                    OR = { has_completed_focus = AUR_wolf_grodno owns_state = 95 }
+                }
+                if = { limit = { 95 = { is_claimed_by = AUR } } remove_state_claim = 95 }
+                add_state_core = 95
+            }
             if = {
                 limit = { has_country_flag = AG_grodno_pending }
                 AG_grodno_check_capital = yes

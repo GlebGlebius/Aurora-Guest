@@ -394,6 +394,10 @@ spriteTypes = {
         texturefile = "gfx/event_pictures/AG_page_contact.dds"
     }
     spriteType = {
+        name = "GFX_AG_page_mark"
+        texturefile = "gfx/event_pictures/AG_page_mark.dds"
+    }
+    spriteType = {
         name = "GFX_AG_page_show"
         texturefile = "gfx/event_pictures/AG_page_show.dds"
     }

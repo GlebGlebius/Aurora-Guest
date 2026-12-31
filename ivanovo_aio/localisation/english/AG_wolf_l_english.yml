@@ -1,6 +1,6 @@
 ﻿l_english:
  AG_wolf_wip: "§YIn development.§! After “Down with the Captain!” choose Vlad or Wol4ok."
- AG_wolf_branch_tt: "Electing Wol4ok reveals §Y9 focuses§! preparing for war with the USSR and the optional §YDemand Grodno§! focus. Completing “Collect the Soviet Debt” reveals §Y7 more§!."
+ AG_wolf_branch_tt: "Wol4ok has §Y9 focuses§! preparing for war with the USSR and two optional focuses, §YDemand Grodno§! and §YHyperdrive Inventory§!. Completing “Collect the Soviet Debt” reveals §Y7 more§!."
  AG_wolf_dice_tt: "Wol4ok will run a D&D session.\n§G70%§! — a great evening. Stability §G+10%§!.\n§R30%§! — a disaster. Stability §R-5%§!, political power §R-50§!."
  AG_wolf_guard_tt: "Raise §G12§! equipped infantry divisions with artillery and engineers in Ivanovo and Kineshma. Unlock engineers and improved artillery."
  AG_wolf_convoy_tt: "Raise §G12§! more divisions with two artillery battalions and engineers in Teykovo, Shuya and Yuryevets. Unlock truck production."
@@ -55,6 +55,9 @@
  ag_wolf.8.t: "Personal Service"
  ag_wolf.8.d: "It was the same telephone operator.\n“Ivanovo? Is this about the incident again?”\n“An overdue payment. We're on our way.”\n\nShe asked how many people to expect. Wol4ok covered the mouthpiece and turned to his chief of staff. He held up two fingers, then four.\n“Twenty-four people?”\n“Divisions.”\n\nThere was a long rustle of paper.\n“I'll put you down as a delegation. Otherwise I'll run out of boxes in my ledger.”"
  ag_wolf.8.a: "Raise the barrier."
+ AUR_wolf_inventory: "Hyperdrive Inventory"
+ AUR_wolf_inventory_desc: "The insurers wanted a count of working hyperdrives. Wol4ok had just filled in a neat zero when the hangar called to ask if the ones for children counted.\n\nAt the far end of the deck sat 2,400 cars from My First Hyperspace Jump. Each had a tiny working drive under the seat.\n\n“Could they lift the station?”\n“Even together? No.”\n“What about a plane?”\n“Depends on the plane. Why?”\n\nWol4ok requested another insurance form. This one was for 2,400 pilots."
+ AG_wolf_inventory_tt: "Adds §G1,600 fighters§! and §G800 close air support planes§! to the reserves. Form air wings at your air bases."
  AUR_wolf_grodno: "Demand Grodno"
  AUR_wolf_grodno_desc: "The waybill for twelve divisions had one blank box left. “Return address if recipient absent.” Out of habit Wol4ok wrote down his home address. Grodno is his hometown. He still remembers which step outside the front door trips you up in the dark.\n\n“Captain, do we even deliver there?”\n“Give me a minute.”"
  AG_grodno_demand_tt: "The country controlling §YGrodno§! receives an ultimatum. A human player chooses freely. The AI has equal odds.\n§G50%§! — we receive §Y[95.GetName]§!, including the city and the route to the Soviet border.\n§R50%§! — refusal. Unless already at war, we gain a §Ywar goal§! against that country.\nWol4ok will proclaim Grodno the capital either way. The government will move once we control the city and its state."

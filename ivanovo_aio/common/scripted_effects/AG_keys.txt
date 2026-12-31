@@ -242,6 +242,7 @@ AGK_confirm = {
         if = { limit = { check_variable = { agk_id = 1010 } } AGK_answer_1010 = yes }
         else_if = { limit = { check_variable = { agk_id = 1020 } } AGK_answer_1020 = yes }
         else_if = { limit = { check_variable = { agk_id = 1030 } } AGK_answer_1030 = yes }
+        else_if = { limit = { check_variable = { agk_id = 1031 } } country_event = { id = ag_bridge.32 } }
         else_if = { limit = { check_variable = { agk_id = 1040 } } AGK_answer_1040 = yes }
         else_if = { limit = { check_variable = { agk_id = 1050 } } AGK_answer_1050 = yes }
         else_if = { limit = { check_variable = { agk_id = 1060 } } AGK_answer_1060 = yes }

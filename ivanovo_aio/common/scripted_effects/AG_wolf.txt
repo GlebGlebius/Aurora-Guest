@@ -34,6 +34,19 @@ AG_wolf_air_reserves = {
     }
 }
 
+# Reuse the two aircraft designs unlocked by the prerequisite AUR_wolf_air.
+AG_wolf_inventory = {
+    if = {
+        limit = { has_dlc = "By Blood Alone" }
+        add_equipment_to_stockpile = { type = small_plane_airframe_1 amount = 1600 producer = AUR variant_name = "AG-9" }
+        add_equipment_to_stockpile = { type = small_plane_cas_airframe_1 amount = 800 producer = AUR variant_name = "AG-11" }
+    }
+    else = {
+        add_equipment_to_stockpile = { type = fighter_equipment_1 amount = 1600 producer = AUR }
+        add_equipment_to_stockpile = { type = CAS_equipment_1 amount = 800 producer = AUR }
+    }
+}
+
 # 3393 is the city (the largest VP in 95). State 95 runs east to the
 # 1936 Soviet border at 9236 / 11216. Its owner may not hold the city.
 AG_grodno_send = {
@@ -79,10 +92,6 @@ AG_grodno_refuse = {
                 }
                 else = { create_wargoal = { type = annex_everything target = PREV } }
             }
-            if = {
-                limit = { NOT = { owns_state = 95 } NOT = { 95 = { is_core_of = AUR } } }
-                add_state_claim = 95
-            }
             set_country_flag = AG_grodno_pending
             country_event = { id = ag_wolf.11 }
         }
@@ -114,7 +123,7 @@ AG_grodno_move = {
         limit = { 95 = { is_claimed_by = AUR } }
         remove_state_claim = 95
     }
-    add_state_core = 95
+    if = { limit = { NOT = { 95 = { is_core_of = AUR } } } add_state_core = 95 }
     set_capital = { state = 95 remember_old_capital = no }
     clr_country_flag = AG_grodno_pending
 }
