@@ -1,0 +1,10 @@
+on_actions = {
+    on_daily_AUR = {
+        effect = {
+            if = {
+                limit = { AGR_live = yes }
+                AGR_day = yes
+            }
+        }
+    }
+}

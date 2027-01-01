@@ -286,6 +286,9 @@ AGK_confirm = {
         else_if = { limit = { check_variable = { agk_id = 7002 } } AGK_answer_7002 = yes }
         else_if = { limit = { check_variable = { agk_id = 7003 } } AGK_answer_7003 = yes }
         else_if = { limit = { check_variable = { agk_id = 7004 } } AGK_answer_7004 = yes }
+        else_if = { limit = { check_variable = { agk_id = 9119 } } hidden_effect = { country_event = { id = ag_radio.20 } } }
+        else_if = { limit = { check_variable = { agk_id = 9120 } } hidden_effect = { country_event = { id = ag_radio.21 } } }
+        else_if = { limit = { check_variable = { agk_id = 9121 } } hidden_effect = { set_country_flag = AGR_passed } }
         hidden_effect = { AGK_next = yes }
     }
 }

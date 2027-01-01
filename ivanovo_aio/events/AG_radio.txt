@@ -1,0 +1,579 @@
+add_namespace = ag_radio
+
+country_event = {
+    id = ag_radio.1
+    title = ag_radio.1.t
+    desc = ag_radio.1.d
+    picture = GFX_AGR_page_sign
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9101 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.2
+    title = ag_radio.2.t
+    desc = ag_radio.2.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9102 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.3
+    title = ag_radio.3.t
+    desc = ag_radio.3.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9103 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.4
+    title = ag_radio.4.t
+    desc = ag_radio.4.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9104 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.5
+    title = ag_radio.5.t
+    desc = ag_radio.5.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9105 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.6
+    title = ag_radio.6.t
+    desc = ag_radio.6.d
+    picture = GFX_AGR_page_heap
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9106 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.7
+    title = ag_radio.7.t
+    desc = ag_radio.7.d
+    picture = GFX_AGR_page_heap
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9107 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.8
+    title = ag_radio.8.t
+    desc = ag_radio.8.d
+    picture = GFX_AGR_page_cat
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9108 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.9
+    title = ag_radio.9.t
+    desc = ag_radio.9.d
+    picture = GFX_AGR_page_bridge
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9109 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.10
+    title = ag_radio.10.t
+    desc = ag_radio.10.d
+    picture = GFX_AGR_page_bridge
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9110 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.11
+    title = ag_radio.11.t
+    desc = ag_radio.11.d
+    picture = GFX_AGR_page_heap
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9111 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.12
+    title = ag_radio.12.t
+    desc = ag_radio.12.d
+    picture = GFX_AGR_page_cat
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9112 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.13
+    title = ag_radio.13.t
+    desc = ag_radio.13.d
+    picture = GFX_AGR_page_ears
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9113 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.14
+    title = ag_radio.14.t
+    desc = ag_radio.14.d
+    picture = GFX_AGR_page_ears
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9114 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.15
+    title = ag_radio.15.t
+    desc = ag_radio.15.d
+    picture = GFX_AGR_page_ears
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9115 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.16
+    title = ag_radio.16.t
+    desc = ag_radio.16.d
+    picture = GFX_AGR_page_ears
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9116 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.17
+    title = ag_radio.17.t
+    desc = ag_radio.17.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9117 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.18
+    title = ag_radio.18.t
+    desc = ag_radio.18.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9118 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.19
+    title = ag_radio.19.t
+    desc = ag_radio.19.d
+    picture = GFX_AGR_page_interview
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9119 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.20
+    title = ag_radio.20.t
+    desc = ag_radio.20.d
+    picture = GFX_AGR_page_interview
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9120 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.21
+    title = ag_radio.21.t
+    desc = ag_radio.21.d
+    picture = GFX_AGR_page_sign
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9121 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.22
+    title = ag_radio.22.t
+    desc = ag_radio.22.d
+    picture = GFX_AGR_page_moscow
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9122 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.23
+    title = ag_radio.23.t
+    desc = ag_radio.23.d
+    picture = GFX_AGR_page_moscow
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9123 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.24
+    title = ag_radio.24.t
+    desc = ag_radio.24.d
+    picture = GFX_AGR_page_moscow
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9124 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.25
+    title = ag_radio.25.t
+    desc = ag_radio.25.d
+    picture = GFX_AGR_page_moscow
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9125 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.26
+    title = ag_radio.26.t
+    desc = ag_radio.26.d
+    picture = GFX_AGR_page_cat
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9126 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.27
+    title = ag_radio.27.t
+    desc = ag_radio.27.d
+    picture = GFX_AGR_page_heap
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9127 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.28
+    title = ag_radio.28.t
+    desc = ag_radio.28.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9128 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.29
+    title = ag_radio.29.t
+    desc = ag_radio.29.d
+    picture = GFX_AGR_page_sign
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9129 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.30
+    title = ag_radio.30.t
+    desc = ag_radio.30.d
+    picture = GFX_AGR_page_ears
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9130 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.31
+    title = ag_radio.31.t
+    desc = ag_radio.31.d
+    picture = GFX_AGR_page_cat
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9131 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.32
+    title = ag_radio.32.t
+    desc = ag_radio.32.d
+    picture = GFX_AGR_page_cat
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9132 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.33
+    title = ag_radio.33.t
+    desc = ag_radio.33.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9133 }
+            AGK_queue = yes
+        }
+    }
+}
+
+country_event = {
+    id = ag_radio.34
+    title = ag_radio.34.t
+    desc = ag_radio.34.d
+    picture = GFX_AGR_page_cat
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { original_tag = AUR has_country_flag = AG_seated_peace }
+    immediate = {
+        if = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 9134 }
+            AGK_queue = yes
+        }
+    }
+}

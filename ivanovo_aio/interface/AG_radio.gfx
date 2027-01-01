@@ -1,0 +1,343 @@
+spriteTypes = {
+    spriteType = {
+            name = "GFX_AGR_single"
+            texturefile = "gfx/interface/goals/AGR_single.dds"
+        }
+        spriteType = {
+            name = "GFX_AGR_single_shine"
+            texturefile = "gfx/interface/goals/AGR_single.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGR_single.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+        spriteType = {
+            name = "GFX_AGR_clock"
+            texturefile = "gfx/interface/goals/AGR_clock.dds"
+        }
+        spriteType = {
+            name = "GFX_AGR_clock_shine"
+            texturefile = "gfx/interface/goals/AGR_clock.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGR_clock.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+        spriteType = {
+            name = "GFX_AGR_gost"
+            texturefile = "gfx/interface/goals/AGR_gost.dds"
+        }
+        spriteType = {
+            name = "GFX_AGR_gost_shine"
+            texturefile = "gfx/interface/goals/AGR_gost.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGR_gost.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+        spriteType = {
+            name = "GFX_AGR_pair"
+            texturefile = "gfx/interface/goals/AGR_pair.dds"
+        }
+        spriteType = {
+            name = "GFX_AGR_pair_shine"
+            texturefile = "gfx/interface/goals/AGR_pair.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGR_pair.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+        spriteType = {
+            name = "GFX_AGR_trio"
+            texturefile = "gfx/interface/goals/AGR_trio.dds"
+        }
+        spriteType = {
+            name = "GFX_AGR_trio_shine"
+            texturefile = "gfx/interface/goals/AGR_trio.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGR_trio.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+        spriteType = {
+            name = "GFX_AGR_stop"
+            texturefile = "gfx/interface/goals/AGR_stop.dds"
+        }
+        spriteType = {
+            name = "GFX_AGR_stop_shine"
+            texturefile = "gfx/interface/goals/AGR_stop.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGR_stop.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+        spriteType = {
+            name = "GFX_AGR_factory"
+            texturefile = "gfx/interface/goals/AGR_factory.dds"
+        }
+        spriteType = {
+            name = "GFX_AGR_factory_shine"
+            texturefile = "gfx/interface/goals/AGR_factory.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGR_factory.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+        spriteType = {
+            name = "GFX_AGR_eye"
+            texturefile = "gfx/interface/goals/AGR_eye.dds"
+        }
+        spriteType = {
+            name = "GFX_AGR_eye_shine"
+            texturefile = "gfx/interface/goals/AGR_eye.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGR_eye.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+        spriteType = {
+            name = "GFX_AGR_tower"
+            texturefile = "gfx/interface/goals/AGR_tower.dds"
+        }
+        spriteType = {
+            name = "GFX_AGR_tower_shine"
+            texturefile = "gfx/interface/goals/AGR_tower.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGR_tower.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+        name = "GFX_decision_AGR_single"
+        texturefile = "gfx/interface/decisions/AGR_single.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGR_clock"
+        texturefile = "gfx/interface/decisions/AGR_clock.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGR_clock"
+        texturefile = "gfx/interface/ideas/AGR_clock.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGR_gost"
+        texturefile = "gfx/interface/decisions/AGR_gost.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGR_gost"
+        texturefile = "gfx/interface/ideas/AGR_gost.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGR_pair"
+        texturefile = "gfx/interface/decisions/AGR_pair.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGR_pair"
+        texturefile = "gfx/interface/ideas/AGR_pair.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGR_trio"
+        texturefile = "gfx/interface/decisions/AGR_trio.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGR_trio"
+        texturefile = "gfx/interface/ideas/AGR_trio.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGR_stop"
+        texturefile = "gfx/interface/decisions/AGR_stop.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGR_stop"
+        texturefile = "gfx/interface/ideas/AGR_stop.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGR_factory"
+        texturefile = "gfx/interface/decisions/AGR_factory.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGR_factory"
+        texturefile = "gfx/interface/ideas/AGR_factory.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGR_eye"
+        texturefile = "gfx/interface/decisions/AGR_eye.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGR_eye"
+        texturefile = "gfx/interface/ideas/AGR_eye.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_AGR_tower"
+        texturefile = "gfx/interface/decisions/AGR_tower.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_AGR_tower"
+        texturefile = "gfx/interface/ideas/AGR_tower.dds"
+    }
+    spriteType = {
+        name = "GFX_decision_category_AGR_station"
+        texturefile = "gfx/interface/decisions/AGR_tower.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_page_bridge"
+        texturefile = "gfx/event_pictures/AGR_page_bridge.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_page_cat"
+        texturefile = "gfx/event_pictures/AGR_page_cat.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_page_clock"
+        texturefile = "gfx/event_pictures/AGR_page_clock.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_page_ears"
+        texturefile = "gfx/event_pictures/AGR_page_ears.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_page_heap"
+        texturefile = "gfx/event_pictures/AGR_page_heap.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_page_interview"
+        texturefile = "gfx/event_pictures/AGR_page_interview.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_page_moscow"
+        texturefile = "gfx/event_pictures/AGR_page_moscow.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_page_sign"
+        texturefile = "gfx/event_pictures/AGR_page_sign.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_stage"
+        texturefile = "gfx/interface/AGR/AGR_stage.dds"
+        noOfFrames = 4
+    }
+    spriteType = {
+        name = "GFX_AGR_case"
+        texturefile = "gfx/interface/AGR/AGR_case.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_green"
+        texturefile = "gfx/interface/AGR/AGR_green.dds"
+        noOfFrames = 11
+    }
+    spriteType = {
+        name = "GFX_AGR_amber"
+        texturefile = "gfx/interface/AGR/AGR_amber.dds"
+        noOfFrames = 11
+    }
+    spriteType = {
+        name = "GFX_AGR_brass"
+        texturefile = "gfx/interface/AGR/AGR_brass.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_onair"
+        texturefile = "gfx/interface/AGR/AGR_onair.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_x"
+        texturefile = "gfx/interface/AGR/AGR_x.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_left"
+        texturefile = "gfx/interface/AGR/AGR_left.dds"
+    }
+    spriteType = {
+        name = "GFX_AGR_right"
+        texturefile = "gfx/interface/AGR/AGR_right.dds"
+    }
+}

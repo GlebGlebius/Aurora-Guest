@@ -1,0 +1,31 @@
+AGR_live = {
+    original_tag = AUR has_country_flag = AG_seated_peace has_country_flag = AGR_radio
+}
+
+AGR_idle = {
+    AGR_live = yes check_variable = { agr_days < 1 } check_variable = { agr_repair < 1 }
+}
+
+AGR_measured = {
+    has_country_flag = AGR_tested check_variable = { agr_hz = agr_last_hz } check_variable = { agr_water = agr_last_water } check_variable = { agr_power = agr_last_power }
+}
+
+AGR_air = {
+    AGR_idle = yes AGR_measured = yes check_variable = { agr_score > 69 }
+}
+
+AGR_foreign_ok = {
+    exists = yes is_subject = no has_capitulated = no NOT = { tag = AUR } NOT = { has_war_with = AUR }
+}
+
+AGR_first = {
+    OR = { has_country_flag = AGR_linked NOT = { SOV = { AGR_foreign_ok = yes } } }
+}
+
+AGR_new_dial = {
+    AGR_live = yes check_variable = { agr_days < 1 } NOT = { has_country_flag = AGR_abroad }
+}
+
+AGR_contact = {
+    AGR_live = yes has_country_flag = AGR_abroad check_variable = { agr_reach > 99 } check_variable = { agr_days < 1 } check_variable = { agr_repair < 1 }
+}

@@ -166,6 +166,40 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 7010 } } localization_key = "ag_wolf.10.t" }
     text = { trigger = { check_variable = { agk_id = 7011 } } localization_key = "ag_wolf.11.t" }
     text = { trigger = { check_variable = { agk_id = 7012 } } localization_key = "ag_wolf.12.t" }
+    text = { trigger = { check_variable = { agk_id = 9101 } } localization_key = "ag_radio.1.t" }
+    text = { trigger = { check_variable = { agk_id = 9102 } } localization_key = "ag_radio.2.t" }
+    text = { trigger = { check_variable = { agk_id = 9103 } } localization_key = "ag_radio.3.t" }
+    text = { trigger = { check_variable = { agk_id = 9104 } } localization_key = "ag_radio.4.t" }
+    text = { trigger = { check_variable = { agk_id = 9105 } } localization_key = "ag_radio.5.t" }
+    text = { trigger = { check_variable = { agk_id = 9106 } } localization_key = "ag_radio.6.t" }
+    text = { trigger = { check_variable = { agk_id = 9107 } } localization_key = "ag_radio.7.t" }
+    text = { trigger = { check_variable = { agk_id = 9108 } } localization_key = "ag_radio.8.t" }
+    text = { trigger = { check_variable = { agk_id = 9109 } } localization_key = "ag_radio.9.t" }
+    text = { trigger = { check_variable = { agk_id = 9110 } } localization_key = "ag_radio.10.t" }
+    text = { trigger = { check_variable = { agk_id = 9111 } } localization_key = "ag_radio.11.t" }
+    text = { trigger = { check_variable = { agk_id = 9112 } } localization_key = "ag_radio.12.t" }
+    text = { trigger = { check_variable = { agk_id = 9113 } } localization_key = "ag_radio.13.t" }
+    text = { trigger = { check_variable = { agk_id = 9114 } } localization_key = "ag_radio.14.t" }
+    text = { trigger = { check_variable = { agk_id = 9115 } } localization_key = "ag_radio.15.t" }
+    text = { trigger = { check_variable = { agk_id = 9116 } } localization_key = "ag_radio.16.t" }
+    text = { trigger = { check_variable = { agk_id = 9117 } } localization_key = "ag_radio.17.t" }
+    text = { trigger = { check_variable = { agk_id = 9118 } } localization_key = "ag_radio.18.t" }
+    text = { trigger = { check_variable = { agk_id = 9119 } } localization_key = "ag_radio.19.t" }
+    text = { trigger = { check_variable = { agk_id = 9120 } } localization_key = "ag_radio.20.t" }
+    text = { trigger = { check_variable = { agk_id = 9121 } } localization_key = "ag_radio.21.t" }
+    text = { trigger = { check_variable = { agk_id = 9122 } } localization_key = "ag_radio.22.t" }
+    text = { trigger = { check_variable = { agk_id = 9123 } } localization_key = "ag_radio.23.t" }
+    text = { trigger = { check_variable = { agk_id = 9124 } } localization_key = "ag_radio.24.t" }
+    text = { trigger = { check_variable = { agk_id = 9125 } } localization_key = "ag_radio.25.t" }
+    text = { trigger = { check_variable = { agk_id = 9126 } } localization_key = "ag_radio.26.t" }
+    text = { trigger = { check_variable = { agk_id = 9127 } } localization_key = "ag_radio.27.t" }
+    text = { trigger = { check_variable = { agk_id = 9128 } } localization_key = "ag_radio.28.t" }
+    text = { trigger = { check_variable = { agk_id = 9129 } } localization_key = "ag_radio.29.t" }
+    text = { trigger = { check_variable = { agk_id = 9130 } } localization_key = "ag_radio.30.t" }
+    text = { trigger = { check_variable = { agk_id = 9131 } } localization_key = "ag_radio.31.t" }
+    text = { trigger = { check_variable = { agk_id = 9132 } } localization_key = "ag_radio.32.t" }
+    text = { trigger = { check_variable = { agk_id = 9133 } } localization_key = "ag_radio.33.t" }
+    text = { trigger = { check_variable = { agk_id = 9134 } } localization_key = "ag_radio.34.t" }
     text = { localization_key = "AGK_blank" }
 }
 
@@ -337,6 +371,40 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 7010 } } localization_key = "ag_wolf.10.d" }
     text = { trigger = { check_variable = { agk_id = 7011 } } localization_key = "ag_wolf.11.d" }
     text = { trigger = { check_variable = { agk_id = 7012 } } localization_key = "ag_wolf.12.d" }
+    text = { trigger = { check_variable = { agk_id = 9101 } } localization_key = "ag_radio.1.d" }
+    text = { trigger = { check_variable = { agk_id = 9102 } } localization_key = "ag_radio.2.d" }
+    text = { trigger = { check_variable = { agk_id = 9103 } } localization_key = "ag_radio.3.d" }
+    text = { trigger = { check_variable = { agk_id = 9104 } } localization_key = "ag_radio.4.d" }
+    text = { trigger = { check_variable = { agk_id = 9105 } } localization_key = "ag_radio.5.d" }
+    text = { trigger = { check_variable = { agk_id = 9106 } } localization_key = "ag_radio.6.d" }
+    text = { trigger = { check_variable = { agk_id = 9107 } } localization_key = "ag_radio.7.d" }
+    text = { trigger = { check_variable = { agk_id = 9108 } } localization_key = "ag_radio.8.d" }
+    text = { trigger = { check_variable = { agk_id = 9109 } } localization_key = "ag_radio.9.d" }
+    text = { trigger = { check_variable = { agk_id = 9110 } } localization_key = "ag_radio.10.d" }
+    text = { trigger = { check_variable = { agk_id = 9111 } } localization_key = "ag_radio.11.d" }
+    text = { trigger = { check_variable = { agk_id = 9112 } } localization_key = "ag_radio.12.d" }
+    text = { trigger = { check_variable = { agk_id = 9113 } } localization_key = "ag_radio.13.d" }
+    text = { trigger = { check_variable = { agk_id = 9114 } } localization_key = "ag_radio.14.d" }
+    text = { trigger = { check_variable = { agk_id = 9115 } } localization_key = "ag_radio.15.d" }
+    text = { trigger = { check_variable = { agk_id = 9116 } } localization_key = "ag_radio.16.d" }
+    text = { trigger = { check_variable = { agk_id = 9117 } } localization_key = "ag_radio.17.d" }
+    text = { trigger = { check_variable = { agk_id = 9118 } } localization_key = "ag_radio.18.d" }
+    text = { trigger = { check_variable = { agk_id = 9119 } } localization_key = "ag_radio.19.d" }
+    text = { trigger = { check_variable = { agk_id = 9120 } } localization_key = "ag_radio.20.d" }
+    text = { trigger = { check_variable = { agk_id = 9121 } } localization_key = "ag_radio.21.d" }
+    text = { trigger = { check_variable = { agk_id = 9122 } } localization_key = "ag_radio.22.d" }
+    text = { trigger = { check_variable = { agk_id = 9123 } } localization_key = "ag_radio.23.d" }
+    text = { trigger = { check_variable = { agk_id = 9124 } } localization_key = "ag_radio.24.d" }
+    text = { trigger = { check_variable = { agk_id = 9125 } } localization_key = "ag_radio.25.d" }
+    text = { trigger = { check_variable = { agk_id = 9126 } } localization_key = "ag_radio.26.d" }
+    text = { trigger = { check_variable = { agk_id = 9127 } } localization_key = "ag_radio.27.d" }
+    text = { trigger = { check_variable = { agk_id = 9128 } } localization_key = "ag_radio.28.d" }
+    text = { trigger = { check_variable = { agk_id = 9129 } } localization_key = "ag_radio.29.d" }
+    text = { trigger = { check_variable = { agk_id = 9130 } } localization_key = "ag_radio.30.d" }
+    text = { trigger = { check_variable = { agk_id = 9131 } } localization_key = "ag_radio.31.d" }
+    text = { trigger = { check_variable = { agk_id = 9132 } } localization_key = "ag_radio.32.d" }
+    text = { trigger = { check_variable = { agk_id = 9133 } } localization_key = "ag_radio.33.d" }
+    text = { trigger = { check_variable = { agk_id = 9134 } } localization_key = "ag_radio.34.d" }
     text = { localization_key = "AGK_blank" }
 }
 
@@ -508,6 +576,40 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 7010 } } localization_key = "GFX_AG_wolf_scene_grodno" }
     text = { trigger = { check_variable = { agk_id = 7011 } } localization_key = "GFX_AG_wolf_scene_grodno" }
     text = { trigger = { check_variable = { agk_id = 7012 } } localization_key = "GFX_AG_wolf_scene_grodno" }
+    text = { trigger = { check_variable = { agk_id = 9101 } } localization_key = "GFX_AGR_page_sign" }
+    text = { trigger = { check_variable = { agk_id = 9102 } } localization_key = "GFX_AGR_page_clock" }
+    text = { trigger = { check_variable = { agk_id = 9103 } } localization_key = "GFX_AGR_page_clock" }
+    text = { trigger = { check_variable = { agk_id = 9104 } } localization_key = "GFX_AGR_page_clock" }
+    text = { trigger = { check_variable = { agk_id = 9105 } } localization_key = "GFX_AGR_page_clock" }
+    text = { trigger = { check_variable = { agk_id = 9106 } } localization_key = "GFX_AGR_page_heap" }
+    text = { trigger = { check_variable = { agk_id = 9107 } } localization_key = "GFX_AGR_page_heap" }
+    text = { trigger = { check_variable = { agk_id = 9108 } } localization_key = "GFX_AGR_page_cat" }
+    text = { trigger = { check_variable = { agk_id = 9109 } } localization_key = "GFX_AGR_page_bridge" }
+    text = { trigger = { check_variable = { agk_id = 9110 } } localization_key = "GFX_AGR_page_bridge" }
+    text = { trigger = { check_variable = { agk_id = 9111 } } localization_key = "GFX_AGR_page_heap" }
+    text = { trigger = { check_variable = { agk_id = 9112 } } localization_key = "GFX_AGR_page_cat" }
+    text = { trigger = { check_variable = { agk_id = 9113 } } localization_key = "GFX_AGR_page_ears" }
+    text = { trigger = { check_variable = { agk_id = 9114 } } localization_key = "GFX_AGR_page_ears" }
+    text = { trigger = { check_variable = { agk_id = 9115 } } localization_key = "GFX_AGR_page_ears" }
+    text = { trigger = { check_variable = { agk_id = 9116 } } localization_key = "GFX_AGR_page_ears" }
+    text = { trigger = { check_variable = { agk_id = 9117 } } localization_key = "GFX_AGR_page_clock" }
+    text = { trigger = { check_variable = { agk_id = 9118 } } localization_key = "GFX_AGR_page_clock" }
+    text = { trigger = { check_variable = { agk_id = 9119 } } localization_key = "GFX_AGR_page_interview" }
+    text = { trigger = { check_variable = { agk_id = 9120 } } localization_key = "GFX_AGR_page_interview" }
+    text = { trigger = { check_variable = { agk_id = 9121 } } localization_key = "GFX_AGR_page_sign" }
+    text = { trigger = { check_variable = { agk_id = 9122 } } localization_key = "GFX_AGR_page_moscow" }
+    text = { trigger = { check_variable = { agk_id = 9123 } } localization_key = "GFX_AGR_page_moscow" }
+    text = { trigger = { check_variable = { agk_id = 9124 } } localization_key = "GFX_AGR_page_moscow" }
+    text = { trigger = { check_variable = { agk_id = 9125 } } localization_key = "GFX_AGR_page_moscow" }
+    text = { trigger = { check_variable = { agk_id = 9126 } } localization_key = "GFX_AGR_page_cat" }
+    text = { trigger = { check_variable = { agk_id = 9127 } } localization_key = "GFX_AGR_page_heap" }
+    text = { trigger = { check_variable = { agk_id = 9128 } } localization_key = "GFX_AGR_page_clock" }
+    text = { trigger = { check_variable = { agk_id = 9129 } } localization_key = "GFX_AGR_page_sign" }
+    text = { trigger = { check_variable = { agk_id = 9130 } } localization_key = "GFX_AGR_page_ears" }
+    text = { trigger = { check_variable = { agk_id = 9131 } } localization_key = "GFX_AGR_page_cat" }
+    text = { trigger = { check_variable = { agk_id = 9132 } } localization_key = "GFX_AGR_page_cat" }
+    text = { trigger = { check_variable = { agk_id = 9133 } } localization_key = "GFX_AGR_page_clock" }
+    text = { trigger = { check_variable = { agk_id = 9134 } } localization_key = "GFX_AGR_page_cat" }
     text = { localization_key = "GFX_AG_event_signal" }
 }
 
@@ -679,5 +781,39 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 7010 } } localization_key = "ag_wolf.10.a" }
     text = { trigger = { check_variable = { agk_id = 7011 } } localization_key = "ag_wolf.11.a" }
     text = { trigger = { check_variable = { agk_id = 7012 } } localization_key = "ag_wolf.12.a" }
+    text = { trigger = { check_variable = { agk_id = 9101 } } localization_key = "ag_radio.1.a" }
+    text = { trigger = { check_variable = { agk_id = 9102 } } localization_key = "ag_radio.2.a" }
+    text = { trigger = { check_variable = { agk_id = 9103 } } localization_key = "ag_radio.3.a" }
+    text = { trigger = { check_variable = { agk_id = 9104 } } localization_key = "ag_radio.4.a" }
+    text = { trigger = { check_variable = { agk_id = 9105 } } localization_key = "ag_radio.5.a" }
+    text = { trigger = { check_variable = { agk_id = 9106 } } localization_key = "ag_radio.6.a" }
+    text = { trigger = { check_variable = { agk_id = 9107 } } localization_key = "ag_radio.7.a" }
+    text = { trigger = { check_variable = { agk_id = 9108 } } localization_key = "ag_radio.8.a" }
+    text = { trigger = { check_variable = { agk_id = 9109 } } localization_key = "ag_radio.9.a" }
+    text = { trigger = { check_variable = { agk_id = 9110 } } localization_key = "ag_radio.10.a" }
+    text = { trigger = { check_variable = { agk_id = 9111 } } localization_key = "ag_radio.11.a" }
+    text = { trigger = { check_variable = { agk_id = 9112 } } localization_key = "ag_radio.12.a" }
+    text = { trigger = { check_variable = { agk_id = 9113 } } localization_key = "ag_radio.13.a" }
+    text = { trigger = { check_variable = { agk_id = 9114 } } localization_key = "ag_radio.14.a" }
+    text = { trigger = { check_variable = { agk_id = 9115 } } localization_key = "ag_radio.15.a" }
+    text = { trigger = { check_variable = { agk_id = 9116 } } localization_key = "ag_radio.16.a" }
+    text = { trigger = { check_variable = { agk_id = 9117 } } localization_key = "ag_radio.17.a" }
+    text = { trigger = { check_variable = { agk_id = 9118 } } localization_key = "ag_radio.18.a" }
+    text = { trigger = { check_variable = { agk_id = 9119 } } localization_key = "ag_radio.19.a" }
+    text = { trigger = { check_variable = { agk_id = 9120 } } localization_key = "ag_radio.20.a" }
+    text = { trigger = { check_variable = { agk_id = 9121 } } localization_key = "ag_radio.21.a" }
+    text = { trigger = { check_variable = { agk_id = 9122 } } localization_key = "ag_radio.22.a" }
+    text = { trigger = { check_variable = { agk_id = 9123 } } localization_key = "ag_radio.23.a" }
+    text = { trigger = { check_variable = { agk_id = 9124 } } localization_key = "ag_radio.24.a" }
+    text = { trigger = { check_variable = { agk_id = 9125 } } localization_key = "ag_radio.25.a" }
+    text = { trigger = { check_variable = { agk_id = 9126 } } localization_key = "ag_radio.26.a" }
+    text = { trigger = { check_variable = { agk_id = 9127 } } localization_key = "ag_radio.27.a" }
+    text = { trigger = { check_variable = { agk_id = 9128 } } localization_key = "ag_radio.28.a" }
+    text = { trigger = { check_variable = { agk_id = 9129 } } localization_key = "ag_radio.29.a" }
+    text = { trigger = { check_variable = { agk_id = 9130 } } localization_key = "ag_radio.30.a" }
+    text = { trigger = { check_variable = { agk_id = 9131 } } localization_key = "ag_radio.31.a" }
+    text = { trigger = { check_variable = { agk_id = 9132 } } localization_key = "ag_radio.32.a" }
+    text = { trigger = { check_variable = { agk_id = 9133 } } localization_key = "ag_radio.33.a" }
+    text = { trigger = { check_variable = { agk_id = 9134 } } localization_key = "ag_radio.34.a" }
     text = { localization_key = "AGK_blank" }
 }

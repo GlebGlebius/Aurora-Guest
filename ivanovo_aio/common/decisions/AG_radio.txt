@@ -1,0 +1,207 @@
+AGR_station = {
+    AGR_d_open = {
+        icon = AGR_single
+        allowed = { original_tag = AUR }
+        priority = 220
+        visible = { AGR_live = yes is_ai = no NOT = { has_country_flag = AGR_open } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AGR_open
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_close = {
+        icon = AGR_single
+        allowed = { original_tag = AUR }
+        priority = 220
+        visible = { AGR_live = yes is_ai = no has_country_flag = AGR_open }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                clr_country_flag = AGR_open
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_help = {
+        icon = AGR_gost
+        allowed = { original_tag = AUR }
+        priority = 200
+        visible = { AGR_live = yes is_ai = no }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                country_event = { id = ag_radio.33 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_music = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 100
+        visible = { AGR_live = yes is_ai = no }
+        available = { custom_trigger_tooltip = { tooltip = AGR_free_ok check_variable = { agr_days < 1 } } }
+        cost = 0
+        days_re_enable = 14
+        complete_effect = {
+            hidden_effect = {
+                AGR_off = yes
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_quiz = {
+        icon = AGR_pair
+        allowed = { original_tag = AUR }
+        priority = 100
+        visible = { AGR_live = yes is_ai = no }
+        available = { custom_trigger_tooltip = { tooltip = AGR_idle_ok AGR_idle = yes } }
+        cost = 15
+        days_re_enable = 30
+        complete_effect = {
+            hidden_effect = {
+                add_to_variable = { agr_doubt = -30 }
+                add_stability = 0.01
+                AGR_update = yes
+                country_event = { id = ag_radio.34 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_wolf = {
+        icon = AGR_trio
+        allowed = { original_tag = AUR }
+        priority = 100
+        visible = { AGR_live = yes is_ai = no }
+        available = { custom_trigger_tooltip = { tooltip = AGR_idle_ok AGR_idle = yes } }
+        cost = 10
+        days_re_enable = 35
+        complete_effect = {
+            hidden_effect = {
+                AGR_guest = yes
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_fix = {
+        icon = AGR_factory
+        allowed = { original_tag = AUR }
+        priority = 100
+        visible = { AGR_live = yes is_ai = no check_variable = { agr_repair > 0 } }
+        available = { custom_trigger_tooltip = { tooltip = AGR_repair_ok check_variable = { agr_repair > 1 } } }
+        cost = 25
+        complete_effect = {
+            hidden_effect = {
+                set_variable = { agr_repair = 1 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_sov = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 190
+        target_trigger = {
+            FROM = { tag = SOV AGR_foreign_ok = yes }
+        }
+        visible = { AGR_live = yes is_ai = no has_country_flag = AGR_world AGR_first = no NOT = { has_country_flag = AGR_abroad } }
+        available = { custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                AGR_choose = yes
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_list = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 190
+        visible = { AGR_live = yes is_ai = no has_country_flag = AGR_world AGR_first = yes NOT = { has_country_flag = AGR_list } NOT = { has_country_flag = AGR_abroad } }
+        available = { custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AGR_list
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_fold = {
+        icon = AGR_stop
+        allowed = { original_tag = AUR }
+        priority = 190
+        visible = { AGR_live = yes is_ai = no has_country_flag = AGR_list }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                clr_country_flag = AGR_list
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_select = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 60
+        target_trigger = {
+            FROM = { AGR_foreign_ok = yes }
+        }
+        visible = { AGR_live = yes is_ai = no has_country_flag = AGR_world AGR_first = yes has_country_flag = AGR_list NOT = { has_country_flag = AGR_abroad } }
+        available = { custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                AGR_choose = yes
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_home = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 180
+        visible = { AGR_live = yes is_ai = no has_country_flag = AGR_abroad }
+        available = { custom_trigger_tooltip = { tooltip = AGR_free_ok check_variable = { agr_days < 1 } } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                AGR_cancel = yes
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_order = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 195
+        target_trigger = {
+            FROM = { AGR_foreign_ok = yes tag = var:ROOT.agr_target }
+        }
+        visible = { AGR_live = yes is_ai = no has_country_flag = AGR_abroad }
+        available = { custom_trigger_tooltip = { tooltip = AGR_need100 AGR_contact = yes } }
+        cost = 50
+        complete_effect = {
+            hidden_effect = {
+                AGR_order = yes
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

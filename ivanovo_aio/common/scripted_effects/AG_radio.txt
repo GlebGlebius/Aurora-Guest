@@ -1,0 +1,535 @@
+AGR_seed = {
+    random_list = {
+        10 = { set_variable = { agr_key_hz = 0 } }
+        10 = { set_variable = { agr_key_hz = 1 } }
+        10 = { set_variable = { agr_key_hz = 2 } }
+        10 = { set_variable = { agr_key_hz = 3 } }
+        10 = { set_variable = { agr_key_hz = 4 } }
+    }
+
+    random_list = {
+        10 = { set_variable = { agr_key_water = 0 } }
+        10 = { set_variable = { agr_key_water = 1 } }
+        10 = { set_variable = { agr_key_water = 2 } }
+        10 = { set_variable = { agr_key_water = 3 } }
+        10 = { set_variable = { agr_key_water = 4 } }
+    }
+
+    random_list = {
+        10 = { set_variable = { agr_key_power = 0 } }
+        10 = { set_variable = { agr_key_power = 1 } }
+        10 = { set_variable = { agr_key_power = 2 } }
+    }
+    set_country_flag = AGR_seeded
+}
+
+AGR_home = {
+    clr_country_flag = AGR_abroad
+    clear_variable = agr_target
+    set_variable = { agr_goal_hz = agr_key_hz }
+    set_variable = { agr_goal_water = agr_key_water }
+    set_variable = { agr_goal_power = agr_key_power }
+    set_variable = { agr_hz = 2 }
+    set_variable = { agr_water = 2 }
+    set_variable = { agr_power = 1 }
+    set_variable = { agr_score = 0 }
+    set_variable = { agr_reach = 0 }
+    set_variable = { agr_show = 0 }
+    set_variable = { agr_best = 0 }
+    clr_country_flag = AGR_tested
+    clr_country_flag = AGR_saved
+    AGR_readout = yes
+    if = {
+        limit = { has_country_flag = AGR_localset }
+        set_variable = { agr_hz = agr_goal_hz }
+        set_variable = { agr_water = agr_goal_water }
+        set_variable = { agr_power = agr_goal_power }
+        AGR_mark = yes
+        AGR_readout = yes
+    }
+    set_variable = { agr_reach = agr_localreach }
+    AGR_readout = yes
+}
+
+AGR_tune = {
+    set_variable = { agr_target = FROM }
+    FROM = { if = { limit = { NOT = { has_country_flag = AGR_seeded } } AGR_seed = yes set_variable = { agr_progress = 0 } } }
+    set_country_flag = AGR_abroad
+    set_variable = { agr_goal_hz = FROM.agr_key_hz }
+    set_variable = { agr_goal_water = FROM.agr_key_water }
+    set_variable = { agr_goal_power = FROM.agr_key_power }
+    set_variable = { agr_hz = 2 }
+    set_variable = { agr_water = 2 }
+    set_variable = { agr_power = 1 }
+    set_variable = { agr_score = 0 }
+    set_variable = { agr_reach = 0 }
+    set_variable = { agr_show = 0 }
+    set_variable = { agr_best = 0 }
+    clr_country_flag = AGR_tested
+    clr_country_flag = AGR_saved
+    AGR_readout = yes
+    set_variable = { agr_reach = FROM.agr_progress }
+    AGR_readout = yes
+    if = {
+        limit = { FROM = { has_country_flag = AGR_locked } }
+        set_variable = { agr_hz = agr_goal_hz }
+        set_variable = { agr_water = agr_goal_water }
+        set_variable = { agr_power = agr_goal_power }
+        AGR_mark = yes
+        AGR_readout = yes
+    }
+    set_country_flag = AGR_open
+}
+
+AGR_start = {
+    set_country_flag = AGR_radio
+    AGR_seed = yes
+    set_variable = { agr_days = 0 }
+    set_variable = { agr_heat = 0 }
+    set_variable = { agr_doubt = 0 }
+    set_variable = { agr_repair = 0 }
+    set_variable = { agr_runs = 0 }
+    set_variable = { agr_shows = 0 }
+    set_variable = { agr_localreach = 0 }
+    set_variable = { agr_count = 0 }
+    set_variable = { agr_pause = 0 }
+    set_variable = { agr_cast = 0 }
+    set_variable = { agr_fault = 0 }
+    set_variable = { agr_mode = 0 }
+    AGR_home = yes
+    country_event = { id = ag_radio.1 }
+}
+
+AGR_readout = {
+    set_variable = { agr_model = 1 }
+    if = { limit = { has_completed_focus = AUR_r_factory } set_variable = { agr_model = 4 } }
+    else_if = { limit = { has_completed_focus = AUR_r_trio } set_variable = { agr_model = 3 } }
+    else_if = { limit = { has_completed_focus = AUR_r_pair } set_variable = { agr_model = 2 } }
+    set_variable = { agr_khz = agr_hz }
+    multiply_variable = { agr_khz = 200 }
+    add_to_variable = { agr_khz = 98000 }
+    set_variable = { agr_ml = agr_water }
+    multiply_variable = { agr_ml = 500 }
+    add_to_variable = { agr_ml = 500 }
+    set_variable = { agr_watts = agr_power }
+    multiply_variable = { agr_watts = 20 }
+    add_to_variable = { agr_watts = 30 }
+    set_variable = { agr_people = agr_watts }
+    multiply_variable = { agr_people = 480 }
+    if = { limit = { has_completed_focus = AUR_r_pair } add_to_variable = { agr_people = 12000 } }
+    if = { limit = { has_completed_focus = AUR_r_trio } add_to_variable = { agr_people = 18000 } }
+    if = { limit = { has_completed_focus = AUR_r_factory } multiply_variable = { agr_people = 2 } }
+    if = { limit = { check_variable = { agr_doubt > 59 } } divide_variable = { agr_people = 2 } }
+    set_variable = { agr_gain = 8 }
+    if = { limit = { check_variable = { agr_power > 0 } } add_to_variable = { agr_gain = 4 } }
+    if = { limit = { check_variable = { agr_power > 1 } } add_to_variable = { agr_gain = 4 } }
+    if = { limit = { has_completed_focus = AUR_r_pair } add_to_variable = { agr_gain = 4 } }
+    if = { limit = { has_completed_focus = AUR_r_trio } add_to_variable = { agr_gain = 5 } }
+    if = { limit = { check_variable = { agr_score = 100 } } add_to_variable = { agr_gain = 5 } }
+    if = { limit = { check_variable = { agr_doubt > 59 } } divide_variable = { agr_gain = 2 } round_variable = agr_gain }
+    if = { limit = { has_country_flag = AGR_abroad check_variable = { agr_show = 5 } } add_to_variable = { agr_gain = 8 } }
+    set_variable = { agr_risk = agr_power }
+    multiply_variable = { agr_risk = 4 }
+    add_to_variable = { agr_risk = 12 }
+    if = { limit = { has_completed_focus = AUR_r_gost } subtract_from_variable = { agr_risk = 4 } }
+    set_variable = { agr_load = agr_power }
+    multiply_variable = { agr_load = 12 }
+    add_to_variable = { agr_load = 12 }
+    if = { limit = { has_completed_focus = AUR_r_stop } subtract_from_variable = { agr_load = 8 } }
+    set_variable = { agr_score_frame = agr_score }
+    divide_variable = { agr_score_frame = 10 }
+    round_variable = agr_score_frame
+    add_to_variable = { agr_score_frame = 1 }
+    set_variable = { agr_reach_frame = agr_reach }
+    divide_variable = { agr_reach_frame = 10 }
+    round_variable = agr_reach_frame
+    add_to_variable = { agr_reach_frame = 1 }
+    set_variable = { agr_doubt_frame = agr_doubt }
+    divide_variable = { agr_doubt_frame = 10 }
+    round_variable = agr_doubt_frame
+    add_to_variable = { agr_doubt_frame = 1 }
+    set_variable = { agr_heat_frame = agr_heat }
+    divide_variable = { agr_heat_frame = 10 }
+    round_variable = agr_heat_frame
+    add_to_variable = { agr_heat_frame = 1 }
+}
+
+AGR_update = {
+    clamp_variable = { var = agr_reach min = 0 max = 100 }
+    clamp_variable = { var = agr_heat min = 0 max = 100 }
+    clamp_variable = { var = agr_doubt min = 0 max = 100 }
+    if = {
+        limit = { has_country_flag = AGR_abroad }
+        var:agr_target = { set_variable = { agr_progress = AUR.agr_reach } }
+    }
+    else = { set_variable = { agr_localreach = agr_reach } }
+    if = {
+        limit = { check_variable = { agr_doubt > 99 } }
+        set_variable = { agr_repair = 21 }
+        set_variable = { agr_fault = 2 }
+        set_variable = { agr_doubt = 35 }
+        set_variable = { agr_heat = 0 }
+        add_political_power = -25
+        country_event = { id = ag_radio.16 }
+    }
+    else_if = {
+        limit = { check_variable = { agr_heat > 99 } }
+        set_variable = { agr_repair = 7 }
+        set_variable = { agr_fault = 1 }
+        set_variable = { agr_heat = 0 }
+        country_event = { id = ag_radio.17 }
+    }
+    if = {
+        limit = { check_variable = { agr_doubt > 39 } NOT = { has_idea = AGR_rumours } }
+        add_ideas = AGR_rumours
+    }
+    else_if = { limit = { check_variable = { agr_doubt < 40 } has_idea = AGR_rumours } remove_ideas = AGR_rumours }
+    if = {
+        limit = { check_variable = { agr_doubt > 19 } NOT = { has_country_flag = AGR_warn20 } }
+        set_country_flag = AGR_warn20
+        country_event = { id = ag_radio.12 }
+    }
+    if = {
+        limit = { check_variable = { agr_doubt > 39 } NOT = { has_country_flag = AGR_warn40 } }
+        set_country_flag = AGR_warn40
+        country_event = { id = ag_radio.13 }
+    }
+    if = {
+        limit = { check_variable = { agr_doubt > 59 } NOT = { has_country_flag = AGR_warn60 } }
+        set_country_flag = AGR_warn60
+        country_event = { id = ag_radio.14 }
+    }
+    if = {
+        limit = { check_variable = { agr_doubt > 79 } NOT = { has_country_flag = AGR_warn80 } }
+        set_country_flag = AGR_warn80
+        country_event = { id = ag_radio.15 }
+    }
+    AGR_readout = yes
+}
+
+AGR_mark = {
+    set_variable = { agr_score = 100 }
+    set_variable = { agr_last_hz = agr_hz }
+    set_variable = { agr_delta = agr_hz }
+    subtract_from_variable = { agr_delta = agr_goal_hz }
+    if = {
+        limit = { check_variable = { agr_delta < 0 } }
+        multiply_variable = { agr_delta = -1 }
+    }
+    multiply_variable = { agr_delta = 10 }
+    subtract_from_variable = { agr_score = agr_delta }
+    set_variable = { agr_last_water = agr_water }
+    set_variable = { agr_delta = agr_water }
+    subtract_from_variable = { agr_delta = agr_goal_water }
+    if = {
+        limit = { check_variable = { agr_delta < 0 } }
+        multiply_variable = { agr_delta = -1 }
+    }
+    multiply_variable = { agr_delta = 10 }
+    subtract_from_variable = { agr_score = agr_delta }
+    set_variable = { agr_last_power = agr_power }
+    set_variable = { agr_delta = agr_power }
+    subtract_from_variable = { agr_delta = agr_goal_power }
+    if = {
+        limit = { check_variable = { agr_delta < 0 } }
+        multiply_variable = { agr_delta = -1 }
+    }
+    multiply_variable = { agr_delta = 10 }
+    subtract_from_variable = { agr_score = agr_delta }
+    set_country_flag = AGR_tested
+    if = {
+        limit = { OR = { NOT = { has_country_flag = AGR_saved } check_variable = { agr_score > agr_best } } }
+        set_country_flag = AGR_saved
+        set_variable = { agr_best = agr_score }
+        set_variable = { agr_mem_hz = agr_hz }
+        set_variable = { agr_mem_water = agr_water }
+        set_variable = { agr_mem_power = agr_power }
+    }
+    if = {
+        limit = { check_variable = { agr_score = 100 } }
+        if = {
+            limit = { has_country_flag = AGR_abroad }
+            var:agr_target = { set_country_flag = AGR_locked }
+        }
+        else = { set_country_flag = AGR_localset }
+    }
+}
+
+AGR_recall = {
+    set_variable = { agr_hz = agr_mem_hz }
+    set_variable = { agr_water = agr_mem_water }
+    set_variable = { agr_power = agr_mem_power }
+    AGR_mark = yes
+    AGR_readout = yes
+}
+
+AGR_probe = {
+    if = {
+        limit = { AGR_idle = yes }
+        set_variable = { agr_days = 3 }
+        set_variable = { agr_mode = 1 }
+        if = {
+            limit = { has_completed_focus = AUR_r_clock }
+            set_variable = { agr_days = 2 }
+        }
+    }
+}
+
+AGR_broadcast = {
+    if = {
+        limit = { AGR_air = yes check_variable = { agr_show > 0 } }
+        set_variable = { agr_days = 7 }
+        set_variable = { agr_mode = 2 }
+        set_variable = { agr_cast = agr_show }
+    }
+}
+
+AGR_measure = {
+    AGR_mark = yes
+    add_to_variable = { agr_runs = 1 }
+    add_to_variable = { agr_heat = 6 }
+    if = { limit = { check_variable = { agr_runs = 1 } } country_event = { id = ag_radio.2 } }
+    if = { limit = { check_variable = { agr_score = 100 } NOT = { has_country_flag = AGR_exact } }
+        set_country_flag = AGR_exact
+        country_event = { id = ag_radio.3 }
+    }
+    AGR_update = yes
+}
+
+AGR_transmit = {
+    AGR_readout = yes
+    add_to_variable = { agr_shows = 1 }
+    add_to_variable = { agr_reach = agr_gain }
+    add_to_variable = { agr_heat = agr_load }
+    add_to_variable = { agr_doubt = agr_risk }
+    if = { limit = { check_variable = { agr_doubt > 79 } } add_political_power = -10 }
+    if = {
+        limit = { check_variable = { agr_cast = 1 } }
+        if = {
+            limit = { has_idea = AGR_morning }
+            remove_ideas = AGR_morning
+        }
+        add_timed_idea = { idea = AGR_morning days = 30 }
+        if = {
+            limit = { NOT = { has_country_flag = AGR_first_morning } }
+            set_country_flag = AGR_first_morning
+            country_event = { id = ag_radio.26 }
+        }
+    }
+    else_if = {
+        limit = { check_variable = { agr_cast = 2 } }
+        if = {
+            limit = { has_idea = AGR_work }
+            remove_ideas = AGR_work
+        }
+        add_timed_idea = { idea = AGR_work days = 30 }
+        if = {
+            limit = { NOT = { has_country_flag = AGR_first_work } }
+            set_country_flag = AGR_first_work
+            country_event = { id = ag_radio.27 }
+        }
+    }
+    else_if = {
+        limit = { check_variable = { agr_cast = 3 } }
+        if = {
+            limit = { has_idea = AGR_local }
+            remove_ideas = AGR_local
+        }
+        add_timed_idea = { idea = AGR_local days = 30 }
+        if = {
+            limit = { NOT = { has_country_flag = AGR_first_local } }
+            set_country_flag = AGR_first_local
+            country_event = { id = ag_radio.28 }
+        }
+    }
+    else_if = {
+        limit = { check_variable = { agr_cast = 4 } }
+        if = {
+            limit = { has_idea = AGR_trust }
+            remove_ideas = AGR_trust
+        }
+        add_timed_idea = { idea = AGR_trust days = 30 }
+        if = {
+            limit = { NOT = { has_country_flag = AGR_first_trust } }
+            set_country_flag = AGR_first_trust
+            country_event = { id = ag_radio.29 }
+        }
+    }
+    else_if = {
+        limit = { check_variable = { agr_cast = 5 } }
+        if = {
+            limit = { has_idea = AGR_red }
+            remove_ideas = AGR_red
+        }
+        add_timed_idea = { idea = AGR_red days = 30 }
+        if = { limit = { has_country_flag = AGR_abroad }
+            var:agr_target = { add_popularity = { ideology = communism popularity = -0.05 } }
+        }
+        else = { add_popularity = { ideology = communism popularity = -0.05 } }
+        if = {
+            limit = { NOT = { has_country_flag = AGR_first_red } }
+            set_country_flag = AGR_first_red
+            country_event = { id = ag_radio.30 }
+        }
+    }
+    else_if = {
+        limit = { check_variable = { agr_cast = 6 } }
+        if = {
+            limit = { has_idea = AGR_game }
+            remove_ideas = AGR_game
+        }
+        add_timed_idea = { idea = AGR_game days = 30 }
+        if = {
+            limit = { check_variable = { agr_score = 100 } NOT = { has_country_flag = AGR_abroad } NOT = { has_country_flag = AGR_bridge } }
+            set_country_flag = AGR_bridge
+            country_event = { id = ag_radio.9 }
+        }
+        if = {
+            limit = { check_variable = { agr_score < 100 } NOT = { has_country_flag = AGR_black } }
+            set_country_flag = AGR_black
+            country_event = { id = ag_radio.10 }
+        }
+    }
+    AGR_update = yes
+    if = {
+        limit = { has_country_flag = AGR_abroad check_variable = { agr_reach > 99 } NOT = { has_country_flag = AGR_ready } }
+        set_country_flag = AGR_ready
+        country_event = { id = ag_radio.23 }
+    }
+}
+
+AGR_open_world = {
+    set_country_flag = AGR_linked
+    AG_end_encirclement = yes
+}
+
+AGR_order = {
+    FROM = {
+        if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
+        else_if = { limit = { is_in_faction = yes } leave_faction = yes }
+    }
+    puppet = FROM
+    if = {
+        limit = { FROM = { is_subject_of = AUR } }
+        FROM = { set_variable = { agr_progress = 0 } }
+        if = { limit = { FROM = { tag = SOV } } AGR_open_world = yes }
+        add_to_variable = { agr_count = 1 }
+        country_event = { id = ag_radio.24 }
+        clr_country_flag = AGR_ready
+        AGR_home = yes
+    }
+}
+
+AGR_cancel = {
+    set_variable = { agr_days = 0 }
+    set_variable = { agr_mode = 0 }
+    clr_country_flag = AGR_ready
+    AGR_home = yes
+}
+
+AGR_off = {
+    add_to_variable = { agr_doubt = -20 }
+    add_to_variable = { agr_heat = -35 }
+    AGR_update = yes
+}
+
+AGR_bot = {
+    if = {
+        limit = { check_variable = { agr_doubt > 54 } }
+        AGR_off = yes
+        set_variable = { agr_pause = 8 }
+    }
+    else_if = {
+        limit = { NOT = { has_country_flag = AGR_localset } }
+        if = {
+            limit = { has_country_flag = AGR_tested }
+            if = {
+                limit = { check_variable = { agr_hz < agr_goal_hz } }
+                add_to_variable = { agr_hz = 1 }
+            }
+            else_if = {
+                limit = { check_variable = { agr_hz > agr_goal_hz } }
+                add_to_variable = { agr_hz = -1 }
+            }
+            if = {
+                limit = { check_variable = { agr_water < agr_goal_water } }
+                add_to_variable = { agr_water = 1 }
+            }
+            else_if = {
+                limit = { check_variable = { agr_water > agr_goal_water } }
+                add_to_variable = { agr_water = -1 }
+            }
+            if = {
+                limit = { check_variable = { agr_power < agr_goal_power } }
+                add_to_variable = { agr_power = 1 }
+            }
+            else_if = {
+                limit = { check_variable = { agr_power > agr_goal_power } }
+                add_to_variable = { agr_power = -1 }
+            }
+        }
+        AGR_readout = yes
+        AGR_probe = yes
+    }
+    else_if = {
+        limit = { OR = { NOT = { has_country_flag = AGR_bridge } check_variable = { agr_reach < 75 } } }
+        if = { limit = { NOT = { has_country_flag = AGR_bridge } } set_variable = { agr_show = 6 } }
+        else = { random_list = { 1 = { set_variable = { agr_show = 1 } } 1 = { set_variable = { agr_show = 2 } } 1 = { set_variable = { agr_show = 4 } } } }
+        AGR_broadcast = yes
+    }
+    else = { set_variable = { agr_pause = 30 } }
+}
+
+AGR_day = {
+    if = {
+        limit = { has_country_flag = AGR_abroad NOT = { var:agr_target = { AGR_foreign_ok = yes } } }
+        AGR_cancel = yes
+        country_event = { id = ag_radio.25 }
+    }
+    if = {
+        limit = { check_variable = { agr_repair > 0 } }
+        subtract_from_variable = { agr_repair = 1 }
+        if = { limit = { check_variable = { agr_repair = 0 } }
+            set_variable = { agr_fault = 0 }
+            country_event = { id = ag_radio.18 }
+        }
+    }
+    else_if = {
+        limit = { check_variable = { agr_days > 0 } }
+        subtract_from_variable = { agr_days = 1 }
+        if = {
+            limit = { check_variable = { agr_days = 0 } }
+            if = { limit = { check_variable = { agr_mode = 1 } } AGR_measure = yes }
+            else_if = { limit = { check_variable = { agr_mode = 2 } } AGR_transmit = yes }
+            set_variable = { agr_mode = 0 }
+        }
+    }
+    else = {
+        if = {
+            limit = { OR = { check_variable = { agr_doubt > 0 } check_variable = { agr_heat > 0 } } }
+            subtract_from_variable = { agr_heat = 5 }
+            subtract_from_variable = { agr_doubt = 1 }
+            AGR_update = yes
+        }
+        if = {
+            limit = { is_ai = yes NOT = { has_country_flag = AGR_abroad } }
+            if = { limit = { check_variable = { agr_pause > 0 } } subtract_from_variable = { agr_pause = 1 } }
+            else = { AGR_bot = yes }
+        }
+    }
+}
+
+AGR_choose = {
+    clr_country_flag = AGR_list
+    clr_country_flag = AGR_ready
+    AGR_tune = yes
+}
+
+AGR_guest = {
+    subtract_from_variable = { agr_doubt = 35 }
+    random_list = {
+        60 = { country_event = { id = ag_radio.31 } }
+        40 = { add_political_power = -10 country_event = { id = ag_radio.32 } }
+    }
+    AGR_update = yes
+}

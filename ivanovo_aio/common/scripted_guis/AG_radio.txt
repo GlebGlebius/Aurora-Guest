@@ -1,0 +1,194 @@
+scripted_gui = {
+    AGR_console_ui = {
+        context_type = player_context
+        window_name = "AGR_console"
+        visible = {
+            AGR_live = yes has_country_flag = AGR_open
+            AGK_uncovered = yes
+            OR = { NOT = { has_country_flag = AGK_visible } has_country_flag = AGK_folded }
+        }
+        ai_enabled = { always = no }
+        properties = {
+            AGR_model = { frame = agr_model }
+            AGR_score_bar = { frame = agr_score_frame }
+            AGR_reach_bar = { frame = agr_reach_frame }
+            AGR_heat_bar = { frame = agr_heat_frame }
+            AGR_doubt_bar = { frame = agr_doubt_frame }
+        }
+        triggers = {
+            AGR_btn_hzleft_click_enabled = {
+                AGR_idle = yes check_variable = { agr_hz > 0 }
+            }
+
+            AGR_btn_hzright_click_enabled = {
+                AGR_idle = yes check_variable = { agr_hz < 4 }
+            }
+
+            AGR_btn_waterleft_click_enabled = {
+                AGR_idle = yes check_variable = { agr_water > 0 }
+            }
+
+            AGR_btn_waterright_click_enabled = {
+                AGR_idle = yes check_variable = { agr_water < 4 }
+            }
+
+            AGR_btn_powerleft_click_enabled = {
+                AGR_idle = yes check_variable = { agr_power > 0 }
+            }
+
+            AGR_btn_powerright_click_enabled = {
+                AGR_idle = yes check_variable = { agr_power < 2 }
+            }
+
+            AGR_btn_cycleleft_click_enabled = {
+                AGR_idle = yes
+            }
+
+            AGR_btn_cycleright_click_enabled = {
+                AGR_idle = yes
+            }
+
+            AGR_btn_recall_click_enabled = {
+                AGR_idle = yes has_country_flag = AGR_saved
+            }
+
+            AGR_btn_probe_click_enabled = {
+                AGR_idle = yes
+            }
+
+            AGR_btn_cast_click_enabled = {
+                AGR_air = yes check_variable = { agr_show > 0 }
+            }
+        }
+        effects = {
+            AGR_btn_x_click = {
+                hidden_effect = {
+                    clr_country_flag = AGR_open
+                }
+            }
+
+            AGR_btn_hzleft_click = {
+                hidden_effect = {
+                    if = {
+                        limit = { AGR_idle = yes check_variable = { agr_hz > 0 } }
+                        add_to_variable = { agr_hz = -1 }
+                        AGR_readout = yes
+                    }
+                }
+            }
+
+            AGR_btn_hzright_click = {
+                hidden_effect = {
+                    if = {
+                        limit = { AGR_idle = yes check_variable = { agr_hz < 4 } }
+                        add_to_variable = { agr_hz = 1 }
+                        AGR_readout = yes
+                    }
+                }
+            }
+
+            AGR_btn_waterleft_click = {
+                hidden_effect = {
+                    if = {
+                        limit = { AGR_idle = yes check_variable = { agr_water > 0 } }
+                        add_to_variable = { agr_water = -1 }
+                        AGR_readout = yes
+                    }
+                }
+            }
+
+            AGR_btn_waterright_click = {
+                hidden_effect = {
+                    if = {
+                        limit = { AGR_idle = yes check_variable = { agr_water < 4 } }
+                        add_to_variable = { agr_water = 1 }
+                        AGR_readout = yes
+                    }
+                }
+            }
+
+            AGR_btn_powerleft_click = {
+                hidden_effect = {
+                    if = {
+                        limit = { AGR_idle = yes check_variable = { agr_power > 0 } }
+                        add_to_variable = { agr_power = -1 }
+                        AGR_readout = yes
+                    }
+                }
+            }
+
+            AGR_btn_powerright_click = {
+                hidden_effect = {
+                    if = {
+                        limit = { AGR_idle = yes check_variable = { agr_power < 2 } }
+                        add_to_variable = { agr_power = 1 }
+                        AGR_readout = yes
+                    }
+                }
+            }
+
+            AGR_btn_cycleleft_click = {
+                hidden_effect = {
+                    if = {
+                        limit = { AGR_idle = yes }
+                        add_to_variable = { agr_show = -1 }
+                        if = {
+                            limit = { check_variable = { agr_show > 6 } }
+                            set_variable = { agr_show = 0 }
+                        }
+                        if = {
+                            limit = { check_variable = { agr_show < 0 } }
+                            set_variable = { agr_show = 6 }
+                        }
+                        AGR_readout = yes
+                    }
+                }
+            }
+
+            AGR_btn_cycleright_click = {
+                hidden_effect = {
+                    if = {
+                        limit = { AGR_idle = yes }
+                        add_to_variable = { agr_show = 1 }
+                        if = {
+                            limit = { check_variable = { agr_show > 6 } }
+                            set_variable = { agr_show = 0 }
+                        }
+                        if = {
+                            limit = { check_variable = { agr_show < 0 } }
+                            set_variable = { agr_show = 6 }
+                        }
+                        AGR_readout = yes
+                    }
+                }
+            }
+
+            AGR_btn_recall_click = {
+                hidden_effect = {
+                    if = {
+                        limit = { AGR_idle = yes has_country_flag = AGR_saved }
+                        AGR_recall = yes
+                    }
+                }
+            }
+
+            AGR_btn_probe_click = {
+                hidden_effect = {
+                    if = {
+                        limit = { AGR_idle = yes }
+                        AGR_probe = yes
+                    }
+                }
+            }
+
+            AGR_btn_cast_click = {
+                hidden_effect = {
+                    if = {
+                        limit = { AGR_air = yes check_variable = { agr_show > 0 } }
+                        AGR_broadcast = yes
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,52 @@
+ideas = {
+    country = {
+        AGR_morning = {
+            picture = AGR_clock
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = 0.06 }
+        }
+        AGR_work = {
+            picture = AGR_factory
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = 0.15 }
+        }
+        AGR_local = {
+            picture = AGR_pair
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { consumer_goods_factor = -0.12 }
+        }
+        AGR_trust = {
+            picture = AGR_eye
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { political_power_gain = 0.50 }
+        }
+        AGR_red = {
+            picture = AGR_stop
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { communism_drift = -0.12 }
+        }
+        AGR_game = {
+            picture = AGR_gost
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { research_speed_factor = 0.10 }
+        }
+        AGR_rumours = {
+            picture = AGR_tower
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { stability_factor = -0.08 }
+        }
+        AGR_plant = {
+            picture = AGR_trio
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = { production_speed_buildings_factor = 0.10 }
+        }
+    }
+}

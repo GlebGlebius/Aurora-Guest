@@ -1,0 +1,7 @@
+AGR_station = {
+    icon = AGR_station
+    priority = 210
+    allowed = { original_tag = AUR }
+    visible = { AGR_live = yes is_ai = no }
+    visible_when_empty = yes
+}

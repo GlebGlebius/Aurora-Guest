@@ -1,0 +1,411 @@
+guiTypes = {
+    containerWindowType = {
+        name = "AGR_console"
+        orientation = CENTER
+        position = { x = -320 y = -280 }
+        size = { width = 640 height = 560 }
+        moveable = yes
+        background = { name = "Background" spriteType = "GFX_tiled_window_transparent" }
+        iconType = {
+            name = "AGR_case"
+            spriteType = "GFX_AGR_case"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+
+        iconType = {
+            name = "AGR_model"
+            spriteType = "GFX_AGR_stage"
+            position = { x = 46 y = 14 }
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_title"
+            position = { x = 58 y = 18 }
+            font = "hoi_18mbs"
+            text = "AGR_title"
+            maxWidth = 524
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_target"
+            position = { x = 48 y = 49 }
+            font = "hoi_18mbs"
+            text = "AGR_target"
+            maxWidth = 544
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_status"
+            position = { x = 32 y = 80 }
+            font = "hoi_18mbs"
+            text = "AGR_status"
+            maxWidth = 576
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        buttonType = {
+            name = "AGR_btn_x"
+            position = { x = 585 y = 14 }
+            spriteType = "GFX_AGR_x"
+            clicksound = click_default
+            pdx_tooltip = "AGR_hide"
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_hz"
+            position = { x = 23 y = 121 }
+            font = "hoi_16mbs"
+            text = "AGR_hz"
+            maxWidth = 192
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_hz_val"
+            position = { x = 57 y = 151 }
+            font = "hoi_18mbs"
+            text = "AGR_hz_val"
+            maxWidth = 124
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        buttonType = {
+            name = "AGR_btn_hzleft"
+            position = { x = 29 y = 145 }
+            spriteType = "GFX_AGR_left"
+            clicksound = click_default
+            pdx_tooltip = "AGR_hz_tip"
+        }
+
+        buttonType = {
+            name = "AGR_btn_hzright"
+            position = { x = 179 y = 145 }
+            spriteType = "GFX_AGR_right"
+            clicksound = click_default
+            pdx_tooltip = "AGR_hz_tip"
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_hz_hint"
+            position = { x = 23 y = 188 }
+            font = "hoi_16mbs"
+            text = "AGR_hz_hint"
+            maxWidth = 192
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_water"
+            position = { x = 223 y = 121 }
+            font = "hoi_16mbs"
+            text = "AGR_water"
+            maxWidth = 192
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_water_val"
+            position = { x = 257 y = 151 }
+            font = "hoi_18mbs"
+            text = "AGR_water_val"
+            maxWidth = 124
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        buttonType = {
+            name = "AGR_btn_waterleft"
+            position = { x = 229 y = 145 }
+            spriteType = "GFX_AGR_left"
+            clicksound = click_default
+            pdx_tooltip = "AGR_water_tip"
+        }
+
+        buttonType = {
+            name = "AGR_btn_waterright"
+            position = { x = 379 y = 145 }
+            spriteType = "GFX_AGR_right"
+            clicksound = click_default
+            pdx_tooltip = "AGR_water_tip"
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_water_hint"
+            position = { x = 223 y = 188 }
+            font = "hoi_16mbs"
+            text = "AGR_water_hint"
+            maxWidth = 192
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_power"
+            position = { x = 423 y = 121 }
+            font = "hoi_16mbs"
+            text = "AGR_power"
+            maxWidth = 192
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_power_val"
+            position = { x = 457 y = 151 }
+            font = "hoi_18mbs"
+            text = "AGR_power_val"
+            maxWidth = 124
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        buttonType = {
+            name = "AGR_btn_powerleft"
+            position = { x = 429 y = 145 }
+            spriteType = "GFX_AGR_left"
+            clicksound = click_default
+            pdx_tooltip = "AGR_power_tip"
+        }
+
+        buttonType = {
+            name = "AGR_btn_powerright"
+            position = { x = 579 y = 145 }
+            spriteType = "GFX_AGR_right"
+            clicksound = click_default
+            pdx_tooltip = "AGR_power_tip"
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_power_hint"
+            position = { x = 423 y = 188 }
+            font = "hoi_16mbs"
+            text = "AGR_power_hint"
+            maxWidth = 192
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_score"
+            position = { x = 28 y = 224 }
+            font = "hoi_16mbs"
+            text = "AGR_score"
+            maxWidth = 281
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        iconType = {
+            name = "AGR_score_bar"
+            spriteType = "GFX_AGR_green"
+            position = { x = 38 y = 247 }
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_reach"
+            position = { x = 330 y = 224 }
+            font = "hoi_16mbs"
+            text = "AGR_reach"
+            maxWidth = 281
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        iconType = {
+            name = "AGR_reach_bar"
+            spriteType = "GFX_AGR_green"
+            position = { x = 340 y = 247 }
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_heat"
+            position = { x = 28 y = 278 }
+            font = "hoi_16mbs"
+            text = "AGR_heat"
+            maxWidth = 281
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        iconType = {
+            name = "AGR_heat_bar"
+            spriteType = "GFX_AGR_amber"
+            position = { x = 38 y = 301 }
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_doubt"
+            position = { x = 330 y = 278 }
+            font = "hoi_16mbs"
+            text = "AGR_doubt"
+            maxWidth = 281
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        iconType = {
+            name = "AGR_doubt_bar"
+            spriteType = "GFX_AGR_amber"
+            position = { x = 340 y = 301 }
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_listeners"
+            position = { x = 18 y = 333 }
+            font = "hoi_16mbs"
+            text = "AGR_listeners"
+            maxWidth = 604
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        buttonType = {
+            name = "AGR_btn_cycleleft"
+            position = { x = 36 y = 363 }
+            spriteType = "GFX_AGR_left"
+            clicksound = click_default
+            pdx_tooltip = "AGR_program"
+        }
+
+        buttonType = {
+            name = "AGR_btn_cycleright"
+            position = { x = 572 y = 363 }
+            spriteType = "GFX_AGR_right"
+            clicksound = click_default
+            pdx_tooltip = "AGR_program"
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_program_name"
+            position = { x = 72 y = 369 }
+            font = "hoi_18mbs"
+            text = "AGR_program_name"
+            maxWidth = 496
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_program_bonus"
+            position = { x = 22 y = 400 }
+            font = "hoi_16mbs"
+            text = "AGR_program_bonus"
+            maxWidth = 596
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_guide"
+            position = { x = 18 y = 434 }
+            font = "hoi_16mbs"
+            text = "AGR_guide"
+            maxWidth = 604
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        buttonType = {
+            name = "AGR_btn_recall"
+            position = { x = 24 y = 469 }
+            spriteType = "GFX_AGR_brass"
+            clicksound = click_default
+            pdx_tooltip = "AGR_recall_tip"
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_recall"
+            position = { x = 26 y = 480 }
+            font = "hoi_18mbs"
+            text = "AGR_recall"
+            maxWidth = 188
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        buttonType = {
+            name = "AGR_btn_probe"
+            position = { x = 224 y = 469 }
+            spriteType = "GFX_AGR_brass"
+            clicksound = click_default
+            pdx_tooltip = "AGR_probe_tip"
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_probe"
+            position = { x = 226 y = 480 }
+            font = "hoi_18mbs"
+            text = "AGR_probe"
+            maxWidth = 188
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        buttonType = {
+            name = "AGR_btn_cast"
+            position = { x = 424 y = 469 }
+            spriteType = "GFX_AGR_onair"
+            clicksound = click_default
+            pdx_tooltip = "AGR_cast_tip"
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_cast"
+            position = { x = 426 y = 480 }
+            font = "hoi_18mbs"
+            text = "AGR_cast"
+            maxWidth = 188
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextBoxType = {
+            name = "AGR_label_foot"
+            position = { x = 22 y = 523 }
+            font = "hoi_16mbs"
+            text = "AGR_foot"
+            maxWidth = 596
+            maxHeight = 24
+            format = center
+            alwaystransparent = yes
+        }
+    }
+}

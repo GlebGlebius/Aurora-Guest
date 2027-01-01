@@ -498,6 +498,236 @@ focus_tree = {
     }
 
     focus = {
+        id = AUR_r_single
+        icon = GFX_AGR_single
+        x = 16
+        y = 13
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_k_whistle }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok has_country_flag = AG_seated_peace has_country_leader_ideology = AG_true_neutral }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_political_power = 35
+            custom_effect_tooltip = AGR_start_tt
+            hidden_effect = {
+                AGR_start = yes
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_r_clock
+        icon = GFX_AGR_clock
+        x = 14
+        y = 14
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_r_single }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok has_country_flag = AG_seated_peace has_country_leader_ideology = AG_true_neutral }
+            custom_trigger_tooltip = { tooltip = AGR_need_run check_variable = { agr_runs > 0 } }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_tech_bonus = { name = AGR_clock_bonus bonus = 0.5 uses = 1 category = electronics }
+            custom_effect_tooltip = AGR_clock_tt
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_radio.4 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_r_gost
+        icon = GFX_AGR_gost
+        x = 18
+        y = 14
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_r_single }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok has_country_flag = AG_seated_peace has_country_leader_ideology = AG_true_neutral }
+            custom_trigger_tooltip = { tooltip = AGR_need70 check_variable = { agr_best > 69 } }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_stability = 0.03
+            custom_effect_tooltip = AGR_gost_tt
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_radio.5 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_r_pair
+        icon = GFX_AGR_pair
+        x = 16
+        y = 15
+        cost = 3
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_r_clock }
+        prerequisite = { focus = AUR_r_gost }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok has_country_flag = AG_seated_peace has_country_leader_ideology = AG_true_neutral }
+            custom_trigger_tooltip = { tooltip = AGR_need_air check_variable = { agr_shows > 0 } }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_political_power = 50
+            custom_effect_tooltip = AGR_pair_tt
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_radio.6 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_r_trio
+        icon = GFX_AGR_trio
+        x = 14
+        y = 16
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_r_pair }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok has_country_flag = AG_seated_peace has_country_leader_ideology = AG_true_neutral }
+            custom_trigger_tooltip = { tooltip = AGR_need3 check_variable = { agr_shows > 2 } }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            253 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+            custom_effect_tooltip = AGR_trio_tt
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_radio.7 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_r_stop
+        icon = GFX_AGR_stop
+        x = 18
+        y = 16
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_r_pair }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok has_country_flag = AG_seated_peace has_country_leader_ideology = AG_true_neutral }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_stability = 0.04
+            custom_effect_tooltip = AGR_stop_tt
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_radio.8 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_r_factory
+        icon = GFX_AGR_factory
+        x = 16
+        y = 17
+        cost = 4
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_r_trio }
+        prerequisite = { focus = AUR_r_stop }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok has_country_flag = AG_seated_peace has_country_leader_ideology = AG_true_neutral }
+            custom_trigger_tooltip = { tooltip = AGR_need60 check_variable = { agr_localreach > 59 } }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_ideas = AGR_plant
+            custom_effect_tooltip = AGR_factory_tt
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_radio.11 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_r_eye
+        icon = GFX_AGR_eye
+        x = 16
+        y = 18
+        cost = 3
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_r_factory }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok has_country_flag = AG_seated_peace has_country_leader_ideology = AG_true_neutral }
+            custom_trigger_tooltip = { tooltip = AGR_need_show has_country_flag = AGR_bridge }
+            custom_trigger_tooltip = { tooltip = AGR_safe check_variable = { agr_doubt < 60 } check_variable = { agr_repair < 1 } }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_political_power = 75
+            custom_effect_tooltip = AGR_test_tt
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_radio.19 }
+                if = {
+                    limit = { is_ai = yes }
+                    set_country_flag = AGR_passed
+                }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_r_tower
+        icon = GFX_AGR_tower
+        x = 16
+        y = 19
+        cost = 3
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_r_eye }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok has_country_flag = AG_seated_peace has_country_leader_ideology = AG_true_neutral }
+            custom_trigger_tooltip = { tooltip = AGR_passed has_country_flag = AGR_passed }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 12 }
+        completion_reward = {
+            add_stability = 0.05
+            custom_effect_tooltip = AGR_world_tt
+            hidden_effect = {
+                AGR_readout = yes
+                set_country_flag = AGR_world
+                country_event = { id = ag_radio.22 }
+            }
+        }
+    }
+
+    focus = {
         id = AUR_wolf_auction
         icon = GFX_AG_wolf_auction
         x = 16
