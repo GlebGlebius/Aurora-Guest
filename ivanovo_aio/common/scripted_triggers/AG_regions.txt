@@ -1,0 +1,91 @@
+# The base map puts Central American and Caribbean capitals on the
+# South American continent. Route them with the northern time zones.
+AGZ_isthmus_and_islands = {
+    OR = {
+        state = 304 state = 311 state = 312 state = 313 state = 314
+        state = 315 state = 316 state = 317 state = 318 state = 319
+        state = 685 state = 686 state = 689 state = 690 state = 691
+        state = 692 state = 693 state = 694 state = 695 state = 696
+    }
+}
+AGZ_north = { OR = { is_on_continent = north_america AGZ_isthmus_and_islands = yes } }
+AGZ_south = { is_on_continent = south_america AGZ_isthmus_and_islands = no }
+
+# Regional radio belongs to the captain of Aurora. The eight national
+# desks stay separate, even when their capital moves or they change regime.
+AGZ_national = {
+    OR = { tag = SOV tag = GER tag = USA tag = ENG tag = FRA tag = ITA tag = JAP tag = CHI }
+}
+
+AGZ_unbound = {
+    exists = yes
+    NOT = { tag = AUR }
+    AGZ_national = no
+    NOT = { AND = { is_subject_of = AUR has_country_flag = AGR_bound } }
+}
+
+AGZ_safe = {
+    has_capitulated = no
+    NOT = { has_war_with = AUR }
+    OR = { is_subject = no overlord = { NOT = { has_war_with = AUR } } }
+}
+
+AGZ_menu = {
+    AGR_live = yes is_ai = no has_country_flag = AGR_world AGR_first = yes
+    has_country_flag = AGR_list NOT = { has_country_flag = AGR_abroad }
+}
+
+AGZ_live = {
+    AGR_live = yes is_ai = no has_country_flag = AGR_abroad has_country_flag = AGZ_active
+}
+
+AGZ_desk = {
+    AGZ_live = yes check_variable = { agr_reach > 34 } NOT = { has_country_flag = AGZ_pass }
+}
+
+AGZ_order_ready = {
+    AGZ_live = yes AGR_idle = yes check_variable = { agr_reach > 99 }
+    has_country_flag = AGZ_pass check_variable = { agz_n > 0 }
+}
+
+AGZ_signal = {
+    OR = {
+        has_country_flag = AGZ_pass
+        AND = {
+            AGZ_desk = yes
+            OR = {
+                AND = { check_variable = { agz_region = 1 } check_variable = { agz_words = 3 } }
+                AND = { check_variable = { agz_region = 2 } check_variable = { agz_shift = 0 } }
+                AND = { check_variable = { agz_region = 3 } check_variable = { agz_goals = 3 } }
+                AND = { check_variable = { agz_region = 4 } has_country_flag = AGZ_cell check_variable = { agr_power > 0 } check_variable = { agr_heat < 31 } }
+                AND = { check_variable = { agz_region = 5 } check_variable = { agr_water = agz_pot } }
+                AND = { check_variable = { agz_region = 6 } has_country_flag = AGZ_low has_country_flag = AGZ_high }
+                AND = { check_variable = { agz_region = 7 } check_variable = { agz_light > 0 } }
+            }
+        }
+    }
+}
+
+# Evaluated in a potential recipient. Match the current capital, including
+# tags released or created after the start of the campaign.
+AGZ_here = {
+    OR = {
+        AND = { AUR = { check_variable = { agz_region = 1 } } capital_scope = { is_on_continent = europe } }
+        AND = { AUR = { check_variable = { agz_region = 2 } } capital_scope = { AGZ_north = yes } }
+        AND = { AUR = { check_variable = { agz_region = 3 } } capital_scope = { AGZ_south = yes } }
+        AND = { AUR = { check_variable = { agz_region = 4 } } capital_scope = { is_on_continent = africa } }
+        AND = { AUR = { check_variable = { agz_region = 5 } } capital_scope = { is_on_continent = middle_east } }
+        AND = { AUR = { check_variable = { agz_region = 6 } } capital_scope = { is_on_continent = asia } }
+        AND = { AUR = { check_variable = { agz_region = 7 } } capital_scope = { is_on_continent = australia } }
+    }
+}
+
+AGZ_allowed = {
+    OR = {
+        AND = { NOT = { has_country_flag = AGZ_active } AGW_can_cast = yes }
+        AND = {
+            AGZ_live = yes
+            OR = { NOT = { check_variable = { agr_show = 7 } } AGZ_signal = yes }
+        }
+    }
+}

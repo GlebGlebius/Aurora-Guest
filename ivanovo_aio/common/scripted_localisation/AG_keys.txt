@@ -245,6 +245,24 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 9243 } } localization_key = "ag_world.43.t" }
     text = { trigger = { check_variable = { agk_id = 9244 } } localization_key = "ag_world.44.t" }
     text = { trigger = { check_variable = { agk_id = 9245 } } localization_key = "ag_world.45.t" }
+    text = { trigger = { check_variable = { agk_id = 9301 } } localization_key = "ag_regions.1.t" }
+    text = { trigger = { check_variable = { agk_id = 9302 } } localization_key = "ag_regions.2.t" }
+    text = { trigger = { check_variable = { agk_id = 9303 } } localization_key = "ag_regions.3.t" }
+    text = { trigger = { check_variable = { agk_id = 9304 } } localization_key = "ag_regions.4.t" }
+    text = { trigger = { check_variable = { agk_id = 9305 } } localization_key = "ag_regions.5.t" }
+    text = { trigger = { check_variable = { agk_id = 9306 } } localization_key = "ag_regions.6.t" }
+    text = { trigger = { check_variable = { agk_id = 9307 } } localization_key = "ag_regions.7.t" }
+    text = { trigger = { check_variable = { agk_id = 9308 } } localization_key = "ag_regions.8.t" }
+    text = { trigger = { check_variable = { agk_id = 9309 } } localization_key = "ag_regions.9.t" }
+    text = { trigger = { check_variable = { agk_id = 9310 } } localization_key = "ag_regions.10.t" }
+    text = { trigger = { check_variable = { agk_id = 9311 } } localization_key = "ag_regions.11.t" }
+    text = { trigger = { check_variable = { agk_id = 9312 } } localization_key = "ag_regions.12.t" }
+    text = { trigger = { check_variable = { agk_id = 9313 } } localization_key = "ag_regions.13.t" }
+    text = { trigger = { check_variable = { agk_id = 9314 } } localization_key = "ag_regions.14.t" }
+    text = { trigger = { check_variable = { agk_id = 9315 } } localization_key = "ag_regions.15.t" }
+    text = { trigger = { check_variable = { agk_id = 9316 } } localization_key = "ag_regions.16.t" }
+    text = { trigger = { check_variable = { agk_id = 9317 } } localization_key = "ag_regions.17.t" }
+    text = { trigger = { check_variable = { agk_id = 9318 } } localization_key = "ag_regions.18.t" }
     text = { trigger = { check_variable = { agk_id = 6301 } } localization_key = "ag_world.46.t" }
     text = { localization_key = "AGK_blank" }
 }
@@ -496,6 +514,24 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 9243 } } localization_key = "ag_world.43.d" }
     text = { trigger = { check_variable = { agk_id = 9244 } } localization_key = "ag_world.44.d" }
     text = { trigger = { check_variable = { agk_id = 9245 } } localization_key = "ag_world.45.d" }
+    text = { trigger = { check_variable = { agk_id = 9301 } } localization_key = "ag_regions.1.d" }
+    text = { trigger = { check_variable = { agk_id = 9302 } } localization_key = "ag_regions.2.d" }
+    text = { trigger = { check_variable = { agk_id = 9303 } } localization_key = "ag_regions.3.d" }
+    text = { trigger = { check_variable = { agk_id = 9304 } } localization_key = "ag_regions.4.d" }
+    text = { trigger = { check_variable = { agk_id = 9305 } } localization_key = "ag_regions.5.d" }
+    text = { trigger = { check_variable = { agk_id = 9306 } } localization_key = "ag_regions.6.d" }
+    text = { trigger = { check_variable = { agk_id = 9307 } } localization_key = "ag_regions.7.d" }
+    text = { trigger = { check_variable = { agk_id = 9308 } } localization_key = "ag_regions.8.d" }
+    text = { trigger = { check_variable = { agk_id = 9309 } } localization_key = "ag_regions.9.d" }
+    text = { trigger = { check_variable = { agk_id = 9310 } } localization_key = "ag_regions.10.d" }
+    text = { trigger = { check_variable = { agk_id = 9311 } } localization_key = "ag_regions.11.d" }
+    text = { trigger = { check_variable = { agk_id = 9312 } } localization_key = "ag_regions.12.d" }
+    text = { trigger = { check_variable = { agk_id = 9313 } } localization_key = "ag_regions.13.d" }
+    text = { trigger = { check_variable = { agk_id = 9314 } } localization_key = "ag_regions.14.d" }
+    text = { trigger = { check_variable = { agk_id = 9315 } } localization_key = "ag_regions.15.d" }
+    text = { trigger = { check_variable = { agk_id = 9316 } } localization_key = "ag_regions.16.d" }
+    text = { trigger = { check_variable = { agk_id = 9317 } } localization_key = "ag_regions.17.d" }
+    text = { trigger = { check_variable = { agk_id = 9318 } } localization_key = "ag_regions.18.d" }
     text = { trigger = { check_variable = { agk_id = 6301 } } localization_key = "ag_world.46.d" }
     text = { localization_key = "AGK_blank" }
 }
@@ -747,6 +783,24 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 9243 } } localization_key = "GFX_AGR_page_moscow" }
     text = { trigger = { check_variable = { agk_id = 9244 } } localization_key = "GFX_AGR_page_clock" }
     text = { trigger = { check_variable = { agk_id = 9245 } } localization_key = "GFX_AGR_page_cat" }
+    text = { trigger = { check_variable = { agk_id = 9301 } } localization_key = "GFX_AGR_page_ears" }
+    text = { trigger = { check_variable = { agk_id = 9302 } } localization_key = "GFX_AGR_page_clock" }
+    text = { trigger = { check_variable = { agk_id = 9303 } } localization_key = "GFX_AGR_page_interview" }
+    text = { trigger = { check_variable = { agk_id = 9304 } } localization_key = "GFX_AGR_page_heap" }
+    text = { trigger = { check_variable = { agk_id = 9305 } } localization_key = "GFX_AGR_page_cat" }
+    text = { trigger = { check_variable = { agk_id = 9306 } } localization_key = "GFX_AGR_page_ears" }
+    text = { trigger = { check_variable = { agk_id = 9307 } } localization_key = "GFX_AGR_page_bridge" }
+    text = { trigger = { check_variable = { agk_id = 9308 } } localization_key = "GFX_AGR_page_ears" }
+    text = { trigger = { check_variable = { agk_id = 9309 } } localization_key = "GFX_AGR_page_clock" }
+    text = { trigger = { check_variable = { agk_id = 9310 } } localization_key = "GFX_AGR_page_interview" }
+    text = { trigger = { check_variable = { agk_id = 9311 } } localization_key = "GFX_AGR_page_heap" }
+    text = { trigger = { check_variable = { agk_id = 9312 } } localization_key = "GFX_AGR_page_cat" }
+    text = { trigger = { check_variable = { agk_id = 9313 } } localization_key = "GFX_AGR_page_ears" }
+    text = { trigger = { check_variable = { agk_id = 9314 } } localization_key = "GFX_AGR_page_bridge" }
+    text = { trigger = { check_variable = { agk_id = 9315 } } localization_key = "GFX_AGR_page_cat" }
+    text = { trigger = { check_variable = { agk_id = 9316 } } localization_key = "GFX_AGR_page_moscow" }
+    text = { trigger = { check_variable = { agk_id = 9317 } } localization_key = "GFX_AGR_page_sign" }
+    text = { trigger = { check_variable = { agk_id = 9318 } } localization_key = "GFX_AGR_page_bridge" }
     text = { trigger = { check_variable = { agk_id = 6301 } } localization_key = "GFX_AG_wire_2" }
     text = { localization_key = "GFX_AG_event_signal" }
 }
@@ -998,6 +1052,24 @@ defined_text = {
     text = { trigger = { check_variable = { agk_id = 9243 } } localization_key = "ag_world.43.a" }
     text = { trigger = { check_variable = { agk_id = 9244 } } localization_key = "ag_world.44.a" }
     text = { trigger = { check_variable = { agk_id = 9245 } } localization_key = "ag_world.45.a" }
+    text = { trigger = { check_variable = { agk_id = 9301 } } localization_key = "ag_regions.1.a" }
+    text = { trigger = { check_variable = { agk_id = 9302 } } localization_key = "ag_regions.2.a" }
+    text = { trigger = { check_variable = { agk_id = 9303 } } localization_key = "ag_regions.3.a" }
+    text = { trigger = { check_variable = { agk_id = 9304 } } localization_key = "ag_regions.4.a" }
+    text = { trigger = { check_variable = { agk_id = 9305 } } localization_key = "ag_regions.5.a" }
+    text = { trigger = { check_variable = { agk_id = 9306 } } localization_key = "ag_regions.6.a" }
+    text = { trigger = { check_variable = { agk_id = 9307 } } localization_key = "ag_regions.7.a" }
+    text = { trigger = { check_variable = { agk_id = 9308 } } localization_key = "ag_regions.8.a" }
+    text = { trigger = { check_variable = { agk_id = 9309 } } localization_key = "ag_regions.9.a" }
+    text = { trigger = { check_variable = { agk_id = 9310 } } localization_key = "ag_regions.10.a" }
+    text = { trigger = { check_variable = { agk_id = 9311 } } localization_key = "ag_regions.11.a" }
+    text = { trigger = { check_variable = { agk_id = 9312 } } localization_key = "ag_regions.12.a" }
+    text = { trigger = { check_variable = { agk_id = 9313 } } localization_key = "ag_regions.13.a" }
+    text = { trigger = { check_variable = { agk_id = 9314 } } localization_key = "ag_regions.14.a" }
+    text = { trigger = { check_variable = { agk_id = 9315 } } localization_key = "ag_regions.15.a" }
+    text = { trigger = { check_variable = { agk_id = 9316 } } localization_key = "ag_regions.16.a" }
+    text = { trigger = { check_variable = { agk_id = 9317 } } localization_key = "ag_regions.17.a" }
+    text = { trigger = { check_variable = { agk_id = 9318 } } localization_key = "ag_regions.18.a" }
     text = { trigger = { check_variable = { agk_id = 6301 } } localization_key = "ag_world.46.a" }
     text = { localization_key = "AGK_blank" }
 }

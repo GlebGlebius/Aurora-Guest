@@ -1,0 +1,51 @@
+defined_text = {
+    name = GetAGZName
+    text = { trigger = { check_variable = { agz_region = 1 } } localization_key = AGZ_title_eu }
+    text = { trigger = { check_variable = { agz_region = 2 } } localization_key = AGZ_title_na }
+    text = { trigger = { check_variable = { agz_region = 3 } } localization_key = AGZ_title_sa }
+    text = { trigger = { check_variable = { agz_region = 4 } } localization_key = AGZ_title_af }
+    text = { trigger = { check_variable = { agz_region = 5 } } localization_key = AGZ_title_me }
+    text = { trigger = { check_variable = { agz_region = 6 } } localization_key = AGZ_title_as }
+    text = { localization_key = AGZ_title_oc }
+}
+
+defined_text = {
+    name = GetAGZShow
+    text = { trigger = { check_variable = { agz_region = 1 } } localization_key = AGZ_show_eu }
+    text = { trigger = { check_variable = { agz_region = 2 } } localization_key = AGZ_show_na }
+    text = { trigger = { check_variable = { agz_region = 3 } } localization_key = AGZ_show_sa }
+    text = { trigger = { check_variable = { agz_region = 4 } } localization_key = AGZ_show_af }
+    text = { trigger = { check_variable = { agz_region = 5 } } localization_key = AGZ_show_me }
+    text = { trigger = { check_variable = { agz_region = 6 } } localization_key = AGZ_show_as }
+    text = { localization_key = AGZ_show_oc }
+}
+
+defined_text = {
+    name = GetAGZWord
+    text = { trigger = { check_variable = { agz_word = 1 } } localization_key = AGZ_word1 }
+    text = { trigger = { check_variable = { agz_word = 2 } } localization_key = AGZ_word2 }
+    text = { localization_key = AGZ_word3 }
+}
+
+defined_text = {
+    name = GetAGZGuide
+    text = { trigger = { check_variable = { agz_n < 1 } } localization_key = AGZ_h_empty }
+    text = { trigger = { AGZ_order_ready = yes } localization_key = AGZ_h_send }
+    text = { trigger = { has_country_flag = AGZ_pass } localization_key = AGZ_h_pass }
+    text = { trigger = { check_variable = { agr_reach < 35 } } localization_key = AGZ_h_start }
+    text = { trigger = { AGZ_signal = yes AGR_measured = no } localization_key = AGZ_test }
+    text = { trigger = { AGZ_signal = yes check_variable = { agr_score < 70 } } localization_key = AGZ_weak }
+    text = { trigger = { check_variable = { agz_region = 7 } check_variable = { agz_light > 0 } } localization_key = AGZ_light }
+    text = { trigger = { AGZ_signal = yes } localization_key = AGZ_h_go }
+    text = { trigger = { check_variable = { agz_region = 1 } } localization_key = AGZ_h_eu }
+    text = { trigger = { check_variable = { agz_region = 2 } } localization_key = AGZ_h_na }
+    text = { trigger = { check_variable = { agz_region = 3 } check_variable = { agz_goals > 3 } } localization_key = AGZ_h_off }
+    text = { trigger = { check_variable = { agz_region = 3 } } localization_key = AGZ_h_sa }
+    text = { trigger = { check_variable = { agz_region = 4 } check_variable = { agz_charge > 0 } } localization_key = AGZ_h_wait }
+    text = { trigger = { check_variable = { agz_region = 4 } NOT = { has_country_flag = AGZ_cell } } localization_key = AGZ_h_af }
+    text = { trigger = { check_variable = { agz_region = 4 } } localization_key = AGZ_h_power }
+    text = { trigger = { check_variable = { agz_region = 5 } } localization_key = AGZ_h_me }
+    text = { trigger = { check_variable = { agz_region = 6 } NOT = { has_country_flag = AGZ_low } } localization_key = AGZ_h_low }
+    text = { trigger = { check_variable = { agz_region = 6 } } localization_key = AGZ_h_high }
+    text = { localization_key = AGZ_h_oc }
+}

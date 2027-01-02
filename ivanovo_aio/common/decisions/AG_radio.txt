@@ -135,6 +135,7 @@ AGR_station = {
         complete_effect = {
             hidden_effect = {
                 set_country_flag = AGR_list
+                AGZ_scan = yes
             }
         }
         ai_will_do = { factor = 0 }
@@ -159,7 +160,7 @@ AGR_station = {
         allowed = { original_tag = AUR }
         priority = 60
         target_trigger = {
-            FROM = { AGR_foreign_ok = yes }
+            FROM = { AGR_foreign_ok = yes AGZ_national = yes }
         }
         visible = { AGR_live = yes is_ai = no has_country_flag = AGR_world AGR_first = yes has_country_flag = AGR_list NOT = { has_country_flag = AGR_abroad } }
         available = { custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes } }
@@ -192,7 +193,7 @@ AGR_station = {
         allowed = { original_tag = AUR }
         priority = 195
         target_trigger = {
-            FROM = { AGR_foreign_ok = yes tag = var:ROOT.agr_target }
+            FROM = { AGR_foreign_ok = yes AGZ_national = yes tag = var:ROOT.agr_target }
         }
         visible = { AGR_live = yes is_ai = no has_country_flag = AGR_abroad }
         available = {

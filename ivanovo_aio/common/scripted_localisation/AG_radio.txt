@@ -3,8 +3,8 @@ defined_text = {
     text = { trigger = { check_variable = { agr_repair > 0 } } localization_key = AGR_repair }
     text = { trigger = { check_variable = { agr_mode = 1 } } localization_key = AGR_probing }
     text = { trigger = { check_variable = { agr_mode = 2 } } localization_key = AGR_casting }
-    text = { trigger = { AGR_contact = yes } localization_key = AGR_command }
-    text = { trigger = { check_variable = { agr_show = 7 } AGW_can_cast = no } localization_key = AGW_locked }
+    text = { trigger = { OR = { AGR_contact = yes AGZ_order_ready = yes } } localization_key = AGR_command }
+    text = { trigger = { check_variable = { agr_show = 7 } AGZ_allowed = no } localization_key = AGW_locked }
     text = { trigger = { AGR_air = yes } localization_key = AGR_ready }
     text = { trigger = { AGR_measured = yes } localization_key = AGR_weak }
     text = { localization_key = AGR_idle }
@@ -12,6 +12,7 @@ defined_text = {
 
 defined_text = {
     name = GetAGRTarget
+    text = { trigger = { AGZ_live = yes } localization_key = AGZ_target }
     text = { trigger = { has_country_flag = AGR_abroad } localization_key = AGR_abroad }
     text = { localization_key = AGR_home }
 }
@@ -26,6 +27,7 @@ defined_text = {
 
 defined_text = {
     name = GetAGRShow
+    text = { trigger = { AGZ_live = yes check_variable = { agr_show = 7 } } localization_key = AGZ_show }
     text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = GER } GER = { NOT = { has_country_leader = { character = GER_adolf_hitler ruling_only = yes } } } } localization_key = AGW_show_alt }
     text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = ITA } ITA = { NOT = { has_country_leader = { character = ITA_benito_mussolini ruling_only = yes } } } } localization_key = AGW_show_alt_it }
     text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = SOV } } localization_key = AGW_show_SOV }
@@ -47,6 +49,8 @@ defined_text = {
 
 defined_text = {
     name = GetAGRBonus
+    text = { trigger = { AGZ_live = yes check_variable = { agr_show = 5 } } localization_key = AGZ_red }
+    text = { trigger = { AGZ_live = yes check_variable = { agr_show = 7 } } localization_key = AGZ_perk }
     text = { trigger = { check_variable = { agr_show = 7 } } localization_key = AGW_g_bonus }
     text = { trigger = { check_variable = { agr_show = 5 } AGW_market = yes } localization_key = AGW_g_red }
     text = { trigger = { check_variable = { agr_show = 1 } } localization_key = AGR_bonus1 }
@@ -70,6 +74,7 @@ defined_text = {
     name = GetAGRGuide
     text = { trigger = { check_variable = { agr_repair > 0 } } localization_key = AGR_break }
     text = { trigger = { check_variable = { agr_days > 0 } } localization_key = AGR_wait }
+    text = { trigger = { AGZ_live = yes } localization_key = AGZ_hint }
     text = { trigger = { AGR_contact = yes } localization_key = AGR_todo_order }
     text = { trigger = { AGW_market = yes } localization_key = AGW_guide }
     text = { trigger = { AGR_measured = no } localization_key = AGR_todo_probe }

@@ -27,6 +27,8 @@ AGR_new_dial = {
 }
 
 AGR_contact = {
+    NOT = { has_country_flag = AGZ_active }
+    var:agr_target = { AGZ_national = yes }
     AGW_access = yes
     AGR_live = yes var:agr_target = { AGR_foreign_ok = yes } has_country_flag = AGR_abroad check_variable = { agr_reach > 99 } check_variable = { agr_days < 1 } check_variable = { agr_repair < 1 }
 }

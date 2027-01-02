@@ -1,0 +1,375 @@
+AGR_station = {
+    AGZ_d_pick_eu = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 173
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_eu_n > 0 } check_variable = { agz_eu_wait > 0 } } NOT = { has_country_flag = AGZ_signed_eu } }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_eu_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { AGZ_load_eu = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_repeat_eu = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 173
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_eu_n > 0 } check_variable = { agz_eu_wait > 0 } } has_country_flag = AGZ_signed_eu }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_eu_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_region = 1 } AGZ_repeat = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_pick_na = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 172
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_na_n > 0 } check_variable = { agz_na_wait > 0 } } NOT = { has_country_flag = AGZ_signed_na } }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_na_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { AGZ_load_na = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_repeat_na = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 172
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_na_n > 0 } check_variable = { agz_na_wait > 0 } } has_country_flag = AGZ_signed_na }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_na_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_region = 2 } AGZ_repeat = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_pick_sa = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 171
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_sa_n > 0 } check_variable = { agz_sa_wait > 0 } } NOT = { has_country_flag = AGZ_signed_sa } }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_sa_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { AGZ_load_sa = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_repeat_sa = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 171
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_sa_n > 0 } check_variable = { agz_sa_wait > 0 } } has_country_flag = AGZ_signed_sa }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_sa_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_region = 3 } AGZ_repeat = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_pick_af = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 170
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_af_n > 0 } check_variable = { agz_af_wait > 0 } } NOT = { has_country_flag = AGZ_signed_af } }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_af_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { AGZ_load_af = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_repeat_af = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 170
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_af_n > 0 } check_variable = { agz_af_wait > 0 } } has_country_flag = AGZ_signed_af }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_af_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_region = 4 } AGZ_repeat = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_pick_me = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 169
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_me_n > 0 } check_variable = { agz_me_wait > 0 } } NOT = { has_country_flag = AGZ_signed_me } }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_me_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { AGZ_load_me = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_repeat_me = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 169
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_me_n > 0 } check_variable = { agz_me_wait > 0 } } has_country_flag = AGZ_signed_me }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_me_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_region = 5 } AGZ_repeat = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_pick_as = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 168
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_as_n > 0 } check_variable = { agz_as_wait > 0 } } NOT = { has_country_flag = AGZ_signed_as } }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_as_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { AGZ_load_as = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_repeat_as = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 168
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_as_n > 0 } check_variable = { agz_as_wait > 0 } } has_country_flag = AGZ_signed_as }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_as_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_region = 6 } AGZ_repeat = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_pick_oc = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 167
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_oc_n > 0 } check_variable = { agz_oc_wait > 0 } } NOT = { has_country_flag = AGZ_signed_oc } }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_oc_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { AGZ_load_oc = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_repeat_oc = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 167
+        visible = { AGZ_menu = yes OR = { check_variable = { agz_oc_n > 0 } check_variable = { agz_oc_wait > 0 } } has_country_flag = AGZ_signed_oc }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_target_ok AGR_new_dial = yes }
+            custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_oc_n > 0 } }
+        }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_region = 7 } AGZ_repeat = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_order = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 208
+        visible = { AGZ_live = yes }
+        available = { custom_trigger_tooltip = { tooltip = AGZ_full check_variable = { agr_reach > 99 } AGR_idle = yes } custom_trigger_tooltip = { tooltip = AGZ_sent has_country_flag = AGZ_pass } custom_trigger_tooltip = { tooltip = AGZ_free check_variable = { agz_n > 0 } } }
+        cost = 50
+        complete_effect = {
+            hidden_effect = { AGZ_order = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_brief = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 218
+        visible = { AGZ_desk = yes }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                if = { limit = { check_variable = { agz_region = 1 } } country_event = { id = ag_regions.1 } }
+                else_if = { limit = { check_variable = { agz_region = 2 } } country_event = { id = ag_regions.2 } }
+                else_if = { limit = { check_variable = { agz_region = 3 } } country_event = { id = ag_regions.3 } }
+                else_if = { limit = { check_variable = { agz_region = 4 } } country_event = { id = ag_regions.4 } }
+                else_if = { limit = { check_variable = { agz_region = 5 } } country_event = { id = ag_regions.5 } }
+                else_if = { limit = { check_variable = { agz_region = 6 } } country_event = { id = ag_regions.6 } }
+                else_if = { limit = { check_variable = { agz_region = 7 } } country_event = { id = ag_regions.7 } }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_word1 = {
+        icon = AGR_single
+        allowed = { original_tag = AUR }
+        priority = 211
+        visible = { AGZ_desk = yes check_variable = { agz_region = 1 } check_variable = { agz_words < 3 } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_arg = 1 } AGZ_translate = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_word2 = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 211
+        visible = { AGZ_desk = yes check_variable = { agz_region = 1 } check_variable = { agz_words < 3 } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_arg = 2 } AGZ_translate = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_word3 = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 211
+        visible = { AGZ_desk = yes check_variable = { agz_region = 1 } check_variable = { agz_words < 3 } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_arg = 3 } AGZ_translate = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_hour1 = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 211
+        visible = { AGZ_desk = yes check_variable = { agz_region = 2 } check_variable = { agz_shift > 0 } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_arg = 1 } AGZ_adjust = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_hour3 = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 211
+        visible = { AGZ_desk = yes check_variable = { agz_region = 2 } check_variable = { agz_shift > 0 } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_arg = 3 } AGZ_adjust = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_goal = {
+        icon = AGR_stop
+        allowed = { original_tag = AUR }
+        priority = 211
+        visible = { AGZ_desk = yes check_variable = { agz_region = 3 } check_variable = { agz_goals > 3 } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { subtract_from_variable = { agz_goals = 1 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_charge = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 211
+        visible = { AGZ_desk = yes check_variable = { agz_region = 4 } NOT = { has_country_flag = AGZ_cell } check_variable = { agz_charge < 1 } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_charge = 6 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_cell = {
+        icon = AGR_factory
+        allowed = { original_tag = AUR }
+        priority = 211
+        visible = { AGZ_desk = yes check_variable = { agz_region = 4 } NOT = { has_country_flag = AGZ_cell } check_variable = { agz_charge < 1 } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 15
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGZ_cell }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGZ_d_flare = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 211
+        visible = { AGZ_desk = yes check_variable = { agz_region = 7 } check_variable = { agz_light < 1 } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 10
+        complete_effect = {
+            hidden_effect = { set_variable = { agz_dark = 0 } set_variable = { agz_light = 4 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

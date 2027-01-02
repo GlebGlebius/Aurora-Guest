@@ -24,6 +24,7 @@ AGR_seed = {
 }
 
 AGR_home = {
+    if = { limit = { has_country_flag = AGZ_active } AGZ_leave = yes }
     clr_country_flag = AGR_abroad
     clear_variable = agr_target
     set_variable = { agr_goal_hz = agr_key_hz }
@@ -135,7 +136,10 @@ AGR_readout = {
             if = { limit = { check_variable = { agr_show = 7 } } add_to_variable = { agr_gain = 8 } }
         }
         else = {
-            if = { limit = { check_variable = { agr_show = 5 } } add_to_variable = { agr_gain = 8 } }
+            if = {
+                limit = { OR = { check_variable = { agr_show = 5 } check_variable = { agr_show = 7 } } }
+                add_to_variable = { agr_gain = 8 }
+            }
             if = { limit = { AGW_link_USA = yes } add_to_variable = { agr_gain = 10 } }
         }
     }
@@ -174,7 +178,7 @@ AGR_update = {
     clamp_variable = { var = agr_doubt min = 0 max = 100 }
     if = {
         limit = { has_country_flag = AGR_abroad }
-        var:agr_target = { set_variable = { agr_progress = AUR.agr_reach } }
+        if = { limit = { NOT = { has_country_flag = AGZ_active } } var:agr_target = { set_variable = { agr_progress = AUR.agr_reach } } }
     }
     else = { set_variable = { agr_localreach = agr_reach } }
     if = {
@@ -263,7 +267,8 @@ AGR_mark = {
         limit = { check_variable = { agr_score = 100 } }
         if = {
             limit = { has_country_flag = AGR_abroad }
-            var:agr_target = { set_country_flag = AGR_locked }
+            if = { limit = { has_country_flag = AGZ_active } set_country_flag = AGZ_locked }
+            else = { var:agr_target = { set_country_flag = AGR_locked } }
         }
         else = { set_country_flag = AGR_localset }
     }
@@ -292,7 +297,7 @@ AGR_probe = {
 
 AGR_broadcast = {
     if = {
-        limit = { AGR_air = yes check_variable = { agr_show > 0 } AGW_can_cast = yes }
+        limit = { AGR_air = yes check_variable = { agr_show > 0 } AGZ_allowed = yes }
         set_variable = { agr_days = 7 }
         set_variable = { agr_mode = 2 }
         set_variable = { agr_cast = agr_show }
@@ -302,6 +307,10 @@ AGR_broadcast = {
 
 AGR_measure = {
     AGR_mark = yes
+    if = { limit = { AGZ_desk = yes check_variable = { agz_region = 6 } }
+        if = { limit = { check_variable = { agr_hz = 0 } } set_country_flag = AGZ_low }
+        if = { limit = { check_variable = { agr_hz = 4 } } set_country_flag = AGZ_high }
+    }
     add_to_variable = { agr_runs = 1 }
     add_to_variable = { agr_heat = 6 }
     if = { limit = { check_variable = { agr_runs = 1 } } country_event = { id = ag_radio.2 } }
@@ -379,7 +388,14 @@ AGR_transmit = {
         }
         add_timed_idea = { idea = AGR_red days = 30 }
         if = { limit = { has_country_flag = AGR_abroad }
-            var:agr_target = { add_popularity = { ideology = communism popularity = -0.05 } }
+            if = {
+                limit = { has_country_flag = AGZ_active }
+                every_country = {
+                    limit = { AGZ_unbound = yes AGZ_here = yes AGZ_safe = yes }
+                    add_popularity = { ideology = communism popularity = -0.05 }
+                }
+            }
+            else = { var:agr_target = { add_popularity = { ideology = communism popularity = -0.05 } } }
         }
         else = { add_popularity = { ideology = communism popularity = -0.05 } }
         if = {
@@ -406,7 +422,8 @@ AGR_transmit = {
             country_event = { id = ag_radio.10 }
         }
     }
-    AGW_programme = yes
+    if = { limit = { has_country_flag = AGZ_active } AGZ_programme = yes }
+    else = { AGW_programme = yes }
 }
 
 AGR_open_world = {
@@ -500,21 +517,23 @@ AGR_resume_orders = {
     every_subject_country = { limit = { has_country_flag = AGR_bound } AGR_thaw = yes }
 }
 
-AGR_order = {
-    FROM = {
-        # Countries founded after the start keep their pre-order leader.
+AGR_prepare_order = {
+    # Countries founded after the start keep their pre-order leader.
+    if = {
+        limit = { NOT = { has_country_flag = AGR_at_start } }
         if = {
-            limit = { NOT = { has_country_flag = AGR_at_start } }
-            if = {
-                limit = { has_global_flag = AGR_roster_saved }
-                var:country_leader = { set_character_flag = AGR_chair36 }
-            }
-            else = { var:country_leader = { set_character_flag = AGR_before_order } }
-            set_country_flag = AGR_at_start
+            limit = { has_global_flag = AGR_roster_saved }
+            var:country_leader = { set_character_flag = AGR_chair36 }
         }
-        if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-        else_if = { limit = { is_in_faction = yes } leave_faction = yes }
+        else = { var:country_leader = { set_character_flag = AGR_before_order } }
+        set_country_flag = AGR_at_start
     }
+    if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
+    else_if = { limit = { is_in_faction = yes } leave_faction = yes }
+}
+
+AGR_order = {
+    FROM = { AGR_prepare_order = yes }
     puppet = FROM
     if = {
         limit = { FROM = { is_subject_of = AUR } }
@@ -590,8 +609,9 @@ AGR_bot = {
 
 AGR_day = {
     AGW_calendar = yes
+    if = { limit = { is_ai = no has_country_flag = AGR_world } AGZ_calendar = yes }
     if = {
-        limit = { has_country_flag = AGR_abroad NOT = { var:agr_target = { AGR_foreign_ok = yes } } }
+        limit = { has_country_flag = AGR_abroad NOT = { has_country_flag = AGZ_active } NOT = { var:agr_target = { AGR_foreign_ok = yes } } }
         AGR_cancel = yes
         country_event = { id = ag_radio.25 }
     }
