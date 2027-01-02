@@ -577,3 +577,11 @@ country_event = {
         }
     }
 }
+
+# Keep the focus ID index in one compiled effect. No newspaper or player page.
+country_event = {
+    id = ag_radio.35
+    hidden = yes
+    is_triggered_only = yes
+    immediate = { AGR_focus_index = yes }
+}

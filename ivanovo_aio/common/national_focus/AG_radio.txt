@@ -1,0 +1,19 @@
+# Loaded explicitly while the captain holds the orders. No automatic selection.
+focus_tree = {
+    id = AGR_waiting_room
+    country = { factor = 0 }
+    default = no
+    reset_on_civilwar = no
+    focus = {
+        id = AGR_wait_for_orders
+        icon = GFX_AGR_eye
+        x = 5
+        y = 0
+        cost = 1
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_orders_locked always = no }
+        }
+        ai_will_do = { factor = 0 }
+        completion_reward = { }
+    }
+}

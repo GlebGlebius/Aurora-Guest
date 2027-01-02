@@ -403,15 +403,111 @@ AGR_open_world = {
     AG_end_encirclement = yes
 }
 
+# The first speaker stays at the microphone. Keep the same character and
+# original role, adding a separate role for Yarik's political group once.
+AGR_preserve_cabinet = {
+    set_politics = { ruling_party = ag_nonaligned elections_allowed = no }
+    if = {
+        limit = { NOT = { any_character = { has_character_flag = AGR_chair36 } } }
+        AGR_look_up_cabinet = yes
+    }
+    # A legacy campaign can also contain a new state not in the 1936 table.
+    if = {
+        limit = {
+            NOT = { any_character = { has_character_flag = AGR_chair36 } }
+            NOT = { var:country_leader = { has_character_flag = AGR_mandate } }
+            any_character = { has_character_flag = AGR_before_order }
+        }
+        random_character = {
+            limit = { has_character_flag = AGR_before_order }
+            set_character_flag = AGR_chair36
+        }
+    }
+    if = {
+        limit = { any_character = { has_character_flag = AGR_chair36 } }
+        random_character = {
+            limit = { has_character_flag = AGR_chair36 }
+            if = {
+                limit = { has_character_flag = AGR_mandate }
+                promote_character = AG_true_neutral
+            }
+            else = {
+                add_country_leader_role = {
+                    promote_leader = yes
+                    country_leader = { ideology = AG_true_neutral expire = "2000.1.1.1" }
+                }
+                set_character_flag = AGR_mandate
+            }
+        }
+    }
+    else = { var:country_leader = { set_character_flag = AGR_mandate } }
+}
+
+AGR_bind = {
+    set_variable = { agr_progress = 0 }
+    set_country_flag = AGR_registered
+    set_country_flag = AGR_bound
+    AGR_preserve_cabinet = yes
+    if = { limit = { AUR = { has_country_flag = AGR_hold } } AGR_freeze = yes }
+}
+
+# Switching to a different tree loses non-shared focuses. Journal them
+# once, then use unlock (no completion rewards) to put the checkmarks back.
+AGR_freeze = {
+    if = {
+        limit = { NOT = { has_focus_tree = AGR_waiting_room } }
+        # Do not overwrite the journal if a foreign event changes the tree during a ban.
+        if = {
+            limit = { NOT = { has_country_flag = AGR_frozen } }
+            country_event = { id = ag_radio.35 }
+            set_country_flag = AGR_frozen
+        }
+        load_focus_tree = { tree = AGR_waiting_room keep_completed = no }
+    }
+}
+
+AGR_thaw = {
+    if = {
+        limit = { has_country_flag = AGR_frozen }
+        AGR_restore_tree = yes
+        if = { limit = { has_focus_tree = AGR_waiting_room } load_focus_tree = { tree = generic_focus keep_completed = yes } }
+        set_country_flag = AGR_restore
+        country_event = { id = ag_radio.35 }
+        clr_country_flag = AGR_restore
+        clr_country_flag = AGR_frozen
+        mark_focus_tree_layout_dirty = yes
+    }
+}
+
+AGR_suspend_orders = {
+    set_country_flag = AGR_hold
+    every_subject_country = { limit = { has_country_flag = AGR_bound } AGR_freeze = yes }
+}
+
+AGR_resume_orders = {
+    clr_country_flag = AGR_hold
+    every_subject_country = { limit = { has_country_flag = AGR_bound } AGR_thaw = yes }
+}
+
 AGR_order = {
     FROM = {
+        # Countries founded after the start keep their pre-order leader.
+        if = {
+            limit = { NOT = { has_country_flag = AGR_at_start } }
+            if = {
+                limit = { has_global_flag = AGR_roster_saved }
+                var:country_leader = { set_character_flag = AGR_chair36 }
+            }
+            else = { var:country_leader = { set_character_flag = AGR_before_order } }
+            set_country_flag = AGR_at_start
+        }
         if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
         else_if = { limit = { is_in_faction = yes } leave_faction = yes }
     }
     puppet = FROM
     if = {
         limit = { FROM = { is_subject_of = AUR } }
-        FROM = { set_variable = { agr_progress = 0 } }
+        FROM = { AGR_bind = yes }
         if = { limit = { FROM = { tag = SOV } } AGR_open_world = yes }
         add_to_variable = { agr_count = 1 }
         country_event = { id = ag_radio.24 }

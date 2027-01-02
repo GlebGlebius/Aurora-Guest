@@ -1,0 +1,808 @@
+# Only used for a retired leader or a save without the starting roster.
+# A live character takes precedence over any fixed name/portrait reference.
+AGR_look_up_cabinet = {
+    if = {
+        limit = { tag = AFA }
+        if = { limit = { has_character = AFA_sultan_mohamed_yayyo_of_aussa } AFA_sultan_mohamed_yayyo_of_aussa = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "AFA_sultan_mohamed_yayyo_of_aussa" }
+            set_country_leader_portrait = { portrait = GFX_portrait_AFA_mohamed_yayyo }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = AFG }
+        if = { limit = { has_character = AFG_mohammed_zahir_shah } AFG_mohammed_zahir_shah = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "AFG_mohammed_zahir_shah" }
+            set_country_leader_portrait = { portrait = GFX_portrait_Mohammed_Zahir_Shah }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = ALB }
+        if = { limit = { has_character = ALB_king_zog } ALB_king_zog = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "ALB_king_zog" }
+            set_country_leader_portrait = { portrait = GFX_portrait_King_Zog }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = ARG }
+        if = { limit = { has_character = ARG_agustin_pedro_justo } ARG_agustin_pedro_justo = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "ARG_agustin_pedro_justo" }
+            set_country_leader_portrait = { portrait = GFX_portrait_ARG_augustin_pedro_justo }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = AST }
+        if = { limit = { has_character = AST_john_curtin } AST_john_curtin = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "AST_john_curtin" }
+            set_country_leader_portrait = { portrait = GFX_portrait_AST_john_curtin }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = AUS }
+        if = { limit = { has_character = AUS_kurt_schuschnigg } AUS_kurt_schuschnigg = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "AUS_kurt_schuschnigg" }
+            set_country_leader_portrait = { portrait = GFX_portrait_AUS_kurt_schuschnigg }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = BEL }
+        if = { limit = { has_character = BEL_hubert_pierlot } BEL_hubert_pierlot = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "BEL_hubert_pierlot" }
+            set_country_leader_portrait = { portrait = GFX_portrait_BEL_hubert_pierlot }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = BHU }
+        if = { limit = { has_character = BHU_jigme_wangchuck } BHU_jigme_wangchuck = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "BHU_jigme_wangchuck" }
+            set_country_leader_portrait = { portrait = GFX_portrait_buthan_jigme_wangchuk }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = BOL }
+        if = { limit = { has_character = BOL_jose_luis_tejada_sorzano } BOL_jose_luis_tejada_sorzano = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "BOL_jose_luis_tejada_sorzano" }
+            set_country_leader_portrait = { portrait = GFX_portrait_BOL_jose_luis_tejada_sorzano }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = BRA }
+        if = { limit = { has_character = BRA_getulio_vargas } BRA_getulio_vargas = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "BRA_getulio_vargas" }
+            set_country_leader_portrait = { portrait = GFX_portrait_BRA_getulio_vargas }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = BRM }
+        if = { limit = { has_character = BRM_archibald_cochrane } BRM_archibald_cochrane = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "BRM_archibald_cochrane" }
+            set_country_leader_portrait = { portrait = GFX_portrait_BRM_archibald_cochrane }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = BUL }
+        if = { limit = { has_character = BUL_boris_iii } BUL_boris_iii = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "BUL_boris_iii" }
+            set_country_leader_portrait = { portrait = GFX_portrait_BUL_boris_iii }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = CAN }
+        if = { limit = { has_character = CAN_mackenzie_king } CAN_mackenzie_king = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "CAN_mackenzie_king" }
+            set_country_leader_portrait = { portrait = GFX_portrait_CAN_mackenzie_king }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = CHI }
+        if = { limit = { has_character = CHI_chiang_kaishek } CHI_chiang_kaishek = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "CHI_chiang_kaishek" }
+            set_country_leader_portrait = { portrait = GFX_portrait_CHI_chiang_kai_shek }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = CHL }
+        if = { limit = { has_character = CHL_arturo_alessandri } CHL_arturo_alessandri = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "CHL_arturo_alessandri" }
+            set_country_leader_portrait = { portrait = GFX_Portrait_chile_arturo_alessandri }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = COL }
+        if = { limit = { has_character = COL_alfonso_lópez_pumarejo } COL_alfonso_lópez_pumarejo = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Alfonso López Pumarejo" }
+            set_country_leader_portrait = { portrait = GFX_Portrait_columbia_alfonso_lopez }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = COS }
+        if = { limit = { has_character = COS_ricardo_jiménez_oreamuno } COS_ricardo_jiménez_oreamuno = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Ricardo Jiménez Oreamuno" }
+            set_country_leader_portrait = { portrait = GFX_portrait_costa_rica_ricardo_jiminez_oreamuno }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = CUB }
+        if = { limit = { has_character = CUB_josé_agripino_barnet } CUB_josé_agripino_barnet = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "José Agripino Barnet" }
+            set_country_leader_portrait = { portrait = GFX_portrait_cuba_jose_barnet }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = CZE }
+        if = { limit = { has_character = CZE_edvard_benesh } CZE_edvard_benesh = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "CZE_edvard_benesh" }
+            set_country_leader_portrait = { portrait = GFX_portrait_Edvard_Benes }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = DEN }
+        if = { limit = { has_character = DEN_thorvald_stauning } DEN_thorvald_stauning = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "DEN_thorvald_stauning" }
+            set_country_leader_portrait = { portrait = GFX_portrait_Thorvald_Stauning }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = DOM }
+        if = { limit = { has_character = DOM_rafael_trujillo } DOM_rafael_trujillo = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Rafael Trujillo" }
+            set_country_leader_portrait = { portrait = GFX_portrait_dominca_rafael_trujillo }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = ECU }
+        if = { limit = { has_character = ECU_federico_páez } ECU_federico_páez = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Federico Páez" }
+            set_country_leader_portrait = { portrait = GFX_Portrait_ecuador_federico_paez }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = ELS }
+        if = { limit = { has_character = ELS_maximiliano_hernández_martínez } ELS_maximiliano_hernández_martínez = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Maximiliano Hernández Martínez" }
+            set_country_leader_portrait = { portrait = GFX_portrait_el_salvador_maximiliano_hernandez_martinez }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = ENG }
+        if = { limit = { has_character = ENG_stanley_baldwin } ENG_stanley_baldwin = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "ENG_stanley_baldwin" }
+            set_country_leader_portrait = { portrait = GFX_portrait_ENG_stanley_baldwin }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = EST }
+        if = { limit = { has_character = EST_konstantin_pats } EST_konstantin_pats = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "EST_konstantin_pats" }
+            set_country_leader_portrait = { portrait = GFX_Portrait_estonia_konstantin_pats }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = ETH }
+        if = { limit = { has_character = ETH_haile_selassie } ETH_haile_selassie = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "ETH_haile_selassie" }
+            set_country_leader_portrait = { portrait = GFX_portrait_ETH_haile_selassie }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = FIN }
+        if = { limit = { has_character = FIN_pehr_evind_svinhufvud } FIN_pehr_evind_svinhufvud = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "FIN_pehr_evind_svinhufvud" }
+            set_country_leader_portrait = { portrait = GFX_portrait_FIN_pehr_evind_svinhufvud }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = FRA }
+        if = { limit = { has_character = FRA_pierre_laval } FRA_pierre_laval = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "FRA_pierre_laval" }
+            set_country_leader_portrait = { portrait = GFX_portrait_fra_pierre_laval }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = GER }
+        if = { limit = { has_character = GER_adolf_hitler } GER_adolf_hitler = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "GER_adolf_hitler" }
+            set_country_leader_portrait = { portrait = GFX_portrait_GER_adolf_hitler }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = GRE }
+        if = { limit = { has_character = GRE_ioannis_metaxas } GRE_ioannis_metaxas = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "GRE_ioannis_metaxas" }
+            set_country_leader_portrait = { portrait = GFX_portrait_GRE_ioannis_metaxas }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = GUA }
+        if = { limit = { has_character = GUA_jorge_ubico } GUA_jorge_ubico = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Jorge Ubico" }
+            set_country_leader_portrait = { portrait = GFX_portrait_guatemala_jorge_ubico }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = GXC }
+        if = { limit = { has_character = GXC_li_zongren } GXC_li_zongren = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "GXC_li_zongren" }
+            set_country_leader_portrait = { portrait = GFX_portrait_GXC_li_zongren }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = HAI }
+        if = { limit = { has_character = HAI_sténio_vincent } HAI_sténio_vincent = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Sténio Vincent" }
+            set_country_leader_portrait = { portrait = GFX_portrait_haiti_stenio_vincent }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = HOL }
+        if = { limit = { has_character = HOL_hendrikus_colijn } HOL_hendrikus_colijn = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "HOL_hendrikus_colijn" }
+            set_country_leader_portrait = { portrait = GFX_portrait_holland_hendrikus_colijn }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = HON }
+        if = { limit = { has_character = HON_tiburcio_carías_andino } HON_tiburcio_carías_andino = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Tiburcio Carías Andino" }
+            set_country_leader_portrait = { portrait = GFX_portrait_honduras_portrait_tiburcio_carias_andino }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = HUN }
+        if = { limit = { has_character = HUN_miklos_horthy } HUN_miklos_horthy = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "HUN_miklos_horthy" }
+            set_country_leader_portrait = { portrait = GFX_Portrait_hungary_miklos_horthy }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = ICE }
+        set_country_leader_name = { name = "Sveinn Björnsson" }
+        set_country_leader_portrait = { portrait = GFX_portrait_Sveinn_Bjornsson }
+        var:country_leader = { set_character_flag = AGR_mandate }
+    }
+    else_if = {
+        limit = { tag = INS }
+        if = { limit = { has_character = INS_a_t_van_starkenborgh_stachouwer } INS_a_t_van_starkenborgh_stachouwer = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "INS_a_t_van_starkenborgh_stachouwer" }
+            set_country_leader_portrait = { portrait = GFX_portrait_ins_at_van_starkenborgh }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = IRE }
+        if = { limit = { has_character = IRE_Éamon_de_valera } IRE_Éamon_de_valera = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Éamon de Valera" }
+            set_country_leader_portrait = { portrait = GFX_portrait_Eamon_de_Valera }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = IRQ }
+        if = { limit = { has_character = IRQ_ghazi_i } IRQ_ghazi_i = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "IRQ_ghazi_i" }
+            set_country_leader_portrait = { portrait = GFX_portrait_iraq_ghazi }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = ITA }
+        if = { limit = { has_character = ITA_benito_mussolini } ITA_benito_mussolini = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "ITA_benito_mussolini" }
+            set_country_leader_portrait = { portrait = GFX_portrait_ITA_benito_mussolini }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = JAP }
+        if = { limit = { has_character = JAP_keisuke_okada } JAP_keisuke_okada = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "JAP_keisuke_okada" }
+            set_country_leader_portrait = { portrait = GFX_portrait_JAP_keisuke_okada }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = JOR }
+        if = { limit = { has_character = JOR_abdullah_bin_al_hussein } JOR_abdullah_bin_al_hussein = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "JOR_abdullah_bin_al_hussein" }
+            set_country_leader_portrait = { portrait = GFX_portrait_JOR_abdullah_bin_al_hussein }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = KUW }
+        if = { limit = { has_character = KUW_ahmad_al_sabah } KUW_ahmad_al_sabah = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "KUW_ahmad_al_sabah" }
+            set_country_leader_portrait = { portrait = GFX_portrait_KUW_ahmad_al_sabah }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = LAT }
+        if = { limit = { has_character = LAT_karlis_ulmanis } LAT_karlis_ulmanis = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "LAT_karlis_ulmanis" }
+            set_country_leader_portrait = { portrait = GFX_Portrait_latvia_karlis_ulmanis }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = LEB }
+        if = { limit = { has_character = LEB_abdallah_beyhum } LEB_abdallah_beyhum = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "LEB_abdallah_beyhum" }
+            set_country_leader_portrait = { portrait = GFX_portrait_LEB_abdallah_beyhum }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = LIB }
+        set_country_leader_name = { name = "Edwin Barclay" }
+        set_country_leader_portrait = { portrait = GFX_portrait_lib_edwin_barclay }
+        var:country_leader = { set_character_flag = AGR_mandate }
+    }
+    else_if = {
+        limit = { tag = LIT }
+        if = { limit = { has_character = LIT_antanas_smetona } LIT_antanas_smetona = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "LIT_antanas_smetona" }
+            set_country_leader_portrait = { portrait = GFX_Portrait_lithuania_antanas_smetona }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = LUX }
+        if = { limit = { has_character = LUX_joseph_bech } LUX_joseph_bech = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "LUX_joseph_bech" }
+            set_country_leader_portrait = { portrait = GFX_portrait_luxembourg_joseph_bech }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = MAL }
+        if = { limit = { has_character = MAL_shenton_thomas } MAL_shenton_thomas = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "MAL_shenton_thomas" }
+            set_country_leader_portrait = { portrait = GFX_portrait_malaya_shenton_thomas }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = MAN }
+        if = { limit = { has_character = MAN_zhang_jinghui } MAN_zhang_jinghui = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "MAN_zhang_jinghui" }
+            set_country_leader_portrait = { portrait = GFX_portrait_MAN_zhang_jinghui_civilian }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = MEN }
+        if = { limit = { has_character = MEN_yondonwangchug } MEN_yondonwangchug = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "MEN_yondonwangchug" }
+            set_country_leader_portrait = { portrait = GFX_portrait_MEN_yondonwangchug }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = MEX }
+        if = { limit = { has_character = MEX_lazaro_cardenas } MEX_lazaro_cardenas = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "MEX_lazaro_cardenas" }
+            set_country_leader_portrait = { portrait = GFX_portrait_MEX_lazaro_cardenas }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = MON }
+        if = { limit = { has_character = MON_anandyn_amar } MON_anandyn_amar = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "MON_anandyn_amar" }
+            set_country_leader_portrait = { portrait = GFX_portrait_mon_anandyn_amar }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = NEP }
+        if = { limit = { has_character = NEP_juddha_rana } NEP_juddha_rana = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "NEP_juddha_rana" }
+            set_country_leader_portrait = { portrait = GFX_portrait_nepal_portrait_juddah_rana }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = NIC }
+        if = { limit = { has_character = NIC_anastasio_somoza_garcía } NIC_anastasio_somoza_garcía = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Anastasio Somoza García" }
+            set_country_leader_portrait = { portrait = GFX_portrait_nicaragua_portrait_anastasio_somoza_garcia }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = NOR }
+        if = { limit = { has_character = NOR_johan_nygaardsvold } NOR_johan_nygaardsvold = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "NOR_johan_nygaardsvold" }
+            set_country_leader_portrait = { portrait = GFX_portrait_Johan_Nygaardsvold }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = NZL }
+        if = { limit = { has_character = NZL_michael_joseph_savage } NZL_michael_joseph_savage = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "NZL_michael_joseph_savage" }
+            set_country_leader_portrait = { portrait = GFX_NZL_michael_joseph_savage }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = OMA }
+        if = { limit = { has_character = OMA_said_bin_taimur } OMA_said_bin_taimur = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "OMA_said_bin_taimur" }
+            set_country_leader_portrait = { portrait = GFX_portrait_oman_said_bin_taimur }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = PAL }
+        if = { limit = { has_character = PAL_harold_macmichael } PAL_harold_macmichael = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "PAL_harold_macmichael" }
+            set_country_leader_portrait = { portrait = GFX_portrait_PAL_harold_macmichael }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = PAN }
+        if = { limit = { has_character = PAN_harmodio_arias_madrid } PAN_harmodio_arias_madrid = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Harmodio Arias Madrid" }
+            set_country_leader_portrait = { portrait = GFX_portrait_panama_harmodio_arias_madrid }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = PAR }
+        if = { limit = { has_character = PAR_rafael_franco } PAR_rafael_franco = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Rafael Franco" }
+            set_country_leader_portrait = { portrait = GFX_Portrait_paraguay_rafael_franco }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = PER }
+        if = { limit = { has_character = PER_reza_shah_pahlavi } PER_reza_shah_pahlavi = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "PER_reza_shah_pahlavi" }
+            set_country_leader_portrait = { portrait = GFX_portrait_PER_reza_shah_pahlavi }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = PHI }
+        if = { limit = { has_character = PHI_manuel_luis_quezon } PHI_manuel_luis_quezon = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "PHI_manuel_luis_quezon" }
+            set_country_leader_portrait = { portrait = GFX_portrait_PHI_manuel_quezon }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = POL }
+        if = { limit = { has_character = POL_ignacy_moscicki } POL_ignacy_moscicki = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "POL_ignacy_moscicki" }
+            set_country_leader_portrait = { portrait = GFX_portrait_POL_ignacy_moscicki }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = POR }
+        if = { limit = { has_character = POR_antonio_de_oliveira_salazar } POR_antonio_de_oliveira_salazar = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "POR_antonio_de_oliveira_salazar" }
+            set_country_leader_portrait = { portrait = GFX_portrait_POR_antonio_de_oliveira_salazar }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = PRC }
+        if = { limit = { has_character = PRC_mao_zedong } PRC_mao_zedong = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "PRC_mao_zedong" }
+            set_country_leader_portrait = { portrait = GFX_portrait_prc_mao_zedong }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = PRU }
+        if = { limit = { has_character = PRU_Óscar_benavides } PRU_Óscar_benavides = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Óscar Benavides" }
+            set_country_leader_portrait = { portrait = GFX_Portrait_peru_oscar_benavides }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = RAJ }
+        if = { limit = { has_character = RAJ_lord_linlithgow } RAJ_lord_linlithgow = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "RAJ_lord_linlithgow" }
+            set_country_leader_portrait = { portrait = GFX_portrait_RAJ_lord_linlithgow }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = ROM }
+        if = { limit = { has_character = ROM_gheorghe_tatarescu } ROM_gheorghe_tatarescu = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "ROM_gheorghe_tatarescu" }
+            set_country_leader_portrait = { portrait = GFX_portrait_ROM_gheorghe_tatarescu }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = SAF }
+        if = { limit = { has_character = SAF_j_b_m_hertzog } SAF_j_b_m_hertzog = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "SAF_j_b_m_hertzog" }
+            set_country_leader_portrait = { portrait = GFX_SAF_james_hertzog }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = SAU }
+        if = { limit = { has_character = SAU_abdulaziz_ibn_saud } SAU_abdulaziz_ibn_saud = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "SAU_abdulaziz_ibn_saud" }
+            set_country_leader_portrait = { portrait = GFX_portrait_Abdulaziz_Ibn_Saud }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = SHX }
+        if = { limit = { has_character = SHX_yan_xishan } SHX_yan_xishan = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "SHX_yan_xishan" }
+            set_country_leader_portrait = { portrait = GFX_portrait_yan_xishan }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = SIA }
+        if = { limit = { has_character = SIA_phraya_phahon } SIA_phraya_phahon = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Phraya Phahon" }
+            set_country_leader_portrait = { portrait = GFX_portrait_SIA_phraya_phahon }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = SIK }
+        if = { limit = { has_character = SIK_sheng_shicai } SIK_sheng_shicai = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "SIK_sheng_shicai" }
+            set_country_leader_portrait = { portrait = GFX_portrait_SIK_sheng_shicai }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = SOV }
+        if = { limit = { has_character = SOV_iosif_stalin } SOV_iosif_stalin = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "SOV_iosif_stalin" }
+            set_country_leader_portrait = { portrait = GFX_portrait_SOV_iosif_stalin }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = SPR }
+        if = { limit = { has_character = SPR_niceto_alcala_zamora } SPR_niceto_alcala_zamora = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "SPR_niceto_alcala_zamora" }
+            set_country_leader_portrait = { portrait = GFX_portrait_SPR_niceto_alcala_zamora }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = SWE }
+        if = { limit = { has_character = SWE_per_albin_hansson } SWE_per_albin_hansson = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "SWE_per_albin_hansson" }
+            set_country_leader_portrait = { portrait = GFX_portrait_SWE_per_albin_hansson }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = SWI }
+        if = { limit = { has_character = SWI_federal_assembly } SWI_federal_assembly = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "SWI_federal_assembly" }
+            set_country_leader_portrait = { portrait = GFX_portrait_SWI_federal_assembly }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = SYR }
+        if = { limit = { has_character = SYR_mehemed_ali_abed } SYR_mehemed_ali_abed = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "SYR_mehemed_ali_abed" }
+            set_country_leader_portrait = { portrait = GFX_portrait_SYR_mehemed_ali_abed }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = TAN }
+        if = { limit = { has_character = TAN_salchak_toka } TAN_salchak_toka = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Salchak Toka" }
+            set_country_leader_portrait = { portrait = GFX_portrait_Salchak_Toka }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = TIB }
+        if = { limit = { has_character = TIB_jamphel_yeshe_gyaltsen } TIB_jamphel_yeshe_gyaltsen = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "TIB_jamphel_yeshe_gyaltsen" }
+            set_country_leader_portrait = { portrait = GFX_portrait_Jamphel_Yeshe_Gyaltsen }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = TUR }
+        if = { limit = { has_character = TUR_ismet_inonu } TUR_ismet_inonu = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "TUR_ismet_inonu" }
+            set_country_leader_portrait = { portrait = GFX_portrait_TUR_ismet_inonu }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = URG }
+        if = { limit = { has_character = URG_gabriel_terra } URG_gabriel_terra = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "URG_gabriel_terra" }
+            set_country_leader_portrait = { portrait = GFX_portrait_uruguay_portrait_gabriel_terra }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = USA }
+        if = { limit = { has_character = USA_franklin_delano_roosevelt } USA_franklin_delano_roosevelt = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "USA_franklin_delano_roosevelt" }
+            set_country_leader_portrait = { portrait = GFX_portrait_USA_franklin_delano_roosevelt }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = VEN }
+        if = { limit = { has_character = VEN_eleazar_lópez_contreras } VEN_eleazar_lópez_contreras = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "Eleazar López Contreras" }
+            set_country_leader_portrait = { portrait = GFX_portrait_Eleazar_Lopez_Contreras }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = XSM }
+        if = { limit = { has_character = XSM_ma_bufang } XSM_ma_bufang = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "XSM_ma_bufang" }
+            set_country_leader_portrait = { portrait = GFX_portrait_xsm_ma_bufang }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = YEM }
+        if = { limit = { has_character = YEM_imam_yahya } YEM_imam_yahya = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "YEM_imam_yahya" }
+            set_country_leader_portrait = { portrait = GFX_portrait_yemen_imam_yahya }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = YUG }
+        if = { limit = { has_character = YUG_prince_paul } YUG_prince_paul = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "YUG_prince_paul" }
+            set_country_leader_portrait = { portrait = GFX_portrait_YUG_prince_paul }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+    else_if = {
+        limit = { tag = YUN }
+        if = { limit = { has_character = YUN_long_yun } YUN_long_yun = { set_character_flag = AGR_chair36 } }
+        else = {
+            set_country_leader_name = { name = "YUN_long_yun" }
+            set_country_leader_portrait = { portrait = GFX_portrait_yun_long_yun }
+            var:country_leader = { set_character_flag = AGR_mandate }
+        }
+    }
+}

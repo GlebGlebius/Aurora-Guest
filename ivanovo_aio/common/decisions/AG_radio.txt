@@ -204,4 +204,31 @@ AGR_station = {
         }
         ai_will_do = { factor = 0 }
     }
+
+    AGR_d_suspend = {
+        icon = AGR_stop
+        allowed = { original_tag = AUR }
+        priority = 185
+        visible = {
+            AGR_live = yes is_ai = no
+            NOT = { has_country_flag = AGR_hold }
+            any_subject_country = { has_country_flag = AGR_bound }
+        }
+        cost = 0
+        complete_effect = { hidden_effect = { AGR_suspend_orders = yes } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGR_d_resume = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 185
+        visible = {
+            AGR_live = yes is_ai = no
+            has_country_flag = AGR_hold
+        }
+        cost = 0
+        complete_effect = { hidden_effect = { AGR_resume_orders = yes } }
+        ai_will_do = { factor = 0 }
+    }
 }

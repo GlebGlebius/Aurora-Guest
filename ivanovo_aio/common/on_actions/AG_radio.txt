@@ -1,4 +1,60 @@
 on_actions = {
+    # Store the campaign's actual 1936 roster, including DLC and generated leaders.
+    on_startup = {
+        effect = {
+            if = {
+                limit = { NOT = { has_global_flag = AGR_roster_saved } date < 1936.1.2 }
+                set_global_flag = AGR_roster_saved
+                every_country = {
+                    set_country_flag = AGR_at_start
+                    var:country_leader = { set_character_flag = AGR_chair36 }
+                }
+            }
+        }
+    }
+
+    on_daily = {
+        effect = {
+            if = {
+                limit = { has_country_flag = AGR_bound }
+                if = {
+                    limit = { is_subject_of = AUR AUR = { AGR_live = yes } }
+                    if = {
+                        limit = {
+                            OR = {
+                                NOT = { has_government = ag_nonaligned }
+                                NOT = { var:country_leader = { has_character_flag = AGR_mandate } }
+                            }
+                        }
+                        AGR_preserve_cabinet = yes
+                    }
+                    if = {
+                        limit = { AUR = { has_country_flag = AGR_hold } NOT = { has_focus_tree = AGR_waiting_room } }
+                        AGR_freeze = yes
+                    }
+                    else_if = {
+                        limit = { has_country_flag = AGR_frozen NOT = { AUR = { has_country_flag = AGR_hold } } }
+                        AGR_thaw = yes
+                    }
+                }
+                else = {
+                    AGR_thaw = yes
+                    clr_country_flag = AGR_bound
+                }
+            }
+            # 0.11.0 saved the tuning and reset influence after a successful order.
+            else_if = {
+                limit = {
+                    has_country_flag = AGR_seeded NOT = { has_country_flag = AGR_registered }
+                    is_subject_of = AUR has_government = ag_nonaligned
+                    check_variable = { agr_progress = 0 }
+                    AUR = { AGR_live = yes check_variable = { agr_count > 0 } }
+                }
+                AGR_bind = yes
+            }
+        }
+    }
+
     on_daily_AUR = {
         effect = {
             if = {
