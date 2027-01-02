@@ -1,0 +1,109 @@
+AGW_market = {
+    has_country_flag = AGR_abroad
+    var:agr_target = { AGR_foreign_ok = yes OR = { tag = SOV tag = GER tag = USA tag = ENG tag = FRA tag = ITA tag = JAP tag = CHI } }
+}
+
+AGW_access = {
+    OR = {
+        AGW_market = no
+        var:agr_target = { has_country_flag = AGW_done }
+    }
+}
+
+AGW_stage_ready = {
+    has_country_flag = AGW_balcony
+    check_variable = { agw_noise = 1 }
+}
+
+AGW_can_cast = {
+    OR = {
+        NOT = { check_variable = { agr_show = 7 } }
+        AND = {
+            AGW_market = yes
+            var:agr_target = { NOT = { has_country_flag = AGW_sealed } }
+            OR = {
+                var:agr_target = { has_country_flag = AGW_done }
+                AND = {
+                    var:agr_target = { has_country_flag = AGW_case }
+                    OR = {
+                        AND = { var:agr_target = { tag = SOV } has_country_flag = AGW_form }
+                        AND = { var:agr_target = { tag = GER } has_country_flag = AGW_wire }
+                        AND = { var:agr_target = { tag = USA } check_variable = { agw_networks > 1 } }
+                        AND = { var:agr_target = { tag = ENG } has_country_flag = AGW_pause }
+                        AND = { var:agr_target = { tag = FRA } has_country_flag = AGW_labour has_country_flag = AGW_press }
+                        AND = { var:agr_target = { tag = ITA } AGW_stage_ready = yes }
+                        AND = { var:agr_target = { tag = JAP } check_variable = { agr_score > 89 } }
+                        AND = { var:agr_target = { tag = CHI } check_variable = { agw_nodes > 1 } }
+                    }
+                }
+            }
+        }
+    }
+}
+
+AGW_desk = {
+    AGR_live = yes is_ai = no AGW_market = yes
+    var:agr_target = { has_country_flag = AGW_case NOT = { has_country_flag = AGW_done } NOT = { has_country_flag = AGW_sealed } }
+}
+
+AGW_SOV_desk = { AGW_desk = yes var:agr_target = { tag = SOV } }
+
+AGW_GER_desk = { AGW_desk = yes var:agr_target = { tag = GER } }
+
+AGW_USA_desk = { AGW_desk = yes var:agr_target = { tag = USA } }
+
+AGW_ENG_desk = { AGW_desk = yes var:agr_target = { tag = ENG } }
+
+AGW_FRA_desk = { AGW_desk = yes var:agr_target = { tag = FRA } }
+
+AGW_ITA_desk = { AGW_desk = yes var:agr_target = { tag = ITA } }
+
+AGW_JAP_desk = { AGW_desk = yes var:agr_target = { tag = JAP } }
+
+AGW_CHI_desk = { AGW_desk = yes var:agr_target = { tag = CHI } }
+
+AGW_link_SOV = { SOV = { is_subject_of = AUR has_country_flag = AGR_bound } }
+
+AGW_link_GER = { GER = { is_subject_of = AUR has_country_flag = AGR_bound } }
+
+AGW_link_USA = { USA = { is_subject_of = AUR has_country_flag = AGR_bound } }
+
+AGW_link_ENG = { ENG = { is_subject_of = AUR has_country_flag = AGR_bound } }
+
+AGW_link_FRA = { FRA = { is_subject_of = AUR has_country_flag = AGR_bound } }
+
+AGW_link_ITA = { ITA = { is_subject_of = AUR has_country_flag = AGR_bound } }
+
+AGW_link_JAP = { JAP = { is_subject_of = AUR has_country_flag = AGR_bound } }
+
+AGW_link_CHI = { CHI = { is_subject_of = AUR has_country_flag = AGR_bound } }
+
+AGW_front_GER = {
+    GER = { AGR_foreign_ok = yes controls_state = 65 owns_state = 65
+        NOT = { is_in_faction_with = AUR } NOT = { has_truce_with = AUR }
+        NOT = { has_non_aggression_pact_with = AUR } NOT = { has_war_together_with = AUR }
+        any_neighbor_country = { OR = { tag = AUR AND = { is_subject_of = AUR has_country_flag = AGR_bound } } }
+    }
+}
+AGW_hold_GER = {
+    65 = { controller = { OR = { tag = AUR is_subject_of = AUR has_war_together_with = AUR } } }
+}
+AGW_solo_GER = {
+    NOT = { any_enemy_country = { NOT = { OR = { tag = GER is_subject_of = GER } } } }
+    GER = { NOT = { any_enemy_country = { NOT = { OR = { tag = AUR is_subject_of = AUR } } } } }
+}
+
+AGW_front_JAP = {
+    JAP = { AGR_foreign_ok = yes controls_state = 537 owns_state = 537
+        NOT = { is_in_faction_with = AUR } NOT = { has_truce_with = AUR }
+        NOT = { has_non_aggression_pact_with = AUR } NOT = { has_war_together_with = AUR }
+        any_neighbor_country = { OR = { tag = AUR AND = { is_subject_of = AUR has_country_flag = AGR_bound } } }
+    }
+}
+AGW_hold_JAP = {
+    537 = { controller = { OR = { tag = AUR is_subject_of = AUR has_war_together_with = AUR } } }
+}
+AGW_solo_JAP = {
+    NOT = { any_enemy_country = { NOT = { OR = { tag = JAP is_subject_of = JAP } } } }
+    JAP = { NOT = { any_enemy_country = { NOT = { OR = { tag = AUR is_subject_of = AUR } } } } }
+}

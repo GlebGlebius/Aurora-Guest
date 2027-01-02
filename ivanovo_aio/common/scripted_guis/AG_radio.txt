@@ -57,7 +57,7 @@ scripted_gui = {
             }
 
             AGR_btn_cast_click_enabled = {
-                AGR_air = yes check_variable = { agr_show > 0 }
+                AGR_air = yes check_variable = { agr_show > 0 } AGW_can_cast = yes
             }
         }
         effects = {
@@ -133,12 +133,18 @@ scripted_gui = {
                         limit = { AGR_idle = yes }
                         add_to_variable = { agr_show = -1 }
                         if = {
-                            limit = { check_variable = { agr_show > 6 } }
-                            set_variable = { agr_show = 0 }
-                        }
-                        if = {
                             limit = { check_variable = { agr_show < 0 } }
-                            set_variable = { agr_show = 6 }
+                            if = { limit = { AGW_market = yes } set_variable = { agr_show = 7 } }
+                            else = { set_variable = { agr_show = 6 } }
+                        }
+                        else_if = {
+                            limit = {
+                                OR = {
+                                    check_variable = { agr_show > 7 }
+                                    AND = { check_variable = { agr_show > 6 } AGW_market = no }
+                                }
+                            }
+                            set_variable = { agr_show = 0 }
                         }
                         AGR_readout = yes
                     }
@@ -151,12 +157,18 @@ scripted_gui = {
                         limit = { AGR_idle = yes }
                         add_to_variable = { agr_show = 1 }
                         if = {
-                            limit = { check_variable = { agr_show > 6 } }
-                            set_variable = { agr_show = 0 }
-                        }
-                        if = {
                             limit = { check_variable = { agr_show < 0 } }
-                            set_variable = { agr_show = 6 }
+                            if = { limit = { AGW_market = yes } set_variable = { agr_show = 7 } }
+                            else = { set_variable = { agr_show = 6 } }
+                        }
+                        else_if = {
+                            limit = {
+                                OR = {
+                                    check_variable = { agr_show > 7 }
+                                    AND = { check_variable = { agr_show > 6 } AGW_market = no }
+                                }
+                            }
+                            set_variable = { agr_show = 0 }
                         }
                         AGR_readout = yes
                     }
@@ -184,7 +196,7 @@ scripted_gui = {
             AGR_btn_cast_click = {
                 hidden_effect = {
                     if = {
-                        limit = { AGR_air = yes check_variable = { agr_show > 0 } }
+                        limit = { AGR_air = yes check_variable = { agr_show > 0 } AGW_can_cast = yes }
                         AGR_broadcast = yes
                     }
                 }

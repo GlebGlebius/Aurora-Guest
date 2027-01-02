@@ -1,0 +1,14 @@
+ideas = {
+    country = {
+        AGW_expedition = {
+            picture = AGR_tower
+            allowed = { original_tag = AUR }
+            removal_cost = -1
+            modifier = {
+                army_attack_factor = 0.18
+                army_speed_factor = 0.1
+                supply_consumption_factor = -0.2
+            }
+        }
+    }
+}

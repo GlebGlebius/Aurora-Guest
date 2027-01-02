@@ -78,6 +78,7 @@ AGR_tune = {
         AGR_mark = yes
         AGR_readout = yes
     }
+    AGW_visit = yes
     set_country_flag = AGR_open
 }
 
@@ -127,7 +128,18 @@ AGR_readout = {
     if = { limit = { has_completed_focus = AUR_r_trio } add_to_variable = { agr_gain = 5 } }
     if = { limit = { check_variable = { agr_score = 100 } } add_to_variable = { agr_gain = 5 } }
     if = { limit = { check_variable = { agr_doubt > 59 } } divide_variable = { agr_gain = 2 } round_variable = agr_gain }
-    if = { limit = { has_country_flag = AGR_abroad check_variable = { agr_show = 5 } } add_to_variable = { agr_gain = 8 } }
+    if = {
+        limit = { has_country_flag = AGR_abroad }
+        if = {
+            limit = { AGW_market = yes }
+            if = { limit = { check_variable = { agr_show = 7 } } add_to_variable = { agr_gain = 8 } }
+        }
+        else = {
+            if = { limit = { check_variable = { agr_show = 5 } } add_to_variable = { agr_gain = 8 } }
+            if = { limit = { AGW_link_USA = yes } add_to_variable = { agr_gain = 10 } }
+        }
+    }
+    if = { limit = { has_country_flag = AGW_ads } subtract_from_variable = { agr_gain = 4 } }
     set_variable = { agr_risk = agr_power }
     multiply_variable = { agr_risk = 4 }
     add_to_variable = { agr_risk = 12 }
@@ -136,6 +148,8 @@ AGR_readout = {
     multiply_variable = { agr_load = 12 }
     add_to_variable = { agr_load = 12 }
     if = { limit = { has_completed_focus = AUR_r_stop } subtract_from_variable = { agr_load = 8 } }
+    if = { limit = { AGW_link_CHI = yes } subtract_from_variable = { agr_load = 3 } }
+    if = { limit = { AGW_link_GER = yes } subtract_from_variable = { agr_risk = 3 } }
     set_variable = { agr_score_frame = agr_score }
     divide_variable = { agr_score_frame = 10 }
     round_variable = agr_score_frame
@@ -272,15 +286,17 @@ AGR_probe = {
             limit = { has_completed_focus = AUR_r_clock }
             set_variable = { agr_days = 2 }
         }
+        if = { limit = { has_country_flag = AGR_abroad AGW_link_SOV = yes } subtract_from_variable = { agr_days = 1 } }
     }
 }
 
 AGR_broadcast = {
     if = {
-        limit = { AGR_air = yes check_variable = { agr_show > 0 } }
+        limit = { AGR_air = yes check_variable = { agr_show > 0 } AGW_can_cast = yes }
         set_variable = { agr_days = 7 }
         set_variable = { agr_mode = 2 }
         set_variable = { agr_cast = agr_show }
+        if = { limit = { AGW_link_ITA = yes check_variable = { agr_show < 7 } } set_variable = { agr_days = 6 } }
     }
 }
 
@@ -390,12 +406,7 @@ AGR_transmit = {
             country_event = { id = ag_radio.10 }
         }
     }
-    AGR_update = yes
-    if = {
-        limit = { has_country_flag = AGR_abroad check_variable = { agr_reach > 99 } NOT = { has_country_flag = AGR_ready } }
-        set_country_flag = AGR_ready
-        country_event = { id = ag_radio.23 }
-    }
+    AGW_programme = yes
 }
 
 AGR_open_world = {
@@ -507,6 +518,7 @@ AGR_order = {
     puppet = FROM
     if = {
         limit = { FROM = { is_subject_of = AUR } }
+        if = { limit = { AGW_link_JAP = yes } add_political_power = 15 }
         FROM = { AGR_bind = yes }
         if = { limit = { FROM = { tag = SOV } } AGR_open_world = yes }
         add_to_variable = { agr_count = 1 }
@@ -577,6 +589,7 @@ AGR_bot = {
 }
 
 AGR_day = {
+    AGW_calendar = yes
     if = {
         limit = { has_country_flag = AGR_abroad NOT = { var:agr_target = { AGR_foreign_ok = yes } } }
         AGR_cancel = yes
@@ -605,6 +618,8 @@ AGR_day = {
             limit = { OR = { check_variable = { agr_doubt > 0 } check_variable = { agr_heat > 0 } } }
             subtract_from_variable = { agr_heat = 5 }
             subtract_from_variable = { agr_doubt = 1 }
+            if = { limit = { AGW_link_ENG = yes } subtract_from_variable = { agr_doubt = 1 } }
+            if = { limit = { AGW_link_FRA = yes } subtract_from_variable = { agr_heat = 3 } }
             AGR_update = yes
         }
         if = {

@@ -4,6 +4,7 @@ defined_text = {
     text = { trigger = { check_variable = { agr_mode = 1 } } localization_key = AGR_probing }
     text = { trigger = { check_variable = { agr_mode = 2 } } localization_key = AGR_casting }
     text = { trigger = { AGR_contact = yes } localization_key = AGR_command }
+    text = { trigger = { check_variable = { agr_show = 7 } AGW_can_cast = no } localization_key = AGW_locked }
     text = { trigger = { AGR_air = yes } localization_key = AGR_ready }
     text = { trigger = { AGR_measured = yes } localization_key = AGR_weak }
     text = { localization_key = AGR_idle }
@@ -25,6 +26,16 @@ defined_text = {
 
 defined_text = {
     name = GetAGRShow
+    text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = GER } GER = { NOT = { has_country_leader = { character = GER_adolf_hitler ruling_only = yes } } } } localization_key = AGW_show_alt }
+    text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = ITA } ITA = { NOT = { has_country_leader = { character = ITA_benito_mussolini ruling_only = yes } } } } localization_key = AGW_show_alt_it }
+    text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = SOV } } localization_key = AGW_show_SOV }
+    text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = GER } } localization_key = AGW_show_GER }
+    text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = USA } } localization_key = AGW_show_USA }
+    text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = ENG } } localization_key = AGW_show_ENG }
+    text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = FRA } } localization_key = AGW_show_FRA }
+    text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = ITA } } localization_key = AGW_show_ITA }
+    text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = JAP } } localization_key = AGW_show_JAP }
+    text = { trigger = { check_variable = { agr_show = 7 } has_country_flag = AGR_abroad var:agr_target = { tag = CHI } } localization_key = AGW_show_CHI }
     text = { trigger = { check_variable = { agr_show = 1 } } localization_key = AGR_show1 }
     text = { trigger = { check_variable = { agr_show = 2 } } localization_key = AGR_show2 }
     text = { trigger = { check_variable = { agr_show = 3 } } localization_key = AGR_show3 }
@@ -36,6 +47,8 @@ defined_text = {
 
 defined_text = {
     name = GetAGRBonus
+    text = { trigger = { check_variable = { agr_show = 7 } } localization_key = AGW_g_bonus }
+    text = { trigger = { check_variable = { agr_show = 5 } AGW_market = yes } localization_key = AGW_g_red }
     text = { trigger = { check_variable = { agr_show = 1 } } localization_key = AGR_bonus1 }
     text = { trigger = { check_variable = { agr_show = 2 } } localization_key = AGR_bonus2 }
     text = { trigger = { check_variable = { agr_show = 3 } } localization_key = AGR_bonus3 }
@@ -47,6 +60,8 @@ defined_text = {
 
 defined_text = {
     name = GetAGRDays
+    text = { trigger = { has_country_flag = AGR_abroad has_completed_focus = AUR_r_clock AGW_link_SOV = yes } localization_key = AGW_one }
+    text = { trigger = { has_country_flag = AGR_abroad AGW_link_SOV = yes } localization_key = AGR_two }
     text = { trigger = { has_completed_focus = AUR_r_clock } localization_key = AGR_two }
     text = { localization_key = AGR_three }
 }
@@ -56,6 +71,7 @@ defined_text = {
     text = { trigger = { check_variable = { agr_repair > 0 } } localization_key = AGR_break }
     text = { trigger = { check_variable = { agr_days > 0 } } localization_key = AGR_wait }
     text = { trigger = { AGR_contact = yes } localization_key = AGR_todo_order }
+    text = { trigger = { AGW_market = yes } localization_key = AGW_guide }
     text = { trigger = { AGR_measured = no } localization_key = AGR_todo_probe }
     text = { trigger = { check_variable = { agr_score < 70 } } localization_key = AGR_todo_weak }
     text = { trigger = { check_variable = { agr_doubt > 79 } } localization_key = AGR_todo_doubt }

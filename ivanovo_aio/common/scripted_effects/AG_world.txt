@@ -1,0 +1,527 @@
+AGW_shuffle = {
+    random_list = {
+        10 = { set_variable = { agw_real = 1 } set_variable = { agw_fake = 2 } set_variable = { agw_tape = 3 } }
+        10 = { set_variable = { agw_real = 1 } set_variable = { agw_fake = 3 } set_variable = { agw_tape = 2 } }
+        10 = { set_variable = { agw_real = 2 } set_variable = { agw_fake = 1 } set_variable = { agw_tape = 3 } }
+        10 = { set_variable = { agw_real = 2 } set_variable = { agw_fake = 3 } set_variable = { agw_tape = 1 } }
+        10 = { set_variable = { agw_real = 3 } set_variable = { agw_fake = 1 } set_variable = { agw_tape = 2 } }
+        10 = { set_variable = { agw_real = 3 } set_variable = { agw_fake = 2 } set_variable = { agw_tape = 1 } }
+    }
+}
+
+AGW_sign_east = {
+    set_country_flag = AGW_east
+    add_to_variable = { agw_networks = 1 }
+    if = {
+        limit = { check_variable = { agw_networks = 1 } }
+        if = { limit = { NOT = { has_country_flag = AGW_west } } set_country_flag = AGW_filter_west }
+        else = { set_country_flag = AGW_filter_mid }
+        set_variable = { agw_filter = 7 }
+    }
+    country_event = { id = ag_world.13 }
+}
+
+AGW_sign_west = {
+    set_country_flag = AGW_west
+    add_to_variable = { agw_networks = 1 }
+    if = {
+        limit = { check_variable = { agw_networks = 1 } }
+        if = { limit = { NOT = { has_country_flag = AGW_mid } } set_country_flag = AGW_filter_mid }
+        else = { set_country_flag = AGW_filter_east }
+        set_variable = { agw_filter = 7 }
+    }
+    country_event = { id = ag_world.14 }
+}
+
+AGW_sign_mid = {
+    set_country_flag = AGW_mid
+    add_to_variable = { agw_networks = 1 }
+    if = {
+        limit = { check_variable = { agw_networks = 1 } }
+        if = { limit = { NOT = { has_country_flag = AGW_east } } set_country_flag = AGW_filter_east }
+        else = { set_country_flag = AGW_filter_west }
+        set_variable = { agw_filter = 7 }
+    }
+    country_event = { id = ag_world.16 }
+}
+
+AGW_japan_tune = {
+    set_variable = { agr_goal_hz = JAP.agr_key_hz }
+    if = {
+        limit = { has_country_flag = AGW_army }
+        add_to_variable = { agr_goal_hz = 2 }
+        if = { limit = { check_variable = { agr_goal_hz > 4 } } subtract_from_variable = { agr_goal_hz = 5 } }
+    }
+    clr_country_flag = AGR_saved
+    clr_country_flag = AGR_tested
+    set_variable = { agr_best = 0 }
+    set_variable = { agr_score = 0 }
+    set_variable = { agr_hz = JAP.agr_key_hz }
+    set_variable = { agr_show = 7 }
+}
+
+AGW_japan_air = {
+    if = {
+        limit = { has_country_flag = AGW_army }
+        clr_country_flag = AGW_army
+        set_variable = { agw_jap_days = 0 }
+        var:agr_target = { set_country_flag = AGW_done }
+        country_event = { id = ag_world.31 }
+    }
+    else = {
+        set_country_flag = AGW_army
+        set_variable = { agw_jap_days = 21 }
+        if = { limit = { AGW_link_FRA = yes } set_variable = { agw_jap_days = 28 } }
+        AGW_japan_tune = yes
+        country_event = { id = ag_world.29 }
+    }
+}
+
+AGW_intro = {
+    if = {
+        limit = {
+            AGW_market = yes
+            check_variable = { agr_reach > 34 }
+            var:agr_target = { NOT = { has_country_flag = AGW_case } NOT = { has_country_flag = AGW_done } }
+        }
+        var:agr_target = { set_country_flag = AGW_case }
+        if = {
+            limit = { var:agr_target = { tag = SOV } }
+            country_event = { id = ag_world.1 }
+        }
+        else_if = {
+            limit = { var:agr_target = { tag = GER } }
+            AGW_shuffle = yes
+            country_event = { id = ag_world.5 }
+        }
+        else_if = {
+            limit = { var:agr_target = { tag = USA } }
+            country_event = { id = ag_world.12 }
+        }
+        else_if = {
+            limit = { var:agr_target = { tag = ENG } }
+            country_event = { id = ag_world.17 }
+        }
+        else_if = {
+            limit = { var:agr_target = { tag = FRA } }
+            country_event = { id = ag_world.22 }
+        }
+        else_if = {
+            limit = { var:agr_target = { tag = ITA } }
+            country_event = { id = ag_world.25 }
+        }
+        else_if = {
+            limit = { var:agr_target = { tag = JAP } }
+            country_event = { id = ag_world.28 }
+        }
+        else_if = {
+            limit = { var:agr_target = { tag = CHI } }
+            country_event = { id = ag_world.32 }
+        }
+    }
+}
+
+AGW_ready = {
+    if = {
+        limit = {
+            has_country_flag = AGR_abroad
+            check_variable = { agr_reach > 99 }
+            NOT = { has_country_flag = AGR_ready }
+        }
+        if = { limit = { AGW_access = yes } set_country_flag = AGR_ready country_event = { id = ag_radio.23 } }
+        else = {
+            if = {
+                limit = {
+                    var:agr_target = {
+                        NOT = { has_country_flag = AGW_crowd }
+                        NOT = { has_country_flag = AGW_sealed }
+                    }
+                }
+                var:agr_target = { set_country_flag = AGW_crowd }
+                country_event = { id = ag_world.35 }
+            }
+        }
+    }
+}
+
+AGW_visit = {
+    if = { limit = { AGW_market = yes }
+        if = {
+            limit = { var:agr_target = { tag = JAP } has_country_flag = AGW_army }
+            AGW_japan_tune = yes
+        }
+        AGW_intro = yes
+        AGW_ready = yes
+        AGR_readout = yes
+    }
+}
+
+AGW_networks = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = AGW_mid }
+            NOT = { has_country_flag = AGW_filter_mid }
+            check_variable = { agr_cast = 3 }
+        }
+        AGW_sign_mid = yes
+    }
+    if = {
+        limit = {
+            NOT = { has_country_flag = AGW_west }
+            NOT = { has_country_flag = AGW_filter_west }
+            check_variable = { agr_cast = 6 }
+            check_variable = { agr_score = 100 }
+        }
+        AGW_sign_west = yes
+    }
+}
+
+AGW_france = {
+    if = { limit = { has_country_flag = AGW_clock } if = { limit = { check_variable = { agr_cast = 2 } } set_country_flag = AGW_labour }
+        if = { limit = { check_variable = { agr_cast = 4 } } set_country_flag = AGW_press } }
+}
+
+AGW_programme = {
+    AGW_intro = yes
+    if = {
+        limit = { AGW_desk = yes }
+        if = {
+            limit = { check_variable = { agr_cast = 7 } }
+            if = {
+                limit = { var:agr_target = { tag = SOV } }
+                var:agr_target = { set_country_flag = AGW_done }
+                country_event = { id = ag_world.4 }
+            }
+            else_if = {
+                limit = { var:agr_target = { tag = GER } }
+                if = {
+                    limit = { check_variable = { agr_score = 80 } }
+                    var:agr_target = { set_country_flag = AGW_done }
+                    country_event = { id = ag_world.11 }
+                }
+                else = { country_event = { id = ag_world.10 } }
+            }
+            else_if = {
+                limit = { var:agr_target = { tag = USA } }
+                var:agr_target = { set_country_flag = AGW_done }
+                country_event = { id = ag_world.15 }
+                if = {
+                    limit = { check_variable = { agw_networks < 3 } }
+                    set_country_flag = AGW_ads
+                    set_variable = { agw_ad_days = 30 }
+                    country_event = { id = ag_world.36 }
+                }
+            }
+            else_if = {
+                limit = { var:agr_target = { tag = ENG } }
+                var:agr_target = { set_country_flag = AGW_done }
+                country_event = { id = ag_world.21 }
+            }
+            else_if = {
+                limit = {
+                    var:agr_target = { tag = FRA }
+                    has_country_flag = AGW_labour
+                    has_country_flag = AGW_press
+                }
+                var:agr_target = { set_country_flag = AGW_done }
+                country_event = { id = ag_world.24 }
+            }
+            else_if = {
+                limit = { var:agr_target = { tag = ITA } }
+                var:agr_target = { set_country_flag = AGW_done }
+                country_event = { id = ag_world.27 }
+            }
+            else_if = { limit = { var:agr_target = { tag = JAP } } AGW_japan_air = yes }
+            else_if = {
+                limit = { var:agr_target = { tag = CHI } }
+                var:agr_target = { set_country_flag = AGW_done }
+                country_event = { id = ag_world.34 }
+            }
+        }
+        else_if = {
+            limit = {
+                var:agr_target = { tag = SOV }
+                check_variable = { agr_cast = 1 }
+                NOT = { has_country_flag = AGW_form }
+            }
+            set_country_flag = AGW_form
+            country_event = { id = ag_world.45 }
+        }
+        else_if = { limit = { var:agr_target = { tag = USA } } AGW_networks = yes }
+        else_if = { limit = { var:agr_target = { tag = FRA } } AGW_france = yes }
+    }
+    AGR_update = yes
+    AGW_ready = yes
+}
+
+AGW_cut_GER = {
+    GER = { set_country_flag = AGW_sealed }
+
+    set_country_flag = AGW_field_GER
+    set_variable = { agw_hold_ger = 0 }
+    army_experience = 25
+    AGR_cancel = yes
+    country_event = { id = ag_world.38 }
+}
+
+AGW_declare_GER = {
+    if = {
+        limit = { has_country_flag = AGW_field_GER AGW_front_GER = yes }
+        declare_war_on = { target = GER type = annex_everything }
+        if = {
+            limit = { has_war_with = GER }
+            every_subject_country = {
+                limit = { has_country_flag = AGR_bound is_neighbor_of = GER NOT = { has_war_with = GER } }
+                add_to_war = { targeted_alliance = AUR enemy = GER hostility_reason = asked_to_join single_target_only = yes }
+            }
+            if = { limit = { has_idea = AGW_expedition } remove_ideas = AGW_expedition }
+            add_timed_idea = { idea = AGW_expedition days = 120 }
+            country_event = { id = ag_world.40 }
+        }
+    }
+}
+
+AGW_restore_GER = {
+    clr_country_flag = AGW_fighting_GER
+    clr_country_flag = AGW_field_GER
+    GER = { clr_country_flag = AGW_sealed set_country_flag = AGW_done }
+    set_variable = { agw_hold_ger = 0 }
+}
+
+AGW_finish_GER = {
+    AGW_restore_GER = yes
+    if = {
+        limit = { AGW_solo_GER = yes }
+        GER = {
+            every_subject_country = {
+                limit = { OR = { has_war_with = AUR any_enemy_country = { is_subject_of = AUR } } }
+                every_enemy_country = { limit = { is_subject_of = AUR } white_peace = PREV }
+                if = { limit = { has_war_with = AUR } white_peace = AUR }
+            }
+        }
+        every_subject_country = { limit = { has_war_with = GER } white_peace = GER }
+        if = { limit = { has_war_with = GER } white_peace = GER }
+    }
+    if = {
+        limit = { GER = { AGR_foreign_ok = yes } }
+        GER = {
+            if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
+            else_if = { limit = { is_in_faction = yes } leave_faction = yes }
+        }
+        puppet = GER
+    }
+    if = {
+        limit = { GER = { is_subject_of = AUR } }
+        GER = { AGR_bind = yes }
+        add_to_variable = { agr_count = 1 }
+        country_event = { id = ag_world.42 }
+        if = { limit = { NOT = { has_global_flag = AGW_sent_paper } } set_global_flag = AGW_sent_paper news_event = { id = ag_world.46 } }
+    }
+    else = { add_political_power = 50 country_event = { id = ag_world.43 } }
+}
+
+AGW_watch_GER = {
+    if = {
+        limit = {
+            OR = {
+                NOT = { country_exists = GER }
+                GER = { OR = { is_subject = yes has_capitulated = yes NOT = { owns_state = 65 } } }
+                AND = { NOT = { has_war_with = GER } OR = { has_country_flag = AGW_fighting_GER AGW_front_GER = no } }
+            }
+        }
+        AGW_restore_GER = yes
+        if = {
+            limit = { GER = { is_subject_of = AUR NOT = { has_country_flag = AGR_bound } } }
+            GER = { AGR_bind = yes }
+            add_to_variable = { agr_count = 1 }
+        }
+        country_event = { id = ag_world.44 }
+    }
+    else_if = {
+        limit = { has_war_with = GER }
+        set_country_flag = AGW_fighting_GER
+        if = {
+            limit = { AGW_hold_GER = yes }
+            if = {
+                limit = { check_variable = { agw_hold_ger < 7 } }
+                add_to_variable = { agw_hold_ger = 1 }
+                if = { limit = { check_variable = { agw_hold_ger = 7 } } country_event = { id = ag_world.41 } }
+            }
+        }
+        else = { set_variable = { agw_hold_ger = 0 } }
+    }
+}
+
+AGW_cut_JAP = {
+    JAP = { set_country_flag = AGW_sealed }
+    clr_country_flag = AGW_army set_variable = { agw_jap_days = 0 }
+    set_country_flag = AGW_field_JAP
+    set_variable = { agw_hold_jap = 0 }
+    army_experience = 25
+    AGR_cancel = yes
+    country_event = { id = ag_world.39 }
+}
+
+AGW_declare_JAP = {
+    if = {
+        limit = { has_country_flag = AGW_field_JAP AGW_front_JAP = yes }
+        declare_war_on = { target = JAP type = annex_everything }
+        if = {
+            limit = { has_war_with = JAP }
+            every_subject_country = {
+                limit = { has_country_flag = AGR_bound is_neighbor_of = JAP NOT = { has_war_with = JAP } }
+                add_to_war = { targeted_alliance = AUR enemy = JAP hostility_reason = asked_to_join single_target_only = yes }
+            }
+            if = { limit = { has_idea = AGW_expedition } remove_ideas = AGW_expedition }
+            add_timed_idea = { idea = AGW_expedition days = 120 }
+            country_event = { id = ag_world.40 }
+        }
+    }
+}
+
+AGW_restore_JAP = {
+    clr_country_flag = AGW_fighting_JAP
+    clr_country_flag = AGW_field_JAP
+    JAP = { clr_country_flag = AGW_sealed set_country_flag = AGW_done }
+    set_variable = { agw_hold_jap = 0 }
+}
+
+AGW_finish_JAP = {
+    AGW_restore_JAP = yes
+    if = {
+        limit = { AGW_solo_JAP = yes }
+        JAP = {
+            every_subject_country = {
+                limit = { OR = { has_war_with = AUR any_enemy_country = { is_subject_of = AUR } } }
+                every_enemy_country = { limit = { is_subject_of = AUR } white_peace = PREV }
+                if = { limit = { has_war_with = AUR } white_peace = AUR }
+            }
+        }
+        every_subject_country = { limit = { has_war_with = JAP } white_peace = JAP }
+        if = { limit = { has_war_with = JAP } white_peace = JAP }
+    }
+    if = {
+        limit = { JAP = { AGR_foreign_ok = yes } }
+        JAP = {
+            if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
+            else_if = { limit = { is_in_faction = yes } leave_faction = yes }
+        }
+        puppet = JAP
+    }
+    if = {
+        limit = { JAP = { is_subject_of = AUR } }
+        JAP = { AGR_bind = yes }
+        add_to_variable = { agr_count = 1 }
+        country_event = { id = ag_world.42 }
+        if = { limit = { NOT = { has_global_flag = AGW_sent_paper } } set_global_flag = AGW_sent_paper news_event = { id = ag_world.46 } }
+    }
+    else = { add_political_power = 50 country_event = { id = ag_world.43 } }
+}
+
+AGW_watch_JAP = {
+    if = {
+        limit = {
+            OR = {
+                NOT = { country_exists = JAP }
+                JAP = { OR = { is_subject = yes has_capitulated = yes NOT = { owns_state = 537 } } }
+                AND = { NOT = { has_war_with = JAP } OR = { has_country_flag = AGW_fighting_JAP AGW_front_JAP = no } }
+            }
+        }
+        AGW_restore_JAP = yes
+        if = {
+            limit = { JAP = { is_subject_of = AUR NOT = { has_country_flag = AGR_bound } } }
+            JAP = { AGR_bind = yes }
+            add_to_variable = { agr_count = 1 }
+        }
+        country_event = { id = ag_world.44 }
+    }
+    else_if = {
+        limit = { has_war_with = JAP }
+        set_country_flag = AGW_fighting_JAP
+        if = {
+            limit = { AGW_hold_JAP = yes }
+            if = {
+                limit = { check_variable = { agw_hold_jap < 7 } }
+                add_to_variable = { agw_hold_jap = 1 }
+                if = { limit = { check_variable = { agw_hold_jap = 7 } } country_event = { id = ag_world.41 } }
+            }
+        }
+        else = { set_variable = { agw_hold_jap = 0 } }
+    }
+}
+
+AGW_calendar = {
+    if = {
+        limit = { has_country_flag = AGW_ads }
+        subtract_from_variable = { agw_ad_days = 1 }
+        if = { limit = { check_variable = { agw_ad_days < 1 } } clr_country_flag = AGW_ads AGR_readout = yes }
+    }
+    if = { limit = { has_country_flag = AGW_field_GER } AGW_watch_GER = yes }
+    if = { limit = { has_country_flag = AGW_field_JAP } AGW_watch_JAP = yes }
+    if = {
+        limit = { check_variable = { agw_filter > 0 } }
+        subtract_from_variable = { agw_filter = 1 }
+        if = {
+            limit = { check_variable = { agw_filter = 0 } }
+            clr_country_flag = AGW_filter_mid
+            clr_country_flag = AGW_filter_east
+            clr_country_flag = AGW_filter_west
+        }
+    }
+    if = {
+        limit = { check_variable = { agw_fra_days > 0 } }
+        subtract_from_variable = { agw_fra_days = 1 }
+        if = {
+            limit = { check_variable = { agw_fra_days = 0 } has_country_flag = AGW_press FRA = { NOT = { has_country_flag = AGW_done } } }
+            clr_country_flag = AGW_press
+            country_event = { id = ag_world.23 }
+        }
+    }
+    if = {
+        limit = { has_country_flag = AGW_army }
+        subtract_from_variable = { agw_jap_days = 1 }
+        if = {
+            limit = {
+                check_variable = { agw_jap_days < 1 }
+                # A naval broadcast finishing on the last day still counts.
+                NOT = {
+                    has_country_flag = AGR_abroad var:agr_target = { tag = JAP }
+                    check_variable = { agr_mode = 2 } check_variable = { agr_cast = 7 }
+                    check_variable = { agr_days = 1 }
+                }
+            }
+            clr_country_flag = AGW_army
+            if = {
+                limit = { has_country_flag = AGR_abroad var:agr_target = { tag = JAP } }
+                if = { limit = { check_variable = { agr_mode = 2 } check_variable = { agr_cast = 7 } }
+                    set_variable = { agr_mode = 0 } set_variable = { agr_days = 0 } }
+                if = {
+                    limit = { check_variable = { agr_days > 0 } }
+                    # Keep any other running show and its measured score until transmission.
+                    set_variable = { agr_goal_hz = JAP.agr_key_hz }
+                    clr_country_flag = AGR_saved
+                    clr_country_flag = AGR_tested
+                    set_variable = { agr_best = 0 }
+                }
+                else = { AGW_japan_tune = yes }
+                AGR_readout = yes
+            }
+            country_event = { id = ag_world.30 }
+        }
+    }
+    if = {
+        limit = { has_country_flag = AGW_train }
+        subtract_from_variable = { agw_rail_days = 1 }
+        if = {
+            limit = { check_variable = { agw_rail_days < 1 } }
+            clr_country_flag = AGW_train
+            if = {
+                limit = { check_variable = { agw_nodes < 2 } }
+                add_to_variable = { agw_nodes = 1 }
+                country_event = { id = ag_world.33 }
+            }
+        }
+    }
+    if = { limit = { AGW_market = yes } AGW_intro = yes }
+
+}

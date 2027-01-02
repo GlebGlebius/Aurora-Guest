@@ -1,0 +1,644 @@
+add_namespace = ag_world
+
+country_event = {
+    id = ag_world.1
+    title = ag_world.1.t
+    desc = ag_world.1.d
+    picture = GFX_AGR_page_cat
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9201 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.2
+    title = ag_world.2.t
+    desc = ag_world.2.d
+    picture = GFX_AGR_page_ears
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9202 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.3
+    title = ag_world.3.t
+    desc = ag_world.3.d
+    picture = GFX_AGR_page_cat
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9203 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.4
+    title = ag_world.4.t
+    desc = ag_world.4.d
+    picture = GFX_AGR_page_moscow
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9204 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.5
+    title = ag_world.5.t
+    desc = ag_world.5.d
+    picture = GFX_AGR_page_interview
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9205 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.6
+    title = ag_world.6.t
+    desc = ag_world.6.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9206 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.7
+    title = ag_world.7.t
+    desc = ag_world.7.d
+    picture = GFX_AGR_page_cat
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9207 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.8
+    title = ag_world.8.t
+    desc = ag_world.8.d
+    picture = GFX_AGR_page_heap
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9208 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.9
+    title = ag_world.9.t
+    desc = ag_world.9.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9209 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.10
+    title = ag_world.10.t
+    desc = ag_world.10.d
+    picture = GFX_AGR_page_ears
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9210 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.11
+    title = ag_world.11.t
+    desc = ag_world.11.d
+    picture = GFX_AGR_page_bridge
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9211 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.12
+    title = ag_world.12.t
+    desc = ag_world.12.d
+    picture = GFX_AGR_page_sign
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9212 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.13
+    title = ag_world.13.t
+    desc = ag_world.13.d
+    picture = GFX_AGR_page_sign
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9213 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.14
+    title = ag_world.14.t
+    desc = ag_world.14.d
+    picture = GFX_AGR_page_interview
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9214 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.15
+    title = ag_world.15.t
+    desc = ag_world.15.d
+    picture = GFX_AGR_page_moscow
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9215 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.16
+    title = ag_world.16.t
+    desc = ag_world.16.d
+    picture = GFX_AGR_page_heap
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9216 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.17
+    title = ag_world.17.t
+    desc = ag_world.17.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9217 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.18
+    title = ag_world.18.t
+    desc = ag_world.18.d
+    picture = GFX_AGR_page_ears
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9218 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.19
+    title = ag_world.19.t
+    desc = ag_world.19.d
+    picture = GFX_AGR_page_ears
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9219 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.20
+    title = ag_world.20.t
+    desc = ag_world.20.d
+    picture = GFX_AGR_page_cat
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9220 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.21
+    title = ag_world.21.t
+    desc = ag_world.21.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9221 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.22
+    title = ag_world.22.t
+    desc = ag_world.22.d
+    picture = GFX_AGR_page_moscow
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9222 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.23
+    title = ag_world.23.t
+    desc = ag_world.23.d
+    picture = GFX_AGR_page_sign
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9223 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.24
+    title = ag_world.24.t
+    desc = ag_world.24.d
+    picture = GFX_AGR_page_interview
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9224 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.25
+    title = ag_world.25.t
+    desc = ag_world.25.d
+    picture = GFX_AGR_page_interview
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9225 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.26
+    title = ag_world.26.t
+    desc = ag_world.26.d
+    picture = GFX_AGR_page_heap
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9226 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.27
+    title = ag_world.27.t
+    desc = ag_world.27.d
+    picture = GFX_AGR_page_sign
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9227 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.28
+    title = ag_world.28.t
+    desc = ag_world.28.d
+    picture = GFX_AGR_page_bridge
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9228 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.29
+    title = ag_world.29.t
+    desc = ag_world.29.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9229 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.30
+    title = ag_world.30.t
+    desc = ag_world.30.d
+    picture = GFX_AGR_page_sign
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9230 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.31
+    title = ag_world.31.t
+    desc = ag_world.31.d
+    picture = GFX_AGR_page_interview
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9231 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.32
+    title = ag_world.32.t
+    desc = ag_world.32.d
+    picture = GFX_AGR_page_moscow
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9232 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.33
+    title = ag_world.33.t
+    desc = ag_world.33.d
+    picture = GFX_AGR_page_heap
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9233 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.34
+    title = ag_world.34.t
+    desc = ag_world.34.d
+    picture = GFX_AGR_page_bridge
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9234 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.35
+    title = ag_world.35.t
+    desc = ag_world.35.d
+    picture = GFX_AGR_page_ears
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9235 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.36
+    title = ag_world.36.t
+    desc = ag_world.36.d
+    picture = GFX_AGR_page_sign
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9236 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.37
+    title = ag_world.37.t
+    desc = ag_world.37.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9237 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.38
+    title = ag_world.38.t
+    desc = ag_world.38.d
+    picture = GFX_AGR_page_heap
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9238 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.39
+    title = ag_world.39.t
+    desc = ag_world.39.d
+    picture = GFX_AGR_page_bridge
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9239 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.40
+    title = ag_world.40.t
+    desc = ag_world.40.d
+    picture = GFX_AGR_page_bridge
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9240 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.41
+    title = ag_world.41.t
+    desc = ag_world.41.d
+    picture = GFX_AGR_page_sign
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9241 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.42
+    title = ag_world.42.t
+    desc = ag_world.42.d
+    picture = GFX_AGR_page_interview
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9242 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.43
+    title = ag_world.43.t
+    desc = ag_world.43.d
+    picture = GFX_AGR_page_moscow
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9243 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.44
+    title = ag_world.44.t
+    desc = ag_world.44.d
+    picture = GFX_AGR_page_clock
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = {
+        set_temp_variable = { agk_page = 9244 }
+        AGK_queue = yes
+    }
+}
+
+country_event = {
+    id = ag_world.45
+    title = ag_world.45.t
+    desc = ag_world.45.d
+    picture = GFX_AGR_page_cat
+    hidden = yes
+    is_triggered_only = yes
+    trigger = { AGR_live = yes is_ai = no }
+    immediate = { set_temp_variable = { agk_page = 9245 } AGK_queue = yes }
+}
+
+news_event = {
+    id = ag_world.46
+    title = ag_world.46.t
+    desc = ag_world.46.d
+    picture = GFX_AG_wire_2
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        every_country = {
+            limit = { is_ai = no }
+            set_temp_variable = { agk_page = 6301 }
+            AGK_queue = yes
+        }
+    }
+}

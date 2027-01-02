@@ -1,0 +1,660 @@
+AGR_station = {
+    AGW_d_form = {
+        icon = AGR_gost
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = { AGW_SOV_desk = yes NOT = { has_country_flag = AGW_form } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = { hidden_effect = { set_country_flag = AGW_form country_event = { id = ag_world.2 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_wrong = {
+        icon = AGR_pair
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = {
+            AGW_SOV_desk = yes
+            NOT = { has_country_flag = AGW_form }
+            NOT = { has_country_flag = AGW_wrong }
+        }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AGW_wrong
+                add_to_variable = { agr_doubt = 4 }
+                AGR_update = yes
+                country_event = { id = ag_world.3 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_silent = {
+        icon = AGR_gost
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = { AGW_GER_desk = yes NOT = { has_country_flag = AGW_silent } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = { hidden_effect = { set_country_flag = AGW_silent country_event = { id = ag_world.6 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_cat = {
+        icon = AGR_gost
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = { AGW_GER_desk = yes NOT = { has_country_flag = AGW_cat } has_country_flag = AGW_silent }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = { hidden_effect = { set_country_flag = AGW_cat country_event = { id = ag_world.7 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_wire1 = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = {
+            AGW_GER_desk = yes
+            has_country_flag = AGW_cat
+            NOT = { has_country_flag = AGW_wire }
+            NOT = { has_country_flag = AGW_miss1 }
+        }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                if = {
+                    limit = { check_variable = { agw_real = 1 } }
+                    set_country_flag = AGW_wire
+                    country_event = { id = ag_world.8 }
+                }
+                else = {
+                    set_country_flag = AGW_miss1
+                    add_to_variable = { agr_doubt = 6 }
+                    AGR_update = yes
+                    country_event = { id = ag_world.9 }
+                }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_wire2 = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = {
+            AGW_GER_desk = yes
+            has_country_flag = AGW_cat
+            NOT = { has_country_flag = AGW_wire }
+            NOT = { has_country_flag = AGW_miss2 }
+        }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                if = {
+                    limit = { check_variable = { agw_real = 2 } }
+                    set_country_flag = AGW_wire
+                    country_event = { id = ag_world.8 }
+                }
+                else = {
+                    set_country_flag = AGW_miss2
+                    add_to_variable = { agr_doubt = 6 }
+                    AGR_update = yes
+                    country_event = { id = ag_world.9 }
+                }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_wire3 = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = {
+            AGW_GER_desk = yes
+            has_country_flag = AGW_cat
+            NOT = { has_country_flag = AGW_wire }
+            NOT = { has_country_flag = AGW_miss3 }
+        }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                if = {
+                    limit = { check_variable = { agw_real = 3 } }
+                    set_country_flag = AGW_wire
+                    country_event = { id = ag_world.8 }
+                }
+                else = {
+                    set_country_flag = AGW_miss3
+                    add_to_variable = { agr_doubt = 6 }
+                    AGR_update = yes
+                    country_event = { id = ag_world.9 }
+                }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_ads = {
+        icon = AGR_factory
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = { AGW_USA_desk = yes NOT = { has_country_flag = AGW_east } }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes }
+            custom_trigger_tooltip = { tooltip = AGW_g_fresh NOT = { has_country_flag = AGW_filter_east } }
+        }
+        cost = 25
+        complete_effect = { hidden_effect = { AGW_sign_east = yes } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_play1 = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = { AGW_ENG_desk = yes NOT = { has_country_flag = AGW_play } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AGW_play
+                set_variable = { agw_play = 1 }
+                country_event = { id = ag_world.18 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_play2 = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = { AGW_ENG_desk = yes NOT = { has_country_flag = AGW_play } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AGW_play
+                set_variable = { agw_play = 2 }
+                country_event = { id = ag_world.19 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_cue1 = {
+        icon = AGR_pair
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = { AGW_ENG_desk = yes has_country_flag = AGW_play NOT = { has_country_flag = AGW_pause } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                if = { limit = { check_variable = { agw_play = 1 } } set_country_flag = AGW_pause }
+                else = { add_to_variable = { agr_doubt = 5 } AGR_update = yes country_event = { id = ag_world.20 } }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_cue2 = {
+        icon = AGR_pair
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = { AGW_ENG_desk = yes has_country_flag = AGW_play NOT = { has_country_flag = AGW_pause } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                if = { limit = { check_variable = { agw_play = 2 } } set_country_flag = AGW_pause }
+                else = { add_to_variable = { agr_doubt = 5 } AGR_update = yes country_event = { id = ag_world.20 } }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_session = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = { AGW_FRA_desk = yes NOT = { has_country_flag = AGW_clock } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = { hidden_effect = { set_country_flag = AGW_clock set_variable = { agw_fra_days = 10 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_stamp = {
+        icon = AGR_gost
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = {
+            AGW_FRA_desk = yes
+            NOT = { has_country_flag = AGW_stamp }
+            OR = { NOT = { has_country_flag = AGW_clock } check_variable = { agw_fra_days > 0 } }
+        }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 20
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AGW_clock
+                set_country_flag = AGW_stamp
+                set_variable = { agw_fra_days = 0 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_balcony = {
+        icon = AGR_pair
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = { AGW_ITA_desk = yes NOT = { has_country_flag = AGW_balcony } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = { hidden_effect = { set_country_flag = AGW_balcony set_variable = { agw_noise = 2 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_cheer = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = {
+            AGW_ITA_desk = yes
+            has_country_flag = AGW_balcony
+            NOT = { has_country_flag = AGW_loop }
+            check_variable = { agw_noise < 3 }
+        }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = { hidden_effect = { add_to_variable = { agw_noise = 1 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_quiet = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = {
+            AGW_ITA_desk = yes
+            has_country_flag = AGW_balcony
+            NOT = { has_country_flag = AGW_loop }
+            check_variable = { agw_noise > 0 }
+        }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = { hidden_effect = { add_to_variable = { agw_noise = -1 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_gif = {
+        icon = AGR_trio
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = {
+            AGW_ITA_desk = yes
+            NOT = { has_country_flag = AGW_gif }
+            NOT = { has_country_flag = AGW_balcony }
+        }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AGW_gif
+                set_country_flag = AGW_balcony
+                random_list = {
+                    60 = { set_variable = { agw_noise = 1 } add_political_power = 15 }
+                    40 = {
+                        set_variable = { agw_noise = 3 }
+                        set_country_flag = { flag = AGW_loop days = 7 }
+                        country_event = { id = ag_world.26 }
+                    }
+                }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_nanjing = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = {
+            AGW_CHI_desk = yes
+            NOT = { has_country_flag = AGW_nanjing }
+            check_variable = { agw_nodes < 2 }
+            CHI = { controls_state = 1035 }
+        }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 20
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AGW_nanjing
+                add_to_variable = { agw_nodes = 1 }
+                country_event = { id = ag_world.33 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_chongqing = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = {
+            AGW_CHI_desk = yes
+            NOT = { has_country_flag = AGW_chongqing }
+            check_variable = { agw_nodes < 2 }
+            CHI = { controls_state = 1037 }
+        }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = AGW_chongqing
+                add_to_variable = { agw_nodes = 1 }
+                country_event = { id = ag_world.33 }
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_rail = {
+        icon = AGR_factory
+        allowed = { original_tag = AUR }
+        priority = 210
+        visible = { AGW_CHI_desk = yes check_variable = { agw_nodes < 2 } NOT = { has_country_flag = AGW_train } }
+        available = { custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes } }
+        cost = 0
+        complete_effect = { hidden_effect = { set_country_flag = AGW_train set_variable = { agw_rail_days = 10 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_report_SOV = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 218
+        visible = { AGW_SOV_desk = yes }
+        cost = 0
+        complete_effect = { hidden_effect = { country_event = { id = ag_world.1 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_report_GER = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 218
+        visible = { AGW_GER_desk = yes }
+        cost = 0
+        complete_effect = { hidden_effect = { country_event = { id = ag_world.5 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_report_USA = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 218
+        visible = { AGW_USA_desk = yes }
+        cost = 0
+        complete_effect = { hidden_effect = { country_event = { id = ag_world.12 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_report_ENG = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 218
+        visible = { AGW_ENG_desk = yes }
+        cost = 0
+        complete_effect = { hidden_effect = { country_event = { id = ag_world.17 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_report_FRA = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 218
+        visible = { AGW_FRA_desk = yes }
+        cost = 0
+        complete_effect = { hidden_effect = { country_event = { id = ag_world.22 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_report_ITA = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 218
+        visible = { AGW_ITA_desk = yes }
+        cost = 0
+        complete_effect = { hidden_effect = { country_event = { id = ag_world.25 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_report_JAP = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 218
+        visible = { AGW_JAP_desk = yes }
+        cost = 0
+        complete_effect = { hidden_effect = { country_event = { id = ag_world.28 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_report_CHI = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 218
+        visible = { AGW_CHI_desk = yes }
+        cost = 0
+        complete_effect = { hidden_effect = { country_event = { id = ag_world.32 } } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_link_SOV = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 58
+        visible = { AGR_live = yes is_ai = no AGW_link_SOV = yes NOT = { has_country_flag = AGW_read_SOV } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGW_read_SOV country_event = { id = ag_world.37 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_link_GER = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 58
+        visible = { AGR_live = yes is_ai = no AGW_link_GER = yes NOT = { has_country_flag = AGW_read_GER } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGW_read_GER country_event = { id = ag_world.37 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_link_USA = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 58
+        visible = { AGR_live = yes is_ai = no AGW_link_USA = yes NOT = { has_country_flag = AGW_read_USA } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGW_read_USA country_event = { id = ag_world.37 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_link_ENG = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 58
+        visible = { AGR_live = yes is_ai = no AGW_link_ENG = yes NOT = { has_country_flag = AGW_read_ENG } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGW_read_ENG country_event = { id = ag_world.37 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_link_FRA = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 58
+        visible = { AGR_live = yes is_ai = no AGW_link_FRA = yes NOT = { has_country_flag = AGW_read_FRA } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGW_read_FRA country_event = { id = ag_world.37 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_link_ITA = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 58
+        visible = { AGR_live = yes is_ai = no AGW_link_ITA = yes NOT = { has_country_flag = AGW_read_ITA } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGW_read_ITA country_event = { id = ag_world.37 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_link_JAP = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 58
+        visible = { AGR_live = yes is_ai = no AGW_link_JAP = yes NOT = { has_country_flag = AGW_read_JAP } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGW_read_JAP country_event = { id = ag_world.37 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_link_CHI = {
+        icon = AGR_clock
+        allowed = { original_tag = AUR }
+        priority = 58
+        visible = { AGR_live = yes is_ai = no AGW_link_CHI = yes NOT = { has_country_flag = AGW_read_CHI } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGW_read_CHI country_event = { id = ag_world.37 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_cut_ger = {
+        icon = AGR_stop
+        allowed = { original_tag = AUR }
+        priority = 166
+        visible = { AGW_GER_desk = yes has_country_flag = AGW_wire }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes }
+            custom_trigger_tooltip = { tooltip = AGW_g_hundred check_variable = { agr_reach > 99 } }
+            custom_trigger_tooltip = { tooltip = AGW_g_war AGW_front_GER = yes }
+        }
+        cost = 0
+        complete_effect = { hidden_effect = { AGW_cut_GER = yes } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_war_ger = {
+        icon = AGR_stop
+        allowed = { original_tag = AUR }
+        priority = 219
+        visible = { AGR_live = yes is_ai = no has_country_flag = AGW_field_GER NOT = { has_war_with = GER } }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes }
+            custom_trigger_tooltip = { tooltip = AGW_g_war AGW_front_GER = yes }
+        }
+        cost = 0
+        highlight_states = { highlight_state_targets = { state = 65 } }
+        complete_effect = { hidden_effect = { AGW_declare_GER = yes } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_field_ger = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 219
+        visible = { AGR_live = yes is_ai = no has_country_flag = AGW_field_GER has_war_with = GER }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes }
+            custom_trigger_tooltip = {
+                tooltip = AGW_g_seven
+                check_variable = { agw_hold_ger > 6 }
+                AGW_hold_GER = yes
+            }
+            custom_trigger_tooltip = { tooltip = AGW_g_field NOT = { has_country_flag = AGR_abroad } }
+        }
+        cost = 50
+        highlight_states = { highlight_state_targets = { state = 65 } }
+        complete_effect = { hidden_effect = { AGW_finish_GER = yes } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_cut_jap = {
+        icon = AGR_stop
+        allowed = { original_tag = AUR }
+        priority = 166
+        visible = { AGW_JAP_desk = yes has_country_flag = AGW_army }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes }
+            custom_trigger_tooltip = { tooltip = AGW_g_hundred check_variable = { agr_reach > 99 } }
+            custom_trigger_tooltip = { tooltip = AGW_g_war AGW_front_JAP = yes }
+        }
+        cost = 0
+        complete_effect = { hidden_effect = { AGW_cut_JAP = yes } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_war_jap = {
+        icon = AGR_stop
+        allowed = { original_tag = AUR }
+        priority = 219
+        visible = { AGR_live = yes is_ai = no has_country_flag = AGW_field_JAP NOT = { has_war_with = JAP } }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes }
+            custom_trigger_tooltip = { tooltip = AGW_g_war AGW_front_JAP = yes }
+        }
+        cost = 0
+        highlight_states = { highlight_state_targets = { state = 537 } }
+        complete_effect = { hidden_effect = { AGW_declare_JAP = yes } }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGW_d_field_jap = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 219
+        visible = { AGR_live = yes is_ai = no has_country_flag = AGW_field_JAP has_war_with = JAP }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGW_g_idle AGR_idle = yes }
+            custom_trigger_tooltip = {
+                tooltip = AGW_g_seven
+                check_variable = { agw_hold_jap > 6 }
+                AGW_hold_JAP = yes
+            }
+            custom_trigger_tooltip = { tooltip = AGW_g_field NOT = { has_country_flag = AGR_abroad } }
+        }
+        cost = 50
+        highlight_states = { highlight_state_targets = { state = 537 } }
+        complete_effect = { hidden_effect = { AGW_finish_JAP = yes } }
+        ai_will_do = { factor = 0 }
+    }
+}

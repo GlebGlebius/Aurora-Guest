@@ -195,11 +195,15 @@ AGR_station = {
             FROM = { AGR_foreign_ok = yes tag = var:ROOT.agr_target }
         }
         visible = { AGR_live = yes is_ai = no has_country_flag = AGR_abroad }
-        available = { custom_trigger_tooltip = { tooltip = AGR_need100 AGR_contact = yes } }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_need100 check_variable = { agr_reach > 99 } AGR_idle = yes }
+            custom_trigger_tooltip = { tooltip = AGW_g_lock AGW_access = yes }
+            hidden_trigger = { AGR_contact = yes }
+        }
         cost = 50
         complete_effect = {
             hidden_effect = {
-                AGR_order = yes
+                if = { limit = { AGR_contact = yes } AGR_order = yes }
             }
         }
         ai_will_do = { factor = 0 }

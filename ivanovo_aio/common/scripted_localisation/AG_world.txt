@@ -1,0 +1,76 @@
+defined_text = {
+    name = GetAGWGuide
+    text = { trigger = { var:agr_target = { has_country_flag = AGW_sealed } } localization_key = AGW_g_cut }
+    text = { trigger = { var:agr_target = { has_country_flag = AGW_done } } localization_key = AGW_g_open }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = CHI } has_country_flag = AGW_train check_variable = { agw_nodes < 2 } } localization_key = AGW_g_rail }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = ITA } has_country_flag = AGW_loop } localization_key = AGW_g_gif }
+    text = { trigger = { var:agr_target = { NOT = { has_country_flag = AGW_case } } } localization_key = AGW_g_start }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = SOV } NOT = { has_country_flag = AGW_form } } localization_key = AGW_g_form }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = GER } NOT = { has_country_flag = AGW_silent } } localization_key = AGW_g_silence }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = GER } NOT = { has_country_flag = AGW_cat } } localization_key = AGW_g_cat }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = GER } NOT = { has_country_flag = AGW_wire } } localization_key = AGW_g_wire }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = GER } check_variable = { agr_score = 80 } } localization_key = AGW_g_wire80 }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = GER }  } localization_key = AGW_g_anti }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = USA } check_variable = { agw_networks < 2 } } localization_key = AGW_g_usa }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = ENG } NOT = { has_country_flag = AGW_pause } } localization_key = AGW_g_tea }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = FRA } NOT = { has_country_flag = AGW_stamp } NOT = { has_country_flag = AGW_clock } } localization_key = AGW_g_frac }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = FRA } NOT = { has_country_flag = AGW_labour } } localization_key = AGW_g_fral }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = FRA } NOT = { has_country_flag = AGW_press } NOT = { has_country_flag = AGW_stamp } check_variable = { agw_fra_days > 0 } } localization_key = AGW_g_frap }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = FRA } NOT = { has_country_flag = AGW_press } } localization_key = AGW_g_frat }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = ITA } AGW_stage_ready = no } localization_key = AGW_g_italy }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = JAP } NOT = { has_country_flag = AGW_army } } localization_key = AGW_g_army }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = JAP }  } localization_key = AGW_g_navy }
+    text = { trigger = { has_country_flag = AGR_abroad var:agr_target = { tag = CHI } check_variable = { agw_nodes < 2 } } localization_key = AGW_g_chi }
+    text = { localization_key = AGW_g_finish }
+}
+
+defined_text = {
+    name = GetAGWPlay
+    text = { trigger = { check_variable = { agw_play = 1 } } localization_key = AGW_play1 }
+    text = { localization_key = AGW_play2 }
+}
+
+defined_text = {
+    name = GetAGWEast
+    text = { trigger = { has_country_flag = AGW_east } localization_key = AGW_east_ok }
+    text = { trigger = { has_country_flag = AGW_filter_east } localization_key = AGW_east_stop }
+    text = { localization_key = AGW_east_no }
+}
+
+defined_text = {
+    name = GetAGWMid
+    text = { trigger = { has_country_flag = AGW_mid } localization_key = AGW_mid_ok }
+    text = { trigger = { has_country_flag = AGW_filter_mid } localization_key = AGW_mid_stop }
+    text = { localization_key = AGW_mid_no }
+}
+
+defined_text = {
+    name = GetAGWWest
+    text = { trigger = { has_country_flag = AGW_west } localization_key = AGW_west_ok }
+    text = { trigger = { has_country_flag = AGW_filter_west } localization_key = AGW_west_stop }
+    text = { localization_key = AGW_west_no }
+}
+
+defined_text = {
+    name = GetAGWLabour
+    text = { trigger = { has_country_flag = AGW_labour } localization_key = AGW_labour_ok }
+    text = { localization_key = AGW_labour_no }
+}
+
+defined_text = {
+    name = GetAGWPress
+    text = { trigger = { has_country_flag = AGW_press } localization_key = AGW_press_ok }
+    text = { localization_key = AGW_press_no }
+}
+
+defined_text = {
+    name = GetAGWDuration
+    text = { trigger = { check_variable = { agr_show < 7 } AGW_link_ITA = yes } localization_key = AGW_six }
+    text = { localization_key = AGW_seven }
+}
+
+defined_text = {
+    name = GetAGWAds
+    text = { trigger = { has_country_flag = AGW_ads } localization_key = AGW_ads_active }
+    text = { localization_key = AGW_ads_off }
+}
