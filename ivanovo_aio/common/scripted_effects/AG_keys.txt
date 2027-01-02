@@ -289,6 +289,10 @@ AGK_confirm = {
         else_if = { limit = { check_variable = { agk_id = 9119 } } hidden_effect = { country_event = { id = ag_radio.20 } } }
         else_if = { limit = { check_variable = { agk_id = 9120 } } hidden_effect = { country_event = { id = ag_radio.21 } } }
         else_if = { limit = { check_variable = { agk_id = 9121 } } hidden_effect = { set_country_flag = AGR_passed } }
+        else_if = { limit = { check_variable = { agk_id = 9418 } has_country_flag = AGF_inviting } clr_country_flag = AGF_inviting set_country_flag = AGF_invited }
+        else_if = { limit = { check_variable = { agk_id = 9419 } has_country_flag = AGF_credits } country_event = { id = ag_kfinish.20 } }
+        else_if = { limit = { check_variable = { agk_id = 9420 } has_country_flag = AGF_credits } country_event = { id = ag_kfinish.21 } }
+        else_if = { limit = { check_variable = { agk_id = 9421 } } AGF_end = yes }
         hidden_effect = { AGK_next = yes }
     }
 }

@@ -1,0 +1,130 @@
+AGR_station = {
+    AGF_d_book = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 195
+        visible = { AGF_studio = yes NOT = { has_country_flag = AGF_directory } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { AGF_count = yes set_country_flag = AGF_directory }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGF_d_close = {
+        icon = AGR_stop
+        allowed = { original_tag = AUR }
+        priority = 195
+        visible = { AGF_studio = yes has_country_flag = AGF_directory }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { clr_country_flag = AGF_directory }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGF_d_trace = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 182
+        target_trigger = { FROM = { AGF_missing = yes } }
+        visible = { AGF_studio = yes has_country_flag = AGF_directory }
+        available = { custom_trigger_tooltip = { tooltip = AGF_trace_ok AGF_home = yes OR = { AGR_first = yes FROM = { tag = SOV } } FROM = { AGZ_safe = yes OR = { AGZ_national = no is_subject = no } } } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { AGF_trace = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGF_d_relay = {
+        icon = AGR_pair
+        allowed = { original_tag = AUR }
+        priority = 196
+        visible = { AGF_studio = yes any_other_country = { AGF_relay = yes } }
+        available = { custom_trigger_tooltip = { tooltip = AGF_local AGF_home = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { AGF_wire = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGF_d_plan = {
+        icon = AGR_gost
+        allowed = { original_tag = AUR }
+        priority = 221
+        visible = { AGF_studio = yes has_completed_focus = AUR_f_scale check_variable = { agf_step < 2 } }
+        available = { custom_trigger_tooltip = { tooltip = AGF_local AGF_home = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGR_open }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGF_d_start = {
+        icon = AGR_single
+        allowed = { original_tag = AUR }
+        priority = 221
+        visible = { AGF_studio = yes check_variable = { agf_step = 2 } NOT = { has_country_flag = AGF_boiling } NOT = { has_country_flag = AGF_boiled } }
+        available = { custom_trigger_tooltip = { tooltip = AGF_local AGF_home = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGF_boiling set_variable = { agf_day = 0 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGF_d_stop = {
+        icon = AGR_stop
+        allowed = { original_tag = AUR }
+        priority = 240
+        visible = { AGF_studio = yes has_country_flag = AGF_boiling }
+        available = { custom_trigger_tooltip = { tooltip = AGF_time check_variable = { agf_day > 2 } check_variable = { agf_day < 7 } } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { clr_country_flag = AGF_boiling set_country_flag = AGF_boiled country_event = { id = ag_kfinish.16 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGF_d_game = {
+        icon = AGR_eye
+        allowed = { original_tag = AUR }
+        priority = 221
+        visible = { AGF_studio = yes has_completed_focus = AUR_f_tea NOT = { has_country_flag = AGF_picture } }
+        available = { custom_trigger_tooltip = { tooltip = AGF_local AGF_home = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { set_country_flag = AGR_open }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGF_d_invite = {
+        icon = AGR_trio
+        allowed = { original_tag = AUR }
+        priority = 221
+        visible = { AGF_studio = yes has_completed_focus = AUR_f_lobby NOT = { has_country_flag = AGF_inviting } NOT = { has_country_flag = AGF_invited } }
+        available = { custom_trigger_tooltip = { tooltip = AGF_local AGF_home = yes } custom_trigger_tooltip = { tooltip = AGF_all AGF_all = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { clr_country_flag = AGR_open set_country_flag = AGF_inviting country_event = { id = ag_kfinish.18 } }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    AGF_d_retry = {
+        icon = AGR_tower
+        allowed = { original_tag = AUR }
+        priority = 221
+        visible = { AGF_studio = yes has_completed_focus = AUR_f_world NOT = { has_country_flag = AGF_merging } }
+        available = { custom_trigger_tooltip = { tooltip = AGF_all AGF_all = yes } custom_trigger_tooltip = { tooltip = AGF_local AGF_home = yes } }
+        cost = 0
+        complete_effect = {
+            hidden_effect = { AGF_union = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

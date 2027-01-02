@@ -1,0 +1,36 @@
+guiTypes = {
+    containerWindowType = {
+        name = "AGF_union_screen"
+        orientation = CENTER
+        position = { x = -180 y = -214 }
+        size = { width = 360 height = 88 }
+        moveable = yes
+        background = { name = "Background" spriteType = "GFX_tiled_window_thin_border" }
+        instantTextBoxType = {
+            name = "AGF_head"
+            position = { x = 10 y = 12 }
+            maxWidth = 340
+            maxHeight = 24
+            format = center
+            font = "hoi_18mbs"
+            text = "AGF_progress"
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "AGF_meter"
+            spriteType = "GFX_AGR_amber"
+            position = { x = 50 y = 37 }
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "AGF_clock"
+            position = { x = 10 y = 59 }
+            maxWidth = 340
+            maxHeight = 20
+            format = center
+            font = "hoi_16mbs"
+            text = "AGF_running"
+            alwaystransparent = yes
+        }
+    }
+}

@@ -1,0 +1,9 @@
+scripted_gui = {
+    AGF_union_ui = {
+        context_type = player_context
+        window_name = "AGF_union_screen"
+        visible = { tag = AUR has_country_flag = AGF_merging }
+        ai_enabled = { always = no }
+        properties = { AGF_meter = { frame = agf_frame } }
+    }
+}

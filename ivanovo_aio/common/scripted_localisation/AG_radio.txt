@@ -77,6 +77,7 @@ defined_text = {
     text = { trigger = { AGZ_live = yes } localization_key = AGZ_hint }
     text = { trigger = { AGR_contact = yes } localization_key = AGR_todo_order }
     text = { trigger = { AGW_market = yes } localization_key = AGW_guide }
+    text = { trigger = { AGF_studio = yes NOT = { has_country_flag = AGR_abroad } } localization_key = AGF_hint }
     text = { trigger = { AGR_measured = no } localization_key = AGR_todo_probe }
     text = { trigger = { check_variable = { agr_score < 70 } } localization_key = AGR_todo_weak }
     text = { trigger = { check_variable = { agr_doubt > 79 } } localization_key = AGR_todo_doubt }

@@ -1,0 +1,14 @@
+on_actions = {
+    on_daily_AUR = {
+        effect = {
+            if = {
+                limit = { has_country_flag = AGF_merging }
+                country_event = { id = ag_kfinish.99 hours = 2 }
+                country_event = { id = ag_kfinish.99 hours = 8 }
+                country_event = { id = ag_kfinish.99 hours = 14 }
+                country_event = { id = ag_kfinish.99 hours = 20 }
+            }
+            else_if = { limit = { AGF_studio = yes } AGF_day = yes }
+        }
+    }
+}

@@ -1,0 +1,266 @@
+spriteTypes = {
+    spriteType = {
+            name = "GFX_AGF_log"
+            texturefile = "gfx/interface/goals/AGF_log.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_log_shine"
+            texturefile = "gfx/interface/goals/AGF_log.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_log.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+            name = "GFX_AGF_chairs"
+            texturefile = "gfx/interface/goals/AGF_chairs.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_chairs_shine"
+            texturefile = "gfx/interface/goals/AGF_chairs.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_chairs.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+            name = "GFX_AGF_scale"
+            texturefile = "gfx/interface/goals/AGF_scale.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_scale_shine"
+            texturefile = "gfx/interface/goals/AGF_scale.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_scale.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+            name = "GFX_AGF_routes"
+            texturefile = "gfx/interface/goals/AGF_routes.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_routes_shine"
+            texturefile = "gfx/interface/goals/AGF_routes.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_routes.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+            name = "GFX_AGF_half"
+            texturefile = "gfx/interface/goals/AGF_half.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_half_shine"
+            texturefile = "gfx/interface/goals/AGF_half.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_half.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+            name = "GFX_AGF_tea"
+            texturefile = "gfx/interface/goals/AGF_tea.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_tea_shine"
+            texturefile = "gfx/interface/goals/AGF_tea.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_tea.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+            name = "GFX_AGF_ports"
+            texturefile = "gfx/interface/goals/AGF_ports.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_ports_shine"
+            texturefile = "gfx/interface/goals/AGF_ports.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_ports.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+            name = "GFX_AGF_council"
+            texturefile = "gfx/interface/goals/AGF_council.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_council_shine"
+            texturefile = "gfx/interface/goals/AGF_council.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_council.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+            name = "GFX_AGF_save"
+            texturefile = "gfx/interface/goals/AGF_save.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_save_shine"
+            texturefile = "gfx/interface/goals/AGF_save.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_save.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+            name = "GFX_AGF_atlas"
+            texturefile = "gfx/interface/goals/AGF_atlas.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_atlas_shine"
+            texturefile = "gfx/interface/goals/AGF_atlas.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_atlas.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+            name = "GFX_AGF_lobby"
+            texturefile = "gfx/interface/goals/AGF_lobby.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_lobby_shine"
+            texturefile = "gfx/interface/goals/AGF_lobby.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_lobby.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+    spriteType = {
+            name = "GFX_AGF_world"
+            texturefile = "gfx/interface/goals/AGF_world.dds"
+        }
+        spriteType = {
+            name = "GFX_AGF_world_shine"
+            texturefile = "gfx/interface/goals/AGF_world.dds"
+            effectFile = "gfx/FX/buttonstate.lua"
+            animation = {
+                animationmaskfile = "gfx/interface/goals/AGF_world.dds"
+                animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+                animationrotation = -90.0
+                animationlooping = no
+                animationtime = 0.75
+                animationdelay = 0
+                animationblendmode = "add"
+                animationtype = "scrolling"
+                animationrotationoffset = { x = 0.0 y = 0.0 }
+                animationtexturescale = { x = 1.0 y = 1.0 }
+            }
+            legacy_lazy_load = no
+        }
+}

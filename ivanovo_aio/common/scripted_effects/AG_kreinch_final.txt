@@ -1,0 +1,225 @@
+AGF_count = {
+    set_variable = { agf_left = 0 }
+    set_variable = { agf_big = 0 }
+    set_variable = { agf_small = 0 }
+    set_variable = { agf_chairs = 0 }
+    set_variable = { agf_regions = 0 }
+    every_other_country = {
+        limit = { exists = yes }
+        if = {
+            limit = { AGF_missing = yes }
+            AUR = { add_to_variable = { agf_left = 1 } }
+            if = { limit = { AGZ_national = yes } AUR = { add_to_variable = { agf_big = 1 } } }
+            else = { AUR = { add_to_variable = { agf_small = 1 } } }
+        }
+        else_if = { limit = { AGZ_national = yes } AUR = { add_to_variable = { agf_chairs = 1 } } }
+    }
+    if = { limit = { has_country_flag = AGZ_signed_eu } add_to_variable = { agf_regions = 1 } }
+    if = { limit = { has_country_flag = AGZ_signed_na } add_to_variable = { agf_regions = 1 } }
+    if = { limit = { has_country_flag = AGZ_signed_sa } add_to_variable = { agf_regions = 1 } }
+    if = { limit = { has_country_flag = AGZ_signed_af } add_to_variable = { agf_regions = 1 } }
+    if = { limit = { has_country_flag = AGZ_signed_me } add_to_variable = { agf_regions = 1 } }
+    if = { limit = { has_country_flag = AGZ_signed_as } add_to_variable = { agf_regions = 1 } }
+    if = { limit = { has_country_flag = AGZ_signed_oc } add_to_variable = { agf_regions = 1 } }
+}
+
+AGF_probe = {
+    if = {
+        limit = {
+            has_completed_focus = AUR_f_scale
+            NOT = { has_country_flag = AGR_abroad }
+            NOT = { has_country_flag = AGF_boiled }
+        }
+        if = {
+            limit = { check_variable = { agf_step = 0 } check_variable = { agr_water = 0 } check_variable = { agr_power = 0 } }
+            set_variable = { agf_step = 1 }
+            country_event = { id = ag_kfinish.12 }
+        }
+        else_if = {
+            limit = { check_variable = { agf_step = 1 } check_variable = { agr_water = 4 } check_variable = { agr_power = 2 } }
+            set_variable = { agf_step = 2 }
+            country_event = { id = ag_kfinish.13 }
+        }
+    }
+}
+
+AGF_movie = {
+    if = {
+        limit = {
+            has_completed_focus = AUR_f_tea
+            NOT = { has_country_flag = AGR_abroad }
+            NOT = { has_country_flag = AGF_picture }
+            check_variable = { agr_cast = 6 } check_variable = { agr_score = 100 }
+        }
+        set_country_flag = AGF_picture
+        country_event = { id = ag_kfinish.17 }
+    }
+}
+
+# Elapsed days only advance after the player deliberately starts the test.
+AGF_day = {
+    AGF_count = yes
+    if = {
+        limit = { has_country_flag = AGF_boiling }
+        add_to_variable = { agf_day = 1 }
+        if = {
+            limit = { check_variable = { agf_day = 3 } }
+            country_event = { id = ag_kfinish.14 }
+        }
+        else_if = {
+            limit = { check_variable = { agf_day > 6 } }
+            clr_country_flag = AGF_boiling
+            set_variable = { agf_day = 0 }
+            add_to_variable = { agr_heat = 12 }
+            AGR_update = yes
+            country_event = { id = ag_kfinish.15 }
+        }
+    }
+}
+
+AGF_wire = {
+    every_country = {
+        limit = { AGF_relay = yes }
+        if = { limit = { is_subject = yes } overlord = { end_puppet = PREV } }
+        if = {
+            limit = { is_subject = no }
+            AGR_prepare_order = yes
+            AUR = { puppet = PREV }
+            if = {
+                limit = { is_subject_of = AUR }
+                AGR_bind = yes
+                AUR = { add_to_variable = { agr_count = 1 } }
+            }
+        }
+    }
+    AGF_count = yes
+    if = { limit = { AGW_link_SOV = yes NOT = { has_country_flag = AGR_linked } } AGR_open_world = yes }
+}
+
+AGF_trace = {
+    clr_country_flag = AGF_directory
+    if = { limit = { FROM = { AGZ_national = yes } } AGR_choose = yes }
+    else_if = { limit = { FROM = { capital_scope = { is_on_continent = europe } } }
+        if = { limit = { has_country_flag = AGZ_signed_eu } set_country_flag = AGR_list AGZ_scan = yes }
+        else = { AGZ_load_eu = yes }
+    }
+    else_if = { limit = { FROM = { capital_scope = { AGZ_north = yes } } }
+        if = { limit = { has_country_flag = AGZ_signed_na } set_country_flag = AGR_list AGZ_scan = yes }
+        else = { AGZ_load_na = yes }
+    }
+    else_if = { limit = { FROM = { capital_scope = { AGZ_south = yes } } }
+        if = { limit = { has_country_flag = AGZ_signed_sa } set_country_flag = AGR_list AGZ_scan = yes }
+        else = { AGZ_load_sa = yes }
+    }
+    else_if = { limit = { FROM = { capital_scope = { is_on_continent = africa } } }
+        if = { limit = { has_country_flag = AGZ_signed_af } set_country_flag = AGR_list AGZ_scan = yes }
+        else = { AGZ_load_af = yes }
+    }
+    else_if = { limit = { FROM = { capital_scope = { is_on_continent = middle_east } } }
+        if = { limit = { has_country_flag = AGZ_signed_me } set_country_flag = AGR_list AGZ_scan = yes }
+        else = { AGZ_load_me = yes }
+    }
+    else_if = { limit = { FROM = { capital_scope = { is_on_continent = asia } } }
+        if = { limit = { has_country_flag = AGZ_signed_as } set_country_flag = AGR_list AGZ_scan = yes }
+        else = { AGZ_load_as = yes }
+    }
+    else_if = { limit = { FROM = { capital_scope = { is_on_continent = australia } } }
+        if = { limit = { has_country_flag = AGZ_signed_oc } set_country_flag = AGR_list AGZ_scan = yes }
+        else = { AGZ_load_oc = yes }
+    }
+}
+
+# Recheck at completion as well as when selecting the focus. Annex only
+# actual subjects, then wait for the engine to finish the map changes.
+AGF_union = {
+    if = {
+        limit = { AGF_can_start = yes }
+        clr_country_flag = AGR_open
+        clr_country_flag = AGR_list
+        clr_country_flag = AGF_directory
+        set_country_flag = AGF_merging
+        set_variable = { agf_size = 0 }
+        set_variable = { agf_done = 0 }
+        set_variable = { agf_frame = 1 }
+        every_subject_country = {
+            limit = { exists = yes }
+            AUR = { add_to_variable = { agf_size = 1 } }
+        }
+        country_event = { id = ag_kfinish.99 hours = 1 }
+    }
+}
+
+AGF_finish_map = {
+    clr_country_flag = AGF_merging
+    if = {
+        limit = {
+            AGF_all = yes
+            NOT = { any_subject_country = { exists = yes } }
+            NOT = { has_country_flag = AGF_credits }
+            NOT = { has_country_flag = AG_end_kreinch_complete }
+        }
+        set_country_flag = AGF_credits
+        clr_country_flag = AGR_open
+        clr_country_flag = AGR_list
+        clr_country_flag = AGR_radio
+        if = { limit = { has_idea = AGR_rumours } remove_ideas = AGR_rumours }
+        country_event = { id = ag_kfinish.19 }
+    }
+    else = { country_event = { id = ag_kfinish.22 } }
+}
+
+AGF_end = {
+    if = {
+        limit = {
+            AGF_master = yes has_country_flag = AGF_credits
+            has_completed_focus = AUR_f_world
+            NOT = { has_country_flag = AG_end_kreinch_complete }
+        }
+        clr_country_flag = AGF_credits
+        hidden_effect = {
+            set_country_flag = AG_end_kreinch_complete
+            if = {
+                limit = { is_ai = no }
+                set_country_flag = AG_end_kreinch_screen
+                play_song = "AG_end_kreinch_track"
+            }
+        }
+    }
+}
+
+# Take one subject at a time. Never use an iterator whose membership
+# changes as its own loop runs.
+AGF_one_subject = {
+    random_subject_country = {
+        limit = { exists = yes is_subject_of = AUR }
+        AUR = {
+            add_to_variable = { agf_done = 1 }
+            annex_country = { target = PREV transfer_troops = yes }
+        }
+    }
+}
+
+# A daily dispatcher, rather than a self-rescheduling one-hour event,
+# lets the map render between groups and survives a save/reload.
+AGF_batch = {
+    if = {
+        limit = { AGF_all = yes any_subject_country = { exists = yes } }
+        AGF_one_subject = yes
+        AGF_one_subject = yes
+        AGF_one_subject = yes
+        if = {
+            limit = { check_variable = { agf_size > 0 } }
+            set_variable = { agf_frame = agf_done }
+            multiply_variable = { agf_frame = 10 }
+            divide_variable = { agf_frame = agf_size }
+            round_variable = agf_frame
+            add_to_variable = { agf_frame = 1 }
+            clamp_variable = { var = agf_frame min = 1 max = 11 }
+        }
+        if = {
+            limit = { OR = { NOT = { any_subject_country = { exists = yes } } NOT = { check_variable = { agf_done < agf_size } } } }
+            AGF_finish_map = yes
+        }
+    }
+    else = { AGF_finish_map = yes }
+}

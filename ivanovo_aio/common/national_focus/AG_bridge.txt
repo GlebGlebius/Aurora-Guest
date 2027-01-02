@@ -727,6 +727,310 @@ focus_tree = {
         }
     }
 
+    # Kreinch — global radio and the last multiplayer lobby.
+    focus = {
+        id = AUR_f_log
+        icon = GFX_AGF_log
+        x = 16
+        y = 20
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_r_tower }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            add_political_power = 100
+            custom_effect_tooltip = AGF_log
+            hidden_effect = {
+                AGF_count = yes
+                AGR_readout = yes
+                country_event = { id = ag_kfinish.1 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_f_chairs
+        icon = GFX_AGF_chairs
+        x = 12
+        y = 21
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_f_log }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+            custom_trigger_tooltip = { tooltip = AGF_first OR = { check_variable = { agf_chairs > 0 } AGF_major_clear = yes } }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            add_political_power = 55
+            custom_effect_tooltip = AGF_gain
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_kfinish.2 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_f_scale
+        icon = GFX_AGF_scale
+        x = 16
+        y = 21
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_f_log }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            add_stability = 0.03
+            custom_effect_tooltip = AGF_steps
+            hidden_effect = {
+                set_variable = { agf_step = 0 }
+                AGR_readout = yes
+                country_event = { id = ag_kfinish.3 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_f_routes
+        icon = GFX_AGF_routes
+        x = 20
+        y = 21
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_f_log }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+            custom_trigger_tooltip = { tooltip = AGF_one OR = { check_variable = { agf_regions > 0 } AGF_region_clear = yes } }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            add_political_power = 55
+            custom_effect_tooltip = AGF_heat
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_kfinish.4 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_f_half
+        icon = GFX_AGF_half
+        x = 12
+        y = 22
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_f_chairs }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+            custom_trigger_tooltip = { tooltip = AGF_four OR = { check_variable = { agf_chairs > 3 } AGF_major_clear = yes } }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            add_political_power = 80
+            custom_effect_tooltip = AGF_risk
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_kfinish.5 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_f_tea
+        icon = GFX_AGF_tea
+        x = 16
+        y = 22
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_f_scale }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+            custom_trigger_tooltip = { tooltip = AGF_kettle has_country_flag = AGF_boiled }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            add_stability = 0.05
+            custom_effect_tooltip = AGF_boost
+            hidden_effect = {
+                subtract_from_variable = { agr_heat = 35 }
+                subtract_from_variable = { agr_doubt = 35 }
+                AGR_update = yes
+                AGR_readout = yes
+                country_event = { id = ag_kfinish.6 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_f_ports
+        icon = GFX_AGF_ports
+        x = 20
+        y = 22
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_f_routes }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+            custom_trigger_tooltip = { tooltip = AGF_three OR = { check_variable = { agf_regions > 2 } AGF_region_clear = yes } }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            add_political_power = 100
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_kfinish.7 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_f_council
+        icon = GFX_AGF_council
+        x = 12
+        y = 23
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_f_half }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+            custom_trigger_tooltip = { tooltip = AGF_major AGF_major_clear = yes }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            add_stability = 0.05
+            add_political_power = 120
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_kfinish.8 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_f_save
+        icon = GFX_AGF_save
+        x = 16
+        y = 23
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_f_tea }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+            custom_trigger_tooltip = { tooltip = AGF_show has_country_flag = AGF_picture }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            add_research_slot = 1
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_kfinish.9 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_f_atlas
+        icon = GFX_AGF_atlas
+        x = 20
+        y = 23
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_f_ports }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+            custom_trigger_tooltip = { tooltip = AGF_small AGF_region_clear = yes }
+        }
+        cancel_if_invalid = no
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            add_stability = 0.05
+            add_political_power = 120
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_kfinish.10 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_f_lobby
+        icon = GFX_AGF_lobby
+        x = 16
+        y = 24
+        cost = 1
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_f_council }
+        prerequisite = { focus = AUR_f_save }
+        prerequisite = { focus = AUR_f_atlas }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+            custom_trigger_tooltip = { tooltip = AGF_all AGF_all = yes }
+        }
+        cancel_if_invalid = yes
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            add_political_power = 147
+            custom_effect_tooltip = AGF_lobby
+            hidden_effect = {
+                AGR_readout = yes
+                country_event = { id = ag_kfinish.11 }
+            }
+        }
+    }
+
+    focus = {
+        id = AUR_f_world
+        icon = GFX_AGF_world
+        x = 16
+        y = 25
+        cost = 2
+        allow_branch = { has_country_flag = AG_seated_peace }
+        prerequisite = { focus = AUR_f_lobby }
+        available = {
+            custom_trigger_tooltip = { tooltip = AGR_captain_ok AGF_master = yes }
+            custom_trigger_tooltip = { tooltip = AGF_all AGF_all = yes }
+            custom_trigger_tooltip = { tooltip = AGF_party has_country_flag = AGF_invited }
+            custom_trigger_tooltip = { tooltip = AGF_local AGF_home = yes }
+        }
+        cancel_if_invalid = yes
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        ai_will_do = { factor = 0 }
+        completion_reward = {
+            custom_effect_tooltip = AGF_last
+            hidden_effect = {
+                AGF_union = yes
+            }
+        }
+    }
+
     focus = {
         id = AUR_wolf_auction
         icon = GFX_AG_wolf_auction

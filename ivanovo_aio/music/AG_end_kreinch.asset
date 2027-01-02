@@ -1,0 +1,5 @@
+music = {
+    name = "AG_end_kreinch_track"
+    file = "AG_end_kreinch_track.ogg"
+    volume = 0.45
+}

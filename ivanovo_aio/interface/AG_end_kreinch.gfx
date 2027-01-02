@@ -1,0 +1,15 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_AG_end_kreinch_panel"
+        texturefile = "gfx/interface/AG_end_kreinch/AG_end_kreinch_panel.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_end_kreinch_passenger"
+        texturefile = "gfx/interface/AG_end_kreinch/AG_end_kreinch_passenger.dds"
+    }
+    spriteType = {
+        name = "GFX_AG_end_kreinch_depart"
+        texturefile = "gfx/interface/AG_end_kreinch/AG_end_kreinch_depart.dds"
+        noOfFrames = 3
+    }
+}

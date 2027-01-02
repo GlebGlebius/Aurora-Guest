@@ -131,6 +131,7 @@ AGR_readout = {
     if = { limit = { check_variable = { agr_doubt > 59 } } divide_variable = { agr_gain = 2 } round_variable = agr_gain }
     if = {
         limit = { has_country_flag = AGR_abroad }
+        if = { limit = { has_completed_focus = AUR_f_chairs } add_to_variable = { agr_gain = 5 } }
         if = {
             limit = { AGW_market = yes }
             if = { limit = { check_variable = { agr_show = 7 } } add_to_variable = { agr_gain = 8 } }
@@ -154,6 +155,10 @@ AGR_readout = {
     if = { limit = { has_completed_focus = AUR_r_stop } subtract_from_variable = { agr_load = 8 } }
     if = { limit = { AGW_link_CHI = yes } subtract_from_variable = { agr_load = 3 } }
     if = { limit = { AGW_link_GER = yes } subtract_from_variable = { agr_risk = 3 } }
+    if = { limit = { has_completed_focus = AUR_f_routes } subtract_from_variable = { agr_load = 4 } }
+    if = { limit = { has_completed_focus = AUR_f_half } subtract_from_variable = { agr_risk = 3 } }
+    clamp_variable = { var = agr_load min = 0 max = 100 }
+    clamp_variable = { var = agr_risk min = 0 max = 100 }
     set_variable = { agr_score_frame = agr_score }
     divide_variable = { agr_score_frame = 10 }
     round_variable = agr_score_frame
@@ -307,6 +312,7 @@ AGR_broadcast = {
 
 AGR_measure = {
     AGR_mark = yes
+    AGF_probe = yes
     if = { limit = { AGZ_desk = yes check_variable = { agz_region = 6 } }
         if = { limit = { check_variable = { agr_hz = 0 } } set_country_flag = AGZ_low }
         if = { limit = { check_variable = { agr_hz = 4 } } set_country_flag = AGZ_high }
@@ -422,6 +428,7 @@ AGR_transmit = {
             country_event = { id = ag_radio.10 }
         }
     }
+    AGF_movie = yes
     if = { limit = { has_country_flag = AGZ_active } AGZ_programme = yes }
     else = { AGW_programme = yes }
 }

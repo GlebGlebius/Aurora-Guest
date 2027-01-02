@@ -1,5 +1,6 @@
 AGR_live = {
     original_tag = AUR has_country_flag = AG_seated_peace has_country_flag = AGR_radio
+    NOT = { has_country_flag = AGF_merging }
 }
 
 AGR_idle = {

@@ -1,0 +1,10 @@
+defined_text = {
+    name = GetAGFGuide
+    text = { trigger = { has_country_flag = AGF_boiling } localization_key = AGF_heating }
+    text = { trigger = { has_completed_focus = AUR_f_scale NOT = { has_country_flag = AGF_boiled } check_variable = { agf_step = 0 } } localization_key = AGF_step0 }
+    text = { trigger = { has_completed_focus = AUR_f_scale NOT = { has_country_flag = AGF_boiled } check_variable = { agf_step = 1 } } localization_key = AGF_step1 }
+    text = { trigger = { has_completed_focus = AUR_f_scale NOT = { has_country_flag = AGF_boiled } check_variable = { agf_step = 2 } } localization_key = AGF_step2 }
+    text = { trigger = { has_completed_focus = AUR_f_tea NOT = { has_country_flag = AGF_picture } } localization_key = AGF_game }
+    text = { trigger = { check_variable = { agf_left > 0 } } localization_key = AGF_goal }
+    text = { localization_key = AGF_done }
+}

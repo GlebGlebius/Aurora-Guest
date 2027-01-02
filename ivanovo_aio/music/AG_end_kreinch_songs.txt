@@ -1,0 +1,5 @@
+music_station = "ag_aurora"
+music = {
+    song = "AG_end_kreinch_track"
+    chance = { modifier = { factor = 0 } }
+}

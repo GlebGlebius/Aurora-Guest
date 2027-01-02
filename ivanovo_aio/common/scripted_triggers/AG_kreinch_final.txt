@@ -1,0 +1,46 @@
+# Use the living map. A vanished tag is not a requirement, and a
+# released tag or a lost subject is immediately counted again.
+AGF_missing = {
+    exists = yes
+    NOT = { tag = AUR }
+    NOT = { is_subject_of = AUR }
+}
+AGF_major_clear = {
+    NOT = { any_other_country = { AGF_missing = yes AGZ_national = yes } }
+}
+AGF_region_clear = {
+    NOT = { any_other_country = { AGF_missing = yes AGZ_national = no } }
+}
+AGF_all = {
+    NOT = { any_other_country = { AGF_missing = yes } }
+}
+AGF_studio = {
+    AGR_live = yes is_ai = no has_completed_focus = AUR_f_log
+    NOT = { has_country_flag = AGF_credits }
+}
+AGF_home = {
+    AGR_idle = yes NOT = { has_country_flag = AGR_abroad }
+}
+AGF_master = {
+    original_tag = AUR has_country_flag = AG_seated_peace
+    has_country_leader_ideology = AG_true_neutral
+    has_country_leader = { character = AUR_kreinch ruling_only = yes }
+}
+# Relay only to otherwise unreachable governments. Never sign peace
+# or take a client government from a still independent overlord.
+AGF_relay = {
+    AGF_missing = yes
+    NOT = { has_war_with = AUR }
+    OR = {
+        AND = { is_subject = yes overlord = { is_subject_of = AUR } }
+        AND = { has_capitulated = yes is_subject = no }
+    }
+}
+AGF_can_start = {
+    AGF_master = yes
+    AGF_all = yes
+    AGF_home = yes
+    has_country_flag = AGF_invited
+    NOT = { has_country_flag = AGF_credits }
+    NOT = { has_country_flag = AG_end_kreinch_complete }
+}
